@@ -46,6 +46,14 @@ Andhra Pradesh
 
 ***
 
+Santhoshi Maatha Temple  
+Alamuru Mandal  
+Alamuru Kandrga  
+East Govedhavari  
+Andhra Pradesh
+
+***
+
 ### Delhi, India
 
 Santoshi Maa Temple  
