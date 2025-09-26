@@ -54,6 +54,13 @@ Andhra Pradesh
 
 ***
 
+Nadakuduru Kakinada Road  
+Penuguduru  
+Andhra Pradesh  
+[View on Google Maps](https://maps.app.goo.gl/u5UtLhkwaYyctKbF7)
+
+***
+
 ### Delhi, India
 
 Santoshi Maa Temple  
