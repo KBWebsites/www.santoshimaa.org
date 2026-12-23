@@ -2,6 +2,15 @@
 title: Events
 layout: default
 css: //cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css
+gallery2026:
+- /files/events/2026/1.jpg
+- /files/events/2026/2.jpg
+- /files/events/2026/3.jpg
+- /files/events/2026/4.jpg
+- /files/events/2026/5.jpg
+- /files/events/2026/6.jpg
+- /files/events/2026/7.jpg
+- /files/events/2026/8.jpg
 gallery2025:
 - /files/events/2025/1.jpg
 - /files/events/2025/2.jpg
@@ -138,6 +147,10 @@ gallery2010:
 - /files/events/2010/8.jpg
 - /files/events/2010/9.jpg
 ---
+
+### Santoshi Maa Festival at Mariani, Jorhat, Assam on 18th December, 2026 (Friday):
+
+{% include gallery.htm images=page.gallery2026 image_height=150 %}
 
 ### Santoshi Maa Festival at Mariani, Jorhat, Assam on 28th November, 2025 (Friday):
 
