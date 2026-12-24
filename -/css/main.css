@@ -164,6 +164,8 @@ iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--m
 table { border-collapse: collapse; width: 100%; margin: 0 0 1.5rem; }
 th, td { text-align: left; vertical-align: top; padding: .7rem 1rem .7rem 0; border-bottom: 1px solid var(--rule); }
 th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--marigold); }
+.verses td:first-child, .verses th:first-child { width: 58%; }
+.verses td:last-child { color: var(--muted); }
 
 /* Forms */
 .form { display: grid; gap: .35rem; max-width: 34rem; }
@@ -245,6 +247,9 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   .nav ul { columns: 2; }
   .nav a { padding: .45rem .75rem; }
   .gallery { grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); }
+  .verses th { display: none; }
+  .verses td { display: block; padding-right: 0; }
+  .verses td:first-child { width: auto; border-bottom: 0; padding-bottom: 0; }
   .lb-prev, .lb-next { top: auto; bottom: 1rem; }
 }
 
