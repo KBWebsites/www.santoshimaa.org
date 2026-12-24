@@ -60,6 +60,33 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Masthead */
 .masthead { text-align: center; padding: 2rem 1rem 1.75rem; background: linear-gradient(var(--sindoor) 75%, transparent); }
+/* A temple bell hangs at the door: tap it and it rings. */
+.bell {
+  position: absolute;
+  top: 0;
+  left: max(1.25rem, calc(50% - var(--sheet) / 2));
+  width: 3.4rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform-origin: 50% 0;
+  filter: drop-shadow(0 3px 0 var(--maroon));
+}
+.bell svg { display: block; width: 100%; }
+.bell-clapper { transform-box: fill-box; transform-origin: 50% 0; }
+.bell:hover { transform: rotate(5deg); }
+.bell.ringing { animation: bell-swing 1.8s ease-out; }
+.bell.ringing .bell-clapper { animation: bell-swing 1.8s ease-out reverse; }
+@keyframes bell-swing {
+  0% { transform: rotate(0); }
+  10% { transform: rotate(18deg); }
+  28% { transform: rotate(-15deg); }
+  46% { transform: rotate(10deg); }
+  64% { transform: rotate(-6deg); }
+  82% { transform: rotate(3deg); }
+  100% { transform: rotate(0); }
+}
 .masthead-name {
   display: inline-block;
   color: var(--milk);
@@ -435,6 +462,7 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   body { font-size: 1.0625rem; }
   .masthead { padding: 1.25rem 1rem; }
   .lang-switch { margin: -.25rem 0 .75rem; justify-content: center; }
+  .bell { left: .9rem; width: 2.3rem; }
   .hero { grid-template-columns: minmax(0, 15rem); text-align: center; margin-top: 1.75rem; }
   .hero p { margin: 0 -2rem; }
   .sheet { display: block; }
@@ -466,7 +494,7 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   .lb-prev, .lb-next { top: auto; bottom: 1rem; }
 }
 
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bell.ringing, .bell.ringing .bell-clapper { animation: none; } }
 
 @media print {
   body { background: none; font-size: 12pt; }

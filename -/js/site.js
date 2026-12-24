@@ -61,6 +61,76 @@
   });
 })();
 
+// The temple bell in the masthead: it swings, and rings with a struck-bell sound made on the spot.
+(function () {
+  var ctx, out, hall, rest;
+  // The overtones of a brass bell as [pitch against the struck note, loudness, seconds of ring].
+  var tones = [[.5, .3, 7], [1, .5, 5.5], [1.183, .3, 4.2], [1.506, .16, 3.2], [2, .46, 3.6],
+    [2.514, .15, 2.4], [2.662, .19, 2.2], [3.011, .12, 1.7], [4.166, .08, 1.2], [5.43, .05, .7]];
+
+  function noise(seconds, shape) {
+    var n = Math.floor(ctx.sampleRate * seconds), buf = ctx.createBuffer(1, n, ctx.sampleRate), d = buf.getChannelData(0);
+    for (var i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * shape(i / n);
+    return buf;
+  }
+
+  function ring() {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    if (!ctx) {
+      ctx = new AC();
+      out = ctx.createGain();
+      out.gain.value = .4;
+      out.connect(ctx.destination);
+      // A stone room around the bell: fading noise used as an echo.
+      hall = ctx.createConvolver();
+      hall.buffer = noise(2.6, function (x) { return Math.exp(-6.9 * x); });
+      var wet = ctx.createGain();
+      wet.gain.value = .3;
+      hall.connect(wet).connect(out);
+    }
+    if (ctx.state === 'suspended') ctx.resume();
+    // Let the sound system sleep again once the ring has died away.
+    clearTimeout(rest);
+    rest = setTimeout(function () { ctx.suspend(); }, 9000);
+    var t = ctx.currentTime + .01, strike = ctx.createGain();
+    strike.connect(out);
+    strike.connect(hall);
+    tones.forEach(function (p) {
+      // Two voices a fraction of a hertz apart give bronze its slow shimmer.
+      var hz = 587.3 * p[0], apart = .35 + p[0] * .22;
+      [-apart, apart].forEach(function (off) {
+        var osc = ctx.createOscillator(), g = ctx.createGain();
+        osc.frequency.value = hz + off;
+        g.gain.setValueAtTime(0, t);
+        g.gain.linearRampToValueAtTime(p[1] * .5, t + .003);
+        g.gain.setTargetAtTime(0, t + .003, p[2] / 5);
+        osc.connect(g).connect(strike);
+        osc.start(t);
+        osc.stop(t + p[2] * 1.25 + .1);
+      });
+    });
+    // The clapper landing: a few hundredths of a second of bright noise.
+    var hit = ctx.createBufferSource(), band = ctx.createBiquadFilter(), hg = ctx.createGain();
+    hit.buffer = noise(.06, function () { return 1; });
+    band.type = 'bandpass';
+    band.frequency.value = 3200;
+    band.Q.value = .9;
+    hg.gain.setValueAtTime(.22, t);
+    hg.gain.setTargetAtTime(0, t, .006);
+    hit.connect(band).connect(hg).connect(strike);
+    hit.start(t);
+  }
+  document.addEventListener('click', function (e) {
+    var bell = e.target.closest && e.target.closest('.bell');
+    if (!bell) return;
+    ring();
+    bell.classList.remove('ringing');
+    void bell.offsetWidth;
+    bell.classList.add('ringing');
+  });
+})();
+
 (function () {
   var root = document.documentElement;
 

@@ -15,6 +15,21 @@
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
+<button type="button" class="bell no-print" aria-label="Ring the temple bell" title="Ring the temple bell">
+<svg viewBox="0 0 60 120" aria-hidden="true">
+<defs><linearGradient id="brass" x1="0" x2="1"><stop offset="0" stop-color="#b8760a"/><stop offset=".3" stop-color="#fbe3a0"/><stop offset=".62" style="stop-color:var(--marigold)"/><stop offset="1" stop-color="#9a5f06"/></linearGradient></defs>
+<path d="M30 0v26" stroke="var(--zari)" stroke-width="1.6" stroke-dasharray="3.5 2.5"/>
+<circle cx="30" cy="30" r="4.6" fill="none" stroke="url(#brass)" stroke-width="2.6"/>
+<g class="bell-clapper"><path d="M30 84v18" stroke="var(--zari)" stroke-width="2"/><circle cx="30" cy="106" r="5.2" fill="var(--zari)" stroke="#9a5f06" stroke-width="1"/></g>
+<path d="M26 35h8l1 5h-10z" fill="url(#brass)"/>
+<ellipse cx="30" cy="42" rx="8" ry="3" fill="url(#brass)"/>
+<path d="M30 44c-12 0-15.5 12-16 24-.4 9-2.5 15-8 19.500h48c-5.5-4.5-7.6-10.5-8-19.5-.5-12-4-24-16-24z" fill="url(#brass)"/>
+<path d="M15.5 66h29M14.3 76h31.4" fill="none" stroke="#9a5f06" stroke-width="1.1" opacity=".75"/>
+<path d="M17 71h26" fill="none" stroke="#7a4a04" stroke-width="2" stroke-linecap="round" stroke-dasharray=".1 3.6"/>
+<path d="M21 50c-2.5 4-3.4 9-3.6 13" fill="none" stroke="#fff6dc" stroke-width="1.8" stroke-linecap="round" opacity=".8"/>
+<rect x="4" y="85.5" width="52" height="5" rx="2.5" fill="url(#brass)"/>
+</svg>
+</button>
 <header class="masthead">
 <div class="lang-switch" hidden><button type="button" data-set-lang="hi" lang="hi" class="keep">हिंदी</button><button type="button" data-set-lang="en">English</button></div>
 <a class="masthead-name" href="/"><span lang="hi" class="keep">{{ site.name_hi }}</span> <span class="name-en">{{ site.name }}</span></a>
