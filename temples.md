@@ -263,7 +263,7 @@ Patancheru
 Hyderabad - 502319  
 Telangana  
 [+91 99490 11322](tel:+919949011322)  
-[<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://www.vidteq.com/Hyderabad/Sree-Santoshi-Mata-Temple/Story?id=98207987){:target="_blank" rel="noopener"}
+[<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://www.google.com/maps/search/?api=1&query=Sree+Santoshi+Mata+Temple+Patancheru+Hyderabad){:target="_blank" rel="noopener"}
 
 S Old Maredpally  
 Picket  
