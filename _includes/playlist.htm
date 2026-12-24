@@ -1,15 +1,18 @@
-<ol class="playlist">
+{% assign n_lyrics = include.tracks | map: "lyrics" | compact | size %}{% assign n_youtube = include.tracks | map: "youtube" | compact | size %}<ol class="playlist">
 {% for t in include.tracks %}{% if t.url %}<li>
 <a class="track-go" href="{{ t.url }}"><span lang="hi">{{ t.title_hi }}</span> <span class="en">{{ t.title }}</span></a>
 <a class="track-link" href="{{ t.url }}"><span lang="hi">{{ t.go_hi }}</span> <span class="en">{{ t.go }}</span></a>
 </li>
 {% else %}{% capture src %}/files/{{ t.file }}{% endcapture %}<li>
 <a class="track-play" href="{{ src | uri_escape }}"><span lang="hi">{{ t.title_hi }}</span> <span class="en">{{ t.title }}</span></a>
-<span class="track-time">{{ t.time }}</span>
-{% if t.lyrics %}<a class="track-link track-words-link" href="#lyrics-{{ t.lyrics }}"><span lang="hi">बोल</span> <span class="en">Lyrics</span></a>
-{% endif %}<a class="track-link" href="{{ src | uri_escape }}" download>MP3</a>
-{% if t.alt %}<a class="track-link" href="/files/{{ t.alt }}" download>AAC</a>
-{% endif %}{% if t.lyrics %}{% capture words %}{% include lyrics/{{ t.lyrics }}.md %}{% endcapture %}<div class="track-words" hidden>
+{% if t.youtube %}<a class="track-link track-youtube" href="https://www.youtube.com/watch?v={{ t.youtube }}" target="_blank" rel="noopener">YouTube</a>
+{% elsif n_youtube > 0 %}<span class="track-youtube"></span>
+{% endif %}{% if t.lyrics %}<a class="track-link track-lyrics" href="#lyrics-{{ t.lyrics }}"><span lang="hi">बोल</span> <span class="en">Lyrics</span></a>
+{% elsif n_lyrics > 0 %}<span class="track-lyrics"></span>
+{% endif %}<a class="track-link track-get" href="{{ src | uri_escape }}" download>MP3</a>
+{% if t.alt %}<a class="track-link track-get" href="/files/{{ t.alt }}" download>AAC</a>
+{% endif %}<span class="track-time">{{ t.time }}</span>
+{% if t.lyrics %}{% capture words %}{% include lyrics/{{ t.lyrics }}.md %}{% endcapture %}<div class="track-words" hidden>
 {{ words | markdownify }}
 </div>
 {% endif %}</li>

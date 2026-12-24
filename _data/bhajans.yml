@@ -1,8 +1,10 @@
 # Audio on the Bhajans page. file is under /files/. lyrics is an optional
 # file in _includes/lyrics/, shown under the track when its Lyrics link is clicked. An entry with url instead of file links to another page.
+# youtube is an optional video id on a label's own channel.
 
 album_2006:
 - file: "bhajans/2006/01 Maa Santoshi Maa Jai Maa.mp3"
+  youtube: "x48DM9ODTz0"
   title: Maa Santoshi Maa Jai Maa
   title_hi: माँ संतोषी माँ जय माँ
   time: "8:28"
@@ -18,6 +20,7 @@ album_2006:
   time: "5:02"
   lyrics: main-to-aarti-utaroon
 - file: "bhajans/2006/04 Yahaan Wahaan.mp3"
+  youtube: "VpFJH6X4Z4I"
   title: Yahaan Wahaan
   title_hi: यहाँ वहाँ
   time: "5:32"
@@ -38,11 +41,13 @@ album_2006:
   time: "7:22"
   lyrics: na-chitthi-aayee
 - file: "bhajans/2006/08 Bigdi Bana Do.mp3"
+  youtube: "wqxokbJNtmQ"
   title: Bigdi Bana Do
   title_hi: बिगड़ी बना दो
   time: "4:03"
   lyrics: bigdi-bana-do
 - file: "bhajans/2006/09 Jai Maa Santoshi - Maha Aarti.mp3"
+  youtube: "kqzRQnOLOMs"
   title: Jai Maa Santoshi Aarti
   title_hi: जय माँ संतोषी आरती
   time: "7:23"

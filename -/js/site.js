@@ -216,7 +216,7 @@
     soundcloud(main);
     // Lyrics: the Lyrics link opens the words under its track.
     main.querySelectorAll('.track-words').forEach(function (words) {
-      var link = words.parentNode.querySelector('.track-words-link');
+      var link = words.parentNode.querySelector('a.track-lyrics');
       link.setAttribute('role', 'button');
       link.setAttribute('aria-expanded', 'false');
       link.addEventListener('click', function (e) {
@@ -224,12 +224,10 @@
         words.hidden = !words.hidden;
         link.setAttribute('aria-expanded', String(!words.hidden));
       });
-      // An old /lyrics/ address lands here with the song named in the hash.
-      if (link.hash === location.hash && !main.querySelector('.track-words:not([hidden])')) {
-        link.click();
-        link.parentNode.scrollIntoView();
-      }
     });
+    // An old /lyrics/ address lands here with the song named in the hash.
+    var named = /^#lyrics-[\w-]+$/.test(location.hash) && main.querySelector('a.track-lyrics[href="' + location.hash + '"]');
+    if (named) { named.click(); named.parentNode.scrollIntoView(); }
   }
 
   function shown() { return document.querySelector('main.content:not(.parked)'); }
