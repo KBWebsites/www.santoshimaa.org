@@ -68,3 +68,51 @@ document.querySelectorAll('.save').forEach(function (b) {
   b.hidden = false;
   b.addEventListener('click', function () { window.print(); });
 });
+
+// Playlists: play a track in the page, show progress, then go on to the next.
+(function () {
+  var links = document.querySelectorAll('.track-play');
+  if (!links.length) return;
+  var audio = new Audio();
+  var bar = document.createElement('span');
+  bar.className = 'track-bar';
+  bar.appendChild(document.createElement('i'));
+  var row = null;
+  var total = '';
+  function clock(s) { s = Math.floor(s); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function time() { return row.querySelector('.track-time'); }
+  function state(name) { row.classList.remove('playing', 'paused'); if (name) row.classList.add(name); }
+  function start(link) {
+    if (row) { state(''); time().textContent = total; }
+    row = link.parentNode;
+    total = time().textContent;
+    bar.firstChild.style.width = 0;
+    row.appendChild(bar);
+    audio.src = link.href;
+    audio.play();
+  }
+  links.forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (link.parentNode !== row) start(link);
+      else if (audio.paused) audio.play();
+      else audio.pause();
+    });
+  });
+  bar.addEventListener('click', function (e) {
+    var r = bar.getBoundingClientRect();
+    if (audio.duration) audio.currentTime = audio.duration * (e.clientX - r.left) / r.width;
+  });
+  audio.addEventListener('play', function () { state('playing'); });
+  audio.addEventListener('pause', function () { state('paused'); });
+  audio.addEventListener('timeupdate', function () {
+    if (!audio.duration) return;
+    bar.firstChild.style.width = 100 * audio.currentTime / audio.duration + '%';
+    time().textContent = clock(audio.currentTime) + ' / ' + total;
+  });
+  audio.addEventListener('ended', function () {
+    var next = row.nextElementSibling;
+    if (next) start(next.querySelector('.track-play'));
+    else { state(''); time().textContent = total; bar.remove(); row = null; }
+  });
+})();

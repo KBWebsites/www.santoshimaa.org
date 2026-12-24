@@ -1,0 +1,70 @@
+# Audio on the Bhajans page. file is under /files/. lyrics is an optional
+# page under /lyrics/.
+
+album_2006:
+- file: "bhajans/2006/01 Maa Santoshi Maa Jai Maa.mp3"
+  title: Maa Santoshi Maa Jai Maa
+  title_hi: माँ संतोषी माँ जय माँ
+  time: "8:28"
+  lyrics: maa-santoshi-maa-jai-maa
+- file: "bhajans/2006/02 Bigdi Bana Do - With Shlok.mp3"
+  title: Bigdi Bana Do (With Shlok)
+  title_hi: बिगड़ी बना दो (श्लोक सहित)
+  time: "6:39"
+  lyrics: bigdi-bana-do
+- file: "bhajans/2006/03 Main to Aarti Utaroon.mp3"
+  title: Main To Aarti Utaroon
+  title_hi: मैं तो आरती उतारूँ
+  time: "5:02"
+  lyrics: main-to-aarti-utaroon
+- file: "bhajans/2006/04 Yahaan Wahaan.mp3"
+  title: Yahaan Wahaan
+  title_hi: यहाँ वहाँ
+  time: "5:32"
+  lyrics: yahaan-wahaan
+- file: "bhajans/2006/05 Aisa Vardan.mp3"
+  title: Aisa Vardan
+  title_hi: ऐसा वरदान
+  time: "4:41"
+  lyrics: aisa-vardan
+- file: "bhajans/2006/06 Lal Chudiyan.mp3"
+  title: Lal Chudiyan
+  title_hi: लाल चूड़ियाँ
+  time: "4:35"
+  lyrics: lal-chudiyan
+- file: "bhajans/2006/07 Na Chitthi Aayee.mp3"
+  title: Na Chitthi Aayee
+  title_hi: ना चिट्ठी आई
+  time: "7:22"
+  lyrics: na-chitthi-aayee
+- file: "bhajans/2006/08 Bigdi Bana Do.mp3"
+  title: Bigdi Bana Do
+  title_hi: बिगड़ी बना दो
+  time: "4:03"
+  lyrics: bigdi-bana-do
+- file: "bhajans/2006/09 Jai Maa Santoshi - Maha Aarti.mp3"
+  title: Jai Maa Santoshi Aarti
+  title_hi: जय माँ संतोषी आरती
+  time: "7:23"
+- file: "bhajans/2006/10 Aarti.mp3"
+  title: Aarti
+  title_hi: आरती
+  time: "8:14"
+  lyrics: aarti
+- file: "bhajans/2006/11 Taro Taro.mp3"
+  title: Taro Taro
+  title_hi: तारो तारो
+  time: "5:00"
+  lyrics: taro-taro
+
+ringtones:
+- file: ringtones/Main-To-Aarti-Utaroon.mp3
+  title: Main To Aarti Utaroon
+  title_hi: मैं तो आरती उतारूँ
+  time: "0:51"
+  alt: ringtones/Main-To-Aarti-Utaroon.aac
+- file: ringtones/Main-To-Aarti-Utaroon-Trimmed.mp3
+  title: Main To Aarti Utaroon, shorter
+  title_hi: मैं तो आरती उतारूँ, छोटा
+  time: "0:39"
+  alt: ringtones/Main-To-Aarti-Utaroon-Trimmed.aac
