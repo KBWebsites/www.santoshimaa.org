@@ -2,7 +2,7 @@
 title: Bhajans
 layout: default
 ---
-<p class="years"><a href="#songs-1975">1975</a> <a href="#songs-1977">1977</a> <a href="#songs-2006">2006</a> <a href="#ringtones"><span lang="hi">रिंगटोन</span> <span class="en">Ringtones</span></a></p>
+<p class="years"><a href="#songs-1975">1975</a> <a href="#songs-1977">1977</a> <a href="#songs-2006">2006</a> <a href="#ringtones"><span lang="hi">रिंगटोन</span> <span class="en">Ringtones</span></a> <a href="#more"><span lang="hi">चालीसा, मंत्र और कथा</span> <span class="en">Chalisa, mantra and katha</span></a></p>
 
 {% include album.htm year="1975" title="Jai Santoshi Maa" title_hi="जय संतोषी माँ" %}
 
@@ -19,3 +19,7 @@ layout: default
 ### <span lang="hi">रिंगटोन</span> <span class="en">Ringtones</span> {#ringtones}
 
 {% include playlist.htm tracks=site.data.bhajans.ringtones %}
+
+### <span lang="hi">चालीसा, मंत्र और कथा</span> <span class="en">Chalisa, mantra and katha</span> {#more}
+
+{% include playlist.htm tracks=site.data.bhajans.more %}

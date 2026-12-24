@@ -1,5 +1,5 @@
 # Audio on the Bhajans page. file is under /files/. lyrics is an optional
-# page under /lyrics/.
+# page under /lyrics/. An entry with url instead of file links to another page.
 
 album_2006:
 - file: "bhajans/2006/01 Maa Santoshi Maa Jai Maa.mp3"
@@ -68,3 +68,18 @@ ringtones:
   title_hi: मैं तो आरती उतारूँ, छोटा
   time: "0:39"
   alt: ringtones/Main-To-Aarti-Utaroon-Trimmed.aac
+
+more:
+- file: chalisa.mp3
+  title: Santoshi Chalisa
+  title_hi: संतोषी चालीसा
+  time: "9:07"
+- file: mantra.mp3
+  title: Mantra
+  title_hi: मंत्र
+  time: "27:00"
+- url: /vrat-katha/#audio
+  title: Vrat Katha
+  title_hi: व्रत कथा
+  go: On the Vrat Katha page
+  go_hi: व्रत कथा पृष्ठ पर

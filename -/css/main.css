@@ -220,8 +220,8 @@ h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en, .request [lang="hi"] { display: b
 .album-note { margin: .2rem 0 0; color: var(--muted); }
 .playlist { list-style: none; margin: 0 0 1.5rem; padding: 0; counter-reset: track; border-top: 1px solid var(--rule); }
 .playlist li { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem 1rem; padding: .55rem .5rem .55rem 0; border-bottom: 1px solid var(--rule); counter-increment: track; }
-.track-play { flex: 1 1 12rem; display: flex; align-items: center; gap: .75rem; color: var(--ink); text-decoration: none; font-weight: 500; }
-.track-play::before {
+.track-play, .track-go { flex: 1 1 12rem; display: flex; align-items: center; gap: .75rem; color: var(--ink); text-decoration: none; font-weight: 500; }
+.track-play::before, .track-go::before {
   content: counter(track);
   flex: none;
   width: 2.1rem;
@@ -233,7 +233,7 @@ h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en, .request [lang="hi"] { display: b
   color: var(--muted);
   background: no-repeat 55% 50% / .7rem;
 }
-.track-play:hover { color: var(--sindoor); }
+.track-play:hover, .track-go:hover { color: var(--sindoor); }
 .track-play:hover::before, .playing .track-play::before, .paused .track-play::before {
   content: "";
   border-color: var(--sindoor);
