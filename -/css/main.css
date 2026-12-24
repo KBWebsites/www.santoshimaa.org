@@ -512,13 +512,25 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
 /* The garland is strung across as the page opens. */
 .zari { animation: unfurl 1.6s cubic-bezier(.2, .7, .2, 1) both; }
 @keyframes unfurl { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+/* Ringing the bell showers marigold petals. */
+.petals { position: fixed; inset: 0; z-index: 6; overflow: hidden; pointer-events: none; }
+.petals i {
+  position: absolute;
+  top: -6vh;
+  width: var(--z);
+  height: calc(var(--z) * 1.5);
+  border-radius: 60% 60% 55% 55% / 75% 75% 35% 35%;
+  background: var(--c);
+  animation: petal-fall var(--t) cubic-bezier(.35, .05, .7, .6) var(--w) forwards;
+}
+@keyframes petal-fall { to { transform: translate(var(--dx), 112vh) rotate(var(--r)); } }
 /* On Fridays, Maa's day, a line of greeting under the name. */
 .friday { margin: -.6rem auto .9rem; padding: 0 1rem; text-align: center; color: var(--zari); font: 600 1rem/1.4 var(--body); }
 .friday::before, .friday::after { content: "\2726"; margin: 0 .6em; font-size: .8em; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .bell.ringing, .bell.ringing .bell-clapper, .zari { animation: none; }
-  .twinkles { display: none; }
+  .twinkles, .petals { display: none; }
 }
 
 @media print {

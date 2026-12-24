@@ -151,6 +151,34 @@
   var note = document.querySelector('.friday');
   if (note && friday) note.hidden = false;
 
+  // One ring drops a handful of petals; three rings in a row, a shower.
+  var layer, rings = [], hues = ['#f28c0f', '#fbc531', '#f5a300', '#e2571e', '#ffd76a'];
+  function shower(n) {
+    if (calm) return;
+    if (!layer) {
+      layer = document.createElement('div');
+      layer.className = 'petals';
+      layer.setAttribute('aria-hidden', 'true');
+      layer.addEventListener('animationend', function (e) { e.target.remove(); });
+      document.body.appendChild(layer);
+    }
+    while (n--) {
+      var p = document.createElement('i');
+      p.style.cssText = 'left:' + rand(0, 100) + '%;--z:' + rand(9, 17) + 'px;--dx:' + rand(-14, 14) + 'vw;--r:' +
+        rand(-540, 540) + 'deg;--t:' + rand(2.6, 5) + 's;--w:' + rand(0, .9) + 's;--c:' + hues[Math.floor(rand(0, hues.length))];
+      layer.appendChild(p);
+    }
+  }
+  document.addEventListener('click', function (e) {
+    if (!(e.target.closest && e.target.closest('.bell'))) return;
+    var now = Date.now();
+    rings = rings.filter(function (t) { return now - t < 4000; });
+    rings.push(now);
+    if (rings.length < 3) return shower(22);
+    rings = [];
+    shower(80);
+  });
+
 })();
 
 (function () {
