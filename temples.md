@@ -3,6 +3,8 @@ description: "Santoshi Maa temples across India, state by state, with addresses,
 title: Temples
 layout: default
 ---
+<a class="near no-print" href="https://www.google.com/maps/search/Santoshi+Maa+temple+near+me" target="_blank" rel="noopener"><span lang="hi">गूगल मैप्स पर नज़दीकी मंदिर खोजें</span> <span class="en">Find the nearest temple on Google Maps</span></a>
+
 <div class="temples" markdown="1">
 ### <span lang="hi">असम, भारत</span> <span class="en">Assam, India</span>
 

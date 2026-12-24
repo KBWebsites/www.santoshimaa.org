@@ -290,6 +290,18 @@ iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--m
 .temples h3 { column-span: all; margin: 2rem 0 1rem; padding-bottom: .4rem; border-bottom: 2px solid var(--marigold); }
 .temples p { break-inside: avoid; margin: 0 0 1.4rem; line-height: 1.5; }
 .temples strong { color: var(--maroon); }
+.near {
+  display: inline-flex; align-items: center; gap: .6rem;
+  margin: 0 0 1.5rem; padding: .85rem 1.4rem;
+  border-radius: 999px; background: var(--sindoor); color: var(--milk);
+  font: 600 1.1rem/1.2 var(--body); text-decoration: none;
+  box-shadow: 0 3px 0 var(--maroon);
+}
+.near::before {
+  content: ""; flex: none; width: 1.1rem; height: 1.45rem;
+  background: no-repeat 50% / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 29'%3E%3Cpath fill='%23f7a400' d='M11 0a11 11 0 0 0-11 11c0 8 11 18 11 18s11-10 11-18A11 11 0 0 0 11 0z'/%3E%3Ccircle cx='11' cy='11' r='4.2' fill='%23fff'/%3E%3C/svg%3E");
+}
+.near:hover { background: var(--maroon); }
 
 table { border-collapse: collapse; width: 100%; margin: 0 0 1.5rem; }
 th, td { text-align: left; vertical-align: top; padding: .7rem 1rem .7rem 0; border-bottom: 1px solid var(--rule); }
