@@ -140,6 +140,7 @@ iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--m
 }
 .gallery a { display: block; background: var(--tint); }
 .gallery img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.gallery-square img { aspect-ratio: 1; }
 .gallery a:hover img { opacity: .88; }
 .more { font-weight: 600; }
 .start { list-style: none; padding: 0; }
