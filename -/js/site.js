@@ -74,9 +74,10 @@
     return buf;
   }
 
-  function ring() {
+  // Wake the sound system, building it on first use. False where there is none.
+  function wake() {
     var AC = window.AudioContext || window.webkitAudioContext;
-    if (!AC) return;
+    if (!AC) return false;
     if (!ctx) {
       ctx = new AC();
       out = ctx.createGain();
@@ -90,9 +91,59 @@
       hall.connect(wet).connect(out);
     }
     if (ctx.state === 'suspended') ctx.resume();
-    // Let the sound system sleep again once the ring has died away.
+    // Let the sound system sleep again once the sound has died away.
     clearTimeout(rest);
     rest = setTimeout(function () { ctx.suspend(); }, 9000);
+    return true;
+  }
+
+  // A burst of noise through a filter. `gain(g.gain, t, f.frequency)` shapes
+  // it over time; `grit` makes the noise grainy, like something being scraped.
+  function hiss(t, seconds, type, hz, q, gain, grit) {
+    var src = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain(), level = 1;
+    src.buffer = noise(seconds, function () {
+      if (grit && Math.random() < .004) level = .15 + Math.random() * .85;
+      return level;
+    });
+    f.type = type;
+    f.frequency.value = hz;
+    f.Q.value = q;
+    gain(g.gain, t, f.frequency);
+    src.connect(f).connect(g).connect(out);
+    src.start(t);
+  }
+
+  // The diya being lit with a matchstick: the head rasps along the box, flares
+  // with a bright hiss, and settles into a small flame.
+  window.kindle = function () {
+    if (!wake()) return;
+    var t = ctx.currentTime + .01;
+    // The scrape: a quarter second of gritty, rising rasp.
+    hiss(t, .3, 'bandpass', 2600, .8, function (g, t, hz) {
+      g.setValueAtTime(0, t);
+      g.linearRampToValueAtTime(.7, t + .03);
+      g.setValueAtTime(.7, t + .2);
+      g.linearRampToValueAtTime(0, t + .27);
+      hz.linearRampToValueAtTime(4800, t + .24);
+    }, true);
+    // The flare: the head catches with a sharp, bright fsshh that dies away.
+    hiss(t + .22, 1.2, 'highpass', 1800, .5, function (g, t, hz) {
+      g.setValueAtTime(0, t);
+      g.linearRampToValueAtTime(1, t + .025);
+      g.setTargetAtTime(.22, t + .04, .07);
+      g.setTargetAtTime(0, t + .3, .22);
+      hz.setTargetAtTime(700, t + .05, .3);
+    });
+    // The body of the new flame under the hiss.
+    hiss(t + .23, 1, 'lowpass', 900, .7, function (g, t) {
+      g.setValueAtTime(0, t);
+      g.linearRampToValueAtTime(.45, t + .04);
+      g.setTargetAtTime(0, t + .08, .2);
+    });
+  };
+
+  function ring() {
+    if (!wake()) return;
     var t = ctx.currentTime + .01, strike = ctx.createGain();
     strike.connect(out);
     strike.connect(hall);
@@ -210,6 +261,8 @@ document.addEventListener('click', function (e) {
     diya.addEventListener('click', function () {
       var on = !diya.classList.contains('lit');
       light(on);
+      diya.classList.toggle('burning', on);  // only a tap burns the hint away
+      if (on) window.kindle();
       try { if (on) localStorage.setItem('diya', today); else localStorage.removeItem('diya'); } catch (e) {}
     });
   }

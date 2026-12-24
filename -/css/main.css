@@ -632,6 +632,14 @@ th { font-weight: 700; color: var(--heading); border-bottom: 2px solid var(--mar
 .diya-off { font-weight: 400; font-size: .8rem; letter-spacing: .04em; opacity: .7; animation: hint 3.6s ease-in-out infinite; }
 .diya:hover .diya-off, .diya:focus-visible .diya-off { opacity: 1; animation: none; }
 .diya.lit .diya-off { visibility: hidden; }
+/* When the diya is lit by a tap, the hint catches fire and burns away. */
+.diya.burning .diya-off { animation: burn 1.3s ease-in forwards; }
+@keyframes burn {
+  0% { visibility: visible; opacity: 1; color: var(--zari); text-shadow: none; filter: none; transform: none; }
+  25% { opacity: 1; color: #fff3c4; text-shadow: 0 0 4px #ffd27a, 0 -3px 8px #ff8a2a, 0 -7px 14px rgba(255, 80, 20, .8); }
+  60% { opacity: .85; color: #ff8a2a; text-shadow: 0 -4px 8px #ff5a1a, 0 -10px 18px rgba(255, 60, 10, .6); filter: blur(.6px); transform: translateY(-.15rem); }
+  100% { visibility: hidden; opacity: 0; color: #3a0a08; text-shadow: 0 -14px 22px rgba(255, 60, 10, 0); filter: blur(3px); transform: translateY(-.6rem) scaleY(1.25); letter-spacing: .12em; }
+}
 @keyframes hint { 50% { opacity: .35; } }
 .diya-flame { transform-box: fill-box; transform-origin: 50% 100%; transform: scale(0); transition: transform .5s cubic-bezier(.3, 1.6, .5, 1); }
 .diya.lit .diya-flame { transform: scale(1); animation: flicker 1.7s ease-in-out .5s infinite; }
@@ -644,7 +652,7 @@ th { font-weight: 700; color: var(--heading); border-bottom: 2px solid var(--mar
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .bell.ringing, .bell.ringing .bell-clapper, .zari, .diya.lit .diya-flame, .diya-off { animation: none; }
+  .bell.ringing, .bell.ringing .bell-clapper, .zari, .diya.lit .diya-flame, .diya-off, .diya.burning .diya-off { animation: none; }
   .twinkles, .petals { display: none; }
 }
 
