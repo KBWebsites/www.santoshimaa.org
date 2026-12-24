@@ -509,6 +509,9 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   0%, 60%, 100% { opacity: 0; transform: scale(.3); }
   30% { opacity: .95; transform: scale(1) rotate(45deg); }
 }
+/* On Fridays, Maa's day, a line of greeting under the name. */
+.friday { margin: -.6rem auto .9rem; padding: 0 1rem; text-align: center; color: var(--zari); font: 600 1rem/1.4 var(--body); }
+.friday::before, .friday::after { content: "\2726"; margin: 0 .6em; font-size: .8em; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .bell.ringing, .bell.ringing .bell-clapper { animation: none; }

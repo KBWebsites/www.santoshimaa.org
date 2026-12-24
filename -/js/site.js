@@ -148,6 +148,9 @@
       sky.appendChild(s);
     }
   }
+  var note = document.querySelector('.friday');
+  if (note && friday) note.hidden = false;
+
 })();
 
 (function () {
