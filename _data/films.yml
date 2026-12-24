@@ -1,6 +1,7 @@
 # Films on the Movies page, grouped by language, in the order shown.
 # poster: file in files/movies/, portrait, 500 wide.
-# youtube and imdb are optional ids.
+# youtube and imdb are optional ids. songs is an optional link to the film's
+# songs on the Bhajans page.
 
 - lang: Hindi
   lang_hi: हिंदी
@@ -10,6 +11,7 @@
     note: "1975"
     note_hi: "1975"
     poster: 1975.jpg
+    songs: /bhajans/#songs-1975
     youtube: _SjrLt7-D6Q
     imdb: tt0073191
   - title: Solah Shukrawar
@@ -17,6 +19,7 @@
     note: "1977"
     note_hi: "1977"
     poster: 1977.jpg
+    songs: /bhajans/#songs-1977
     imdb: tt1692097
   - title: Sampoorna Santoshi Maa Ki Mahima
     title_hi: संपूर्ण संतोषी माँ की महिमा
@@ -30,6 +33,7 @@
     note: "2006"
     note_hi: "2006"
     poster: 2006.jpg
+    songs: /bhajans/#songs-2006
     youtube: miXHzWHCKe8
     imdb: tt0876126
   - title: Jai Maa Santoshi
