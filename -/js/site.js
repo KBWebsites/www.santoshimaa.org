@@ -12,13 +12,18 @@
     at = (i + links.length) % links.length;
     img.src = links[at].href;
     img.alt = links[at].querySelector('img').alt;
+    // Small pictures that state their size are shown up to twice as large.
+    var w = +links[at].dataset.w, h = +links[at].dataset.h;
+    var s = w && Math.min(2, innerWidth * .94 / w, innerHeight * .9 / h);
+    img.style.width = s ? Math.floor(w * s) + 'px' : '';
+    img.style.height = s ? Math.floor(h * s) + 'px' : '';
   }
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('.gallery a');
     if (!a) return;
     e.preventDefault();
-    links = Array.prototype.slice.call(a.parentNode.querySelectorAll('a'));
+    links = Array.prototype.slice.call((a.closest('.photo-set') || a.parentNode).querySelectorAll('a'));
     show(links.indexOf(a));
     box.showModal();
     box.focus();

@@ -281,6 +281,12 @@ iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--m
 .gallery img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .gallery-square img { aspect-ratio: 1; }
 .gallery a:hover img { opacity: .88; }
+/* Photo Gallery: rows of pictures in their own shapes (--r is width / height) */
+.photos { display: flex; flex-wrap: wrap; --row: 12rem; }
+.photos-small { --row: 8.5rem; }
+.photos a { flex: var(--r) 1 calc(var(--r) * var(--row)); background: none; }
+.photos img { height: auto; aspect-ratio: auto; }
+.photos::after { content: ""; flex: 1000 0 0; }
 .more { font-weight: 600; }
 .start { list-style: none; padding: 0; }
 .start li { padding: .55rem 0; border-bottom: 1px solid var(--rule); }
@@ -390,6 +396,8 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   .nav a { padding: .45rem .75rem; }
   .nav li { break-inside: avoid; }
   .gallery { grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); }
+  .photos { --row: 9rem; }
+  .photos-small { --row: 6.5rem; }
   .films { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
   .verses th { display: none; }
   .verses td { display: block; padding-right: 0; }
