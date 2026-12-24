@@ -31,3 +31,9 @@
     if (e.key === 'ArrowRight') show(at + 1);
   });
 })();
+
+// Guest book: show each message's date in words.
+document.querySelectorAll('#comments time').forEach(function (t) {
+  var d = new Date(t.getAttribute('datetime'));
+  if (!isNaN(d)) t.textContent = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+});
