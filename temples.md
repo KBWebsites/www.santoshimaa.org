@@ -96,7 +96,7 @@ Jharkhand
 ### <span lang="hi">कर्नाटक, भारत</span> <span class="en">Karnataka, India</span>
 
 Jai Santhoshimatha Temple, Arekere, Bangalore  
-Contact: H. D. Ranganathan, Mobile: 94484 11214, Landline: (080) 2658 0783  
+Contact: H. D. Ranganathan, Mobile: [94484 11214](tel:+919448411214), Landline: [(080) 2658 0783](tel:+918026580783)  
 Directions to temple:  
 Landmark: IIM Bangalore / Fortis hospital on Bannerghatta Road  
 Directions: Make a left turn off Bannerghatta Road into Arekere village right after Mantri Paradise apartments. Drive about 1 km. The temple is behind Apollo Pharmacy.  
@@ -110,13 +110,13 @@ Arekere, Bangalore-76
 Contact:  
 Geeta Narwani  
 <puransbangalore@gmail.com>  
-Ph: 9845267149  
+Ph: [9845267149](tel:+919845267149)  
 [<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://goo.gl/maps/WAV3cVNcSgsD2Ruw8){:target="_blank" rel="noopener"}
 
 Jai Santoshi Mata Mandir  
 Mungnal  
 Karnataka  
-Ph: 9482106585
+Ph: [9482106585](tel:+919482106585)
 
 Seshadripuram Main Road  
 Next to Tata Indicom showroom  
@@ -128,7 +128,7 @@ No. 41 Binny Mill Road
 Near Cottonpet  
 Bangalore - 560 053  
 Karnataka  
-Ph: 9845023999
+Ph: [9845023999](tel:+919845023999)
 
 Santoshi Mata Temple  
 94/3 Balepet  
@@ -142,7 +142,7 @@ Bangalore Road, Malapalli,
 Chintamani,  
 Karnataka - 563 125  
 Landmark - Near Anjani Theatre or KSRTC Depo  
-Ph: 9916932558
+Ph: [9916932558](tel:+919916932558)
 
 Santoshi Maa Temple  
 Gollahalli Gate  
@@ -171,7 +171,7 @@ Shree Santoshimataji Mandir
 486 M. Aazad Road, Ladi Bazar  
 Mumbai - 4  
 Maharastra  
-Tel: 23857356
+Tel: [23857356](tel:+912223857356)
 
 Santoshi Mata Temple  
 Mulund West  
@@ -192,7 +192,7 @@ Go to Pune Swargate Station
 Catch PMPL Bus  
 Go to Pune Corporation PMPL Bus Stop  
 Catch Aalandi Bus  
-Contact: +91 99223 33201
+Contact: [+91 99223 33201](tel:+919922333201)
 
 ### <span lang="hi">ओडिशा, भारत</span> <span class="en">Odisha, India</span>
 
@@ -245,13 +245,13 @@ Rajasthan
 Virugambakkam  
 Chennai  
 Tamil Nadu  
-Tel: 42016638 (city code 044)
+Tel: [42016638](tel:+914442016638) (city code 044)
 
 Sri Santhoshi Matha Temple,  
 A/137 A, Santhoshi Nivash,  
 Jai Nagar, Thiruverumbur,  
 Trichy - 620 013  
-Ph : 93451 02411 & 0431 3291434  
+Ph : [93451 02411](tel:+919345102411) & [0431 3291434](tel:+914313291434)  
 Email : <mail@srijaisanthoshi.com>  
 Website : [www.srijaisanthoshi.com](http://www.srijaisanthoshi.com/)
 
@@ -263,7 +263,7 @@ Sreeram Nagar Colony
 Patancheru  
 Hyderabad - 502319  
 Telangana  
-Phone: 099490 11322  
+Phone: [099490 11322](tel:+919949011322)  
 [<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://www.vidteq.com/Hyderabad/Sree-Santoshi-Mata-Temple/Story?id=98207987){:target="_blank" rel="noopener"}
 
 Hunter Road  
@@ -274,12 +274,12 @@ Santoshi Temple
 Kutbi Guda, Kachiguda  
 Hyderabad - 500027  
 Telangana  
-+91 96188 83828
+[+91 96188 83828](tel:+919618883828)
 
 Sangareddy District  
 Zaheerabad Town  
 Telangana State  
-Phone: 9676171118
+Phone: [9676171118](tel:+919676171118)
 
 ### <span lang="hi">उत्तर प्रदेश, भारत</span> <span class="en">Uttar Pradesh, India</span>
 
@@ -322,6 +322,6 @@ South Side
 Kharagpur - 721 301  
 West Midnapore District  
 West Bengal  
-Phone: 8972696173, 9851221920
+Phone: [8972696173](tel:+918972696173), [9851221920](tel:+919851221920)
 
 </div>
