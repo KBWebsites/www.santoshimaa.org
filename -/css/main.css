@@ -32,11 +32,32 @@
   --gold: #a8741a;
   --rule: #eadcc0;
   --tint: #f8eedb;
+  --surface: #ffffff;
+  --accent: var(--sindoor);
+  --heading: var(--maroon);
   --play: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 12'%3E%3Cpath d='M0 0l10 6-10 6z' fill='%23fff'/%3E%3C/svg%3E");
   --share: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5.6 7.1l4.8-2.7M5.6 8.9l4.8 2.7' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3Ccircle cx='3.8' cy='8' r='2.3'/%3E%3Ccircle cx='12.2' cy='3.5' r='2.3'/%3E%3Ccircle cx='12.2' cy='12.5' r='2.3'/%3E%3C/svg%3E");
+  --moon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M13.5 10.2A6 6 0 0 1 5.8 2.5a6 6 0 1 0 7.7 7.7z'/%3E%3C/svg%3E");
+  --sun: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='3.2'/%3E%3Cpath d='M8 .8v2.2M8 13v2.2M.8 8H3M13 8h2.2M2.9 2.9l1.6 1.6M11.5 11.5l1.6 1.6M2.9 13.1l1.6-1.6M11.5 4.5l1.6-1.6' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
   --pause: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 12'%3E%3Cpath d='M1 0h3v12H1zM6 0h3v12H6z' fill='%23fff'/%3E%3C/svg%3E");
   --display: "Rozha One", "Mukta", Georgia, serif;
   --body: "Mukta", "Noto Sans Devanagari", system-ui, sans-serif;
+}
+/* Night: the same temple by lamplight. The red deepens, the paper turns to
+   warm dark wood, and text and accents take the gold of the lamps. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --sindoor: #8a0d16;
+  --maroon: #2a0509;
+  --ink: #f0e4d2;
+  --muted: #b89d96;
+  --paper: #1c0e10;
+  --tint: #2a161a;
+  --rule: #4a2c30;
+  --surface: #2a161a;
+  --gold: #c9973f;
+  --accent: #f6b84a;
+  --heading: #f8d78a;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -53,10 +74,10 @@ body {
   background-position: 0 0, 15px 15px;
 }
 img { max-width: 100%; height: auto; border: 0; }
-a { color: var(--sindoor); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a { color: var(--accent); text-underline-offset: .18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; }
-.skip { position: absolute; left: -999px; top: 0; background: var(--milk); padding: .5rem 1rem; z-index: 5; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--surface); padding: .5rem 1rem; z-index: 5; }
 .skip:focus { left: 0; }
 
 /* Masthead */
@@ -185,12 +206,12 @@ html[data-lang="hi"] .masthead-name [lang="hi"] {
   margin: .4em .2em 0 0;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 2v16M2 10h16M10 2h8M18 10v8M10 18H2M2 10V2' fill='none' stroke='%23b3121d' stroke-width='2' stroke-linecap='square'/%3E%3Cg fill='%23b3121d'%3E%3Ccircle cx='6' cy='6' r='1.3'/%3E%3Ccircle cx='14' cy='6' r='1.3'/%3E%3Ccircle cx='6' cy='14' r='1.3'/%3E%3Ccircle cx='14' cy='14' r='1.3'/%3E%3C/g%3E%3C/svg%3E") no-repeat 50% / contain;
 }
-.nav a:hover { color: var(--sindoor); text-decoration: underline; }
-.nav a[aria-current] { border-left-color: var(--marigold); color: var(--sindoor); font-weight: 700; }
+.nav a:hover { color: var(--accent); text-decoration: underline; }
+.nav a[aria-current] { border-left-color: var(--marigold); color: var(--accent); font-weight: 700; }
 
 /* Text */
-h1, h2, h3, h4 { font-family: var(--display); font-weight: 400; color: var(--maroon); line-height: 1.2; }
-h1 { font-size: clamp(2.1rem, 5vw, 3rem); margin: 0; color: var(--sindoor); }
+h1, h2, h3, h4 { font-family: var(--display); font-weight: 400; color: var(--heading); line-height: 1.2; }
+h1 { font-size: clamp(2.1rem, 5vw, 3rem); margin: 0; color: var(--accent); }
 .page-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; margin: 0 0 1.5rem; }
 /* Under each title: a four-petal flower and a fine gold rule, as in a printed prayer book. */
 .page-head::after {
@@ -206,7 +227,7 @@ h1 { font-size: clamp(2.1rem, 5vw, 3rem); margin: 0; color: var(--sindoor); }
 /* Share: one button beside the title that opens a short menu: send the page
    on, copy its link, or save it as a PDF where the page is worth keeping. */
 .share { position: relative; }
-.share summary { display: inline-flex; align-items: center; gap: .45rem; padding: .6rem 1rem; border: 1px solid; background: var(--milk); color: var(--sindoor); list-style: none; }
+.share summary { display: inline-flex; align-items: center; gap: .45rem; padding: .6rem 1rem; border: 1px solid; background: var(--surface); color: var(--accent); list-style: none; }
 .share summary::-webkit-details-marker { display: none; }
 .share summary::before {
   content: "";
@@ -227,11 +248,11 @@ h1 { font-size: clamp(2.1rem, 5vw, 3rem); margin: 0; color: var(--sindoor); }
   padding: .35rem;
   border: 1px solid var(--rule);
   border-radius: .75rem;
-  background: var(--milk);
+  background: var(--surface);
   box-shadow: 0 10px 28px rgba(74, 10, 16, .18);
 }
 .share-menu button { display: block; width: 100%; padding: .6rem .9rem; border: 0; border-radius: .5rem; background: none; color: var(--ink); font: 400 1rem/1.2 var(--body); text-align: left; cursor: pointer; }
-.share-menu button:hover { background: var(--tint); color: var(--sindoor); }
+.share-menu button:hover { background: var(--tint); color: var(--accent); }
 .share-done, .done .share-ask { display: none; }
 .done .share-done { display: inline; }
 .hero-share { margin: 1.25rem 0 0; }
@@ -259,16 +280,30 @@ h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en { display: block; }
   color: var(--zari);
 }
 .lang-switch button[aria-pressed="true"] { background: var(--zari); color: var(--maroon); }
+.lang-switch .theme { width: 2.2rem; padding: 0; margin-left: .35rem; }
+.theme::before {
+  content: "";
+  display: block;
+  width: 1.05rem;
+  height: 1.05rem;
+  margin: auto;
+  background: currentColor;
+  -webkit-mask: var(--moon) center / contain no-repeat;
+  mask: var(--moon) center / contain no-repeat;
+}
+/* The red sathiya is too dim on dark wood, so it is lifted towards the lamps. */
+[data-theme="dark"] .nav a::before { filter: brightness(1.9) saturate(.85); }
+[data-theme="dark"] .theme::before { -webkit-mask-image: var(--sun); mask-image: var(--sun); }
 
 /* Embeds */
 .films { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 2.25rem 2rem; margin-bottom: 1rem; }
 .film a { text-decoration: none; }
 .film img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 6px; background: var(--maroon); box-shadow: 0 6px 18px rgba(40, 4, 8, .3); }
-.film-title { display: block; margin-top: .8rem; font: 400 1.2rem/1.25 var(--display); color: var(--maroon); }
+.film-title { display: block; margin-top: .8rem; font: 400 1.2rem/1.25 var(--display); color: var(--heading); }
 .film-note { display: block; margin-top: .15rem; font-size: .95rem; line-height: 1.4; color: var(--muted); }
 .film-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .7rem; }
 .film-play, .film-imdb, .film-songs { font-size: .9rem; font-weight: 700; line-height: 1; padding: .5rem .8rem; border-radius: 6px; }
-.film-songs { border: 1px solid var(--sindoor); padding: calc(.5rem - 1px) .8rem; }
+.film-songs { border: 1px solid var(--accent); padding: calc(.5rem - 1px) .8rem; }
 .film-songs:hover { background: var(--tint); }
 .film { scroll-margin-top: 1rem; }
 .film:target img { outline: 4px solid var(--marigold); outline-offset: 3px; }
@@ -302,7 +337,7 @@ h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en { display: block; }
   color: var(--muted);
   background: no-repeat 55% 50% / .7rem;
 }
-.track-play:hover, .track-go:hover { color: var(--sindoor); }
+.track-play:hover, .track-go:hover { color: var(--accent); }
 .track-play:hover::before, .playing .track-play::before, .paused .track-play::before {
   content: "";
   border-color: var(--sindoor);
@@ -314,7 +349,7 @@ h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en { display: block; }
   background-image: var(--pause);
 }
 .playing, .paused { background: var(--tint); }
-.playing .track-play, .paused .track-play { color: var(--sindoor); font-weight: 700; }
+.playing .track-play, .paused .track-play { color: var(--accent); font-weight: 700; }
 .track-time { flex: none; width: 5.2rem; text-align: right; color: var(--muted); font-size: .95rem; font-variant-numeric: tabular-nums; }
 /* Row actions: one quiet style, each with a small icon, in fixed slots so
    they line up from row to row. */
@@ -326,16 +361,16 @@ a.track-youtube, a.track-lyrics, a.track-get {
   padding-left: 1.2rem; color: var(--muted); text-decoration: none;
   background: no-repeat 0 50% / .85rem;
 }
-a.track-youtube:hover, a.track-lyrics:hover, a.track-get:hover { color: var(--sindoor); }
+a.track-youtube:hover, a.track-lyrics:hover, a.track-get:hover { color: var(--accent); }
 a.track-youtube { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect y='2.5' width='16' height='11' rx='3' fill='%23e62117'/%3E%3Cpath d='M6.5 5.5v5l4.5-2.500z' fill='%23fff'/%3E%3C/svg%3E"); }
 a.track-lyrics { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 3.500h12M2 8h12M2 12.500h8' fill='none' stroke='%237a5a5e' stroke-width='2'/%3E%3C/svg%3E"); }
-a.track-lyrics[aria-expanded="true"] { color: var(--sindoor); font-weight: 700; }
+a.track-lyrics[aria-expanded="true"] { color: var(--accent); font-weight: 700; }
 a.track-get { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1v9M4 7l4 4 4-4M2 14h12' fill='none' stroke='%237a5a5e' stroke-width='2'/%3E%3C/svg%3E"); }
 .track-words { flex: 0 0 calc(100% - 2.85rem); margin: .75rem 0 .5rem 2.85rem; font-size: 1rem; }
 .track-words .hindi { font-size: 1.1rem; margin-bottom: 0; }
 .track-words > :last-child, .track-words p:last-child { margin-bottom: 0; }
 .track-bar { flex: 0 0 calc(100% - 2.85rem); height: 2rem; margin: -.3rem 0 -.5rem 2.85rem; padding: .85rem 0; background: var(--rule) content-box; cursor: pointer; }
-.track-bar i { display: block; height: 100%; width: 0; background: var(--sindoor); }
+.track-bar i { display: block; height: 100%; width: 0; background: var(--accent); }
 iframe { display: block; width: 100%; border: 0; margin: 0 0 1.5rem; }
 iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--maroon); }
 
@@ -389,21 +424,21 @@ html[data-lang="hi"] .names-hi, .hindi ol { list-style-type: devanagari; }
 }
 .years-stick::-webkit-scrollbar { display: none; }
 .years-stick a { display: block; padding: .15rem .7rem; border: 1px solid var(--rule); border-radius: 999px; text-decoration: none; font-variant-numeric: tabular-nums; }
-.years-stick a:hover { border-color: var(--sindoor); }
+.years-stick a:hover { border-color: var(--accent); }
 .years-stick a[aria-current] { background: var(--sindoor); border-color: var(--sindoor); color: var(--milk); }
 .years-stick + .photo-set > .event:first-child { border-top: 0; margin-top: 0; }
 /* Jumps to a year stop below the bar. */
 .years-stick + .photo-set > .event { scroll-margin-top: 3.75rem; }
 .event { border-top: 1px solid var(--rule); padding-top: 1.25rem; margin-top: 2rem; scroll-margin-top: 1rem; }
 .event h2 { margin: 0 0 1rem; font: 400 1.1rem/1.3 var(--body); color: var(--muted); display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
-.event-year { font: 400 2.75rem/1 var(--display); color: var(--sindoor); }
+.event-year { font: 400 2.75rem/1 var(--display); color: var(--accent); }
 
 /* Lists and tables */
 
 .temples { columns: 15rem; column-gap: 2.5rem; overflow-wrap: anywhere; }
 .temples h3 { column-span: all; margin: 2rem 0 1rem; padding-bottom: .4rem; border-bottom: 2px solid var(--marigold); }
 .temples p { break-inside: avoid; margin: 0 0 1.4rem; line-height: 1.5; }
-.temples strong { color: var(--maroon); }
+.temples strong { color: var(--heading); }
 .near {
   display: inline-flex; align-items: center; gap: .6rem;
   margin: 0 0 1.5rem; padding: .85rem 1.4rem;
@@ -419,7 +454,7 @@ html[data-lang="hi"] .names-hi, .hindi ol { list-style-type: devanagari; }
 
 table { border-collapse: collapse; width: 100%; margin: 0 0 1.5rem; }
 th, td { text-align: left; vertical-align: top; padding: .7rem 1rem .7rem 0; border-bottom: 1px solid var(--rule); }
-th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--marigold); }
+th { font-weight: 700; color: var(--heading); border-bottom: 2px solid var(--marigold); }
 .verses td:first-child, .verses th:first-child { width: 58%; }
 .verses td:last-child { color: var(--muted); }
 
@@ -431,9 +466,9 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   color: inherit;
   width: 100%;
   padding: .6rem .75rem;
-  border: 1px solid #b99a9a;
+  border: 1px solid var(--muted);
   border-radius: 4px;
-  background: var(--milk);
+  background: var(--surface);
 }
 .form button {
   justify-self: start;
@@ -449,7 +484,7 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
 .form button:hover { background: var(--maroon); }
 
 /* Guest book */
-#comments b { font-weight: 700; color: var(--maroon); }
+#comments b { font-weight: 700; color: var(--heading); }
 #comments time { color: var(--muted); font-size: .9rem; margin-left: .6rem; }
 #comments p { white-space: pre-wrap; overflow-wrap: anywhere; margin: .15rem 0 1.1rem; padding-bottom: 1.1rem; border-bottom: 1px solid var(--rule); }
 
@@ -504,7 +539,7 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
     padding: .7rem 1.15rem;
     background: var(--tint);
     font-weight: 700;
-    color: var(--sindoor);
+    color: var(--accent);
     cursor: pointer;
   }
   .nav-label::after { content: " +"; }
@@ -590,6 +625,12 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
 }
 
 @media print {
+  /* Paper is always printed in the day palette. */
+  html[data-theme="dark"] {
+    color-scheme: light;
+    --sindoor: #b3121d; --maroon: #4a0a10; --ink: #2b1418; --muted: #7a5a5e; --paper: #fff; --tint: #f8eedb;
+    --rule: #eadcc0; --surface: #fff; --gold: #a8741a; --accent: #b3121d; --heading: #4a0a10;
+  }
   body { background: none; font-size: 12pt; }
   .masthead { background: none; padding: 0 0 1rem; }
   .masthead-name, .masthead-name span { color: #000 !important; text-shadow: none; }

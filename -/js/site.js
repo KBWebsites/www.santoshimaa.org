@@ -229,10 +229,19 @@ document.addEventListener('click', function (e) {
       m.querySelector('[data-share="copy"]').hidden = !navigator.clipboard;
     });
     document.title = document.querySelector('title').getAttribute('data-' + root.dataset.lang);
-    bar.querySelectorAll('button').forEach(function (b) {
+    bar.querySelectorAll('[data-set-lang]').forEach(function (b) {
       b.setAttribute('aria-pressed', b.dataset.setLang === root.dataset.lang);
     });
+    var dark = root.dataset.theme === 'dark';
+    bar.querySelector('.theme').setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
   }
+  // Dark mode follows the device until the visitor picks one here.
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest || !e.target.closest('.theme')) return;
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (err) {}
+    mark();
+  });
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-set-lang]');
     if (!b) return;

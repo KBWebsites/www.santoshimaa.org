@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-en="{{ title }}" data-hi="{{ title_tab_hi }}">{{ title }}</title>
-<script data-cfasync="false">(function(){var l;try{l=localStorage.getItem("lang")}catch(e){}if(l!=="hi"&&l!=="en")l=/^hi\b/i.test(navigator.language||"")?"hi":"en";var d=document.documentElement;d.setAttribute("data-lang",l);d.lang=l;var t=document.querySelector("title");if(t)document.title=t.getAttribute("data-"+l)})()</script>
+<script data-cfasync="false">(function(){var l;try{l=localStorage.getItem("lang")}catch(e){}if(l!=="hi"&&l!=="en")l=/^hi\b/i.test(navigator.language||"")?"hi":"en";var d=document.documentElement;d.setAttribute("data-lang",l);var m;try{m=localStorage.getItem("theme")}catch(e){}if(m!=="dark"&&m!=="light")m=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",m);d.lang=l;var t=document.querySelector("title");if(t)document.title=t.getAttribute("data-"+l)})()</script>
 <meta name="description" content="{{ page.description | default: site.description }}" />
 <meta property="og:title" content="{{ title }}" />
 <meta property="og:description" content="{{ page.description | default: site.description }}" />
@@ -32,7 +32,7 @@
 </button>
 <div class="twinkles no-print" aria-hidden="true"></div>
 <header class="masthead">
-<div class="lang-switch" hidden><button type="button" data-set-lang="hi" lang="hi" class="keep">हिंदी</button><button type="button" data-set-lang="en">English</button></div>
+<div class="lang-switch" hidden><button type="button" data-set-lang="hi" lang="hi" class="keep">हिंदी</button><button type="button" data-set-lang="en">English</button><button type="button" class="theme"></button></div>
 <a class="masthead-name" href="/"><span lang="hi" class="keep">{{ site.name_hi }}</span> <span class="name-en">{{ site.name }}</span></a>
 {% if page.hero %}
 <div class="hero">
