@@ -443,6 +443,24 @@ html[data-lang="hi"] .names-hi, .hindi ol { list-style-type: devanagari; }
 .temples h3 { column-span: all; margin: 2rem 0 1rem; padding-bottom: .4rem; border-bottom: 2px solid var(--marigold); }
 .temples p { break-inside: avoid; margin: 0 0 1.4rem; line-height: 1.5; }
 .temples strong { color: var(--heading); }
+/* Mariani: a Donate button that opens a UPI card over the page. The card
+   follows the theme; only the QR code keeps a light tile, which scanners need. */
+.temples .donate { margin: -.8rem 0 1.4rem; }
+.donate button { padding: .45rem 1.1rem; border: 0; border-radius: 999px; background: var(--sindoor); color: var(--milk); font: 600 .95rem/1.2 var(--body); cursor: pointer; }
+.donate button:hover { background: var(--maroon); }
+.donate-card { width: min(19rem, calc(100vw - 2rem)); padding: 1.4rem 1.25rem 1.3rem; border: 1px solid var(--rule); border-radius: 1rem; background: var(--surface); color: var(--ink); text-align: center; overflow-wrap: normal; box-shadow: 0 24px 60px rgba(20, 4, 6, .5); }
+.donate-card::backdrop { background: rgba(20, 4, 6, .65); }
+.donate-card:popover-open { animation: rise .25s ease-out; }
+@keyframes rise { from { opacity: 0; transform: translateY(.6rem); } }
+.donate-close { position: absolute; top: .35rem; right: .5rem; padding: .2rem .5rem; border: 0; background: none; color: var(--muted); font: 400 1.6rem/1 var(--body); cursor: pointer; }
+.donate-close:hover { color: var(--accent); }
+.temples .donate-card p { margin: 0; }
+.donate-card .donate-head { font: 400 1.25rem/1.2 var(--display); color: var(--heading); }
+.donate-card .donate-for { margin-top: .2rem; font-size: .85rem; color: var(--muted); }
+.donate-qr { display: block; width: 100%; margin: .8rem 0; border-radius: .6rem; background: #fdf8ee; fill: #2a0509; shape-rendering: crispEdges; }
+.donate-card small { color: var(--muted); }
+.donate-app { display: none; margin-top: .8rem; padding: .55rem 1rem; border-radius: 999px; background: var(--sindoor); color: var(--milk); font-weight: 600; text-decoration: none; }
+@media (hover: none) { .donate-app { display: inline-block; } }
 .near {
   display: inline-flex; align-items: center; gap: .6rem;
   margin: 0 0 1.5rem; padding: .85rem 1.4rem;
