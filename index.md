@@ -20,10 +20,10 @@ layout: default
 
 ## <span lang="hi">मरियानी, असम में उत्सव</span> <span class="en">Festival at Mariani, Assam</span>
 
-संतोषी माता का वार्षिक उत्सव पिछली बार शुक्रवार, {% include date_hi.htm date=latest.date %} {{ latest.year }} को मरियानी, जोरहाट, असम के मंदिर में मनाया गया।
+संतोषी माता का वार्षिक उत्सव पिछली बार शुक्रवार, {% include date_hi.htm date=latest.date %} {{ latest.year }} को [मरियानी, जोरहाट, असम के मंदिर](https://maps.app.goo.gl/441qxtC5GEmPxpkt6){:target="_blank" rel="noopener"} में मनाया गया।
 {: lang="hi"}
 
-The annual Santoshi Maa festival was last held at the temple in Mariani, Jorhat, Assam on Friday, {{ latest.date }} {{ latest.year }}.
+The annual Santoshi Maa festival was last held at the [temple in Mariani, Jorhat, Assam](https://maps.app.goo.gl/441qxtC5GEmPxpkt6){:target="_blank" rel="noopener"} on Friday, {{ latest.date }} {{ latest.year }}.
 {:.en}
 
 {% include gallery.htm year=latest.year images=latest.photos limit=8 alt="Santoshi Maa festival at Mariani" %}
