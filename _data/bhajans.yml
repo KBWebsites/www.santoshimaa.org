@@ -1,5 +1,5 @@
 # Audio on the Bhajans page. file is under /files/. lyrics is an optional
-# page under /lyrics/. An entry with url instead of file links to another page.
+# file in _includes/lyrics/, shown under the track when its Lyrics link is clicked. An entry with url instead of file links to another page.
 
 album_2006:
 - file: "bhajans/2006/01 Maa Santoshi Maa Jai Maa.mp3"

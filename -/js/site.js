@@ -100,7 +100,7 @@ document.querySelectorAll('.save').forEach(function (b) {
     total = time.textContent;
     second = -1;
     bar.firstChild.style.width = 0;
-    row.appendChild(bar);
+    row.insertBefore(bar, row.querySelector('.track-words'));
     audio.src = link.href;
     audio.play();
   }
@@ -130,3 +130,20 @@ document.querySelectorAll('.save').forEach(function (b) {
     else { reset(); bar.remove(); row = null; }
   });
 })();
+
+// Lyrics: the Lyrics link opens the words under its track instead of leaving the page.
+document.querySelectorAll('.track-words').forEach(function (words) {
+  var link = words.parentNode.querySelector('.track-words-link');
+  link.setAttribute('role', 'button');
+  link.setAttribute('aria-expanded', 'false');
+  link.addEventListener('click', function (e) {
+    e.preventDefault();
+    words.hidden = !words.hidden;
+    link.setAttribute('aria-expanded', String(!words.hidden));
+  });
+  // An old /lyrics/ address lands here with the song named in the hash.
+  if (link.hash === location.hash && !document.querySelector('.track-words:not([hidden])')) {
+    link.click();
+    link.parentNode.scrollIntoView();
+  }
+});

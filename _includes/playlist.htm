@@ -6,8 +6,11 @@
 {% else %}{% capture src %}/files/{{ t.file }}{% endcapture %}<li>
 <a class="track-play" href="{{ src | uri_escape }}"><span lang="hi">{{ t.title_hi }}</span> <span class="en">{{ t.title }}</span></a>
 <span class="track-time">{{ t.time }}</span>
-{% if t.lyrics %}<a class="track-link" href="/lyrics/{{ t.lyrics }}/"><span lang="hi">बोल</span> <span class="en">Lyrics</span></a>
+{% if t.lyrics %}<a class="track-link track-words-link" href="#lyrics-{{ t.lyrics }}"><span lang="hi">बोल</span> <span class="en">Lyrics</span></a>
 {% endif %}<a class="track-link" href="{{ src | uri_escape }}" download>MP3</a>
 {% if t.alt %}<a class="track-link" href="/files/{{ t.alt }}" download>AAC</a>
+{% endif %}{% if t.lyrics %}{% capture words %}{% include lyrics/{{ t.lyrics }}.md %}{% endcapture %}<div class="track-words" hidden>
+{{ words | markdownify }}
+</div>
 {% endif %}</li>
 {% endif %}{% endfor %}</ol>

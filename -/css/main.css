@@ -249,6 +249,10 @@ h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en, .request [lang="hi"] { display: b
 .playing .track-play, .paused .track-play { color: var(--sindoor); font-weight: 700; }
 .track-time { color: var(--muted); font-size: .95rem; font-variant-numeric: tabular-nums; }
 .track-link { font-size: .95rem; }
+.track-words-link[aria-expanded="true"] { font-weight: 700; }
+.track-words { flex: 0 0 calc(100% - 2.85rem); margin: .75rem 0 .5rem 2.85rem; font-size: 1rem; }
+.track-words .hindi { font-size: 1.1rem; margin-bottom: 0; }
+.track-words > :last-child, .track-words p:last-child { margin-bottom: 0; }
 .track-bar { flex: 0 0 calc(100% - 2.85rem); height: 2rem; margin: -.3rem 0 -.5rem 2.85rem; padding: .85rem 0; background: var(--rule) content-box; cursor: pointer; }
 .track-bar i { display: block; height: 100%; width: 0; background: var(--sindoor); }
 iframe { display: block; width: 100%; border: 0; margin: 0 0 1.5rem; }
