@@ -2,6 +2,7 @@
 title: Temples
 layout: default
 ---
+<div class="temples" markdown="1">
 ### Assam, India
 
 Santoshi Maa Temple  
@@ -413,3 +414,4 @@ West Bengal
 Phone: 8972696173, 9851221920
 
 ***
+</div>

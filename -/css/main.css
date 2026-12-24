@@ -155,6 +155,12 @@ iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--m
 .event-year { font: 400 2.75rem/1 var(--display); color: var(--sindoor); }
 
 /* Lists and tables */
+.temples { columns: 15rem; column-gap: 2.5rem; }
+.temples h3 { column-span: all; margin: 2rem 0 1rem; padding-bottom: .4rem; border-bottom: 2px solid var(--marigold); }
+.temples h3:first-child { margin-top: 0; }
+.temples p { break-inside: avoid; margin: 0 0 1.4rem; line-height: 1.5; }
+.temples hr { display: none; }
+
 table { border-collapse: collapse; width: 100%; margin: 0 0 1.5rem; }
 th, td { text-align: left; vertical-align: top; padding: .7rem 1rem .7rem 0; border-bottom: 1px solid var(--rule); }
 th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--marigold); }
