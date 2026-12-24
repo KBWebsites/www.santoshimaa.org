@@ -170,6 +170,8 @@ h3 { font-size: 1.45rem; margin: 2.25rem 0 .75rem; }
 h4 { font-size: 1.15rem; margin: 1.5rem 0 .25rem; }
 .content > :first-child, .page-head + h2, .page-head + h3, .page-head + div > :first-child { margin-top: 0; }
 p, ul, ol { margin: 0 0 1.1rem; }
+/* Long prose in either language runs edge to edge. */
+.content > .hindi > p:not(.verse), .content > .en > p:not(.verse) { text-align: justify; hyphens: auto; }
 
 /* Two languages. The switch in the header shows one at a time; without
    scripts both show, Hindi first. */
