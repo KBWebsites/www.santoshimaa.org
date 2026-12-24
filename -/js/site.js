@@ -131,6 +131,27 @@
   });
 })();
 
+// Share: the menu beside the title sends the page to the device's share
+// sheet, copies its link, or opens the print dialog to save it as a PDF.
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('[data-share]');
+  var menu = b && b.closest('.share');
+  document.querySelectorAll('.share[open]').forEach(function (m) {
+    if (m !== menu && !m.contains(e.target)) m.open = false;
+  });
+  if (!b) return;
+  var here = document.querySelector('link[rel="canonical"]'), url = here ? here.href : location.href;
+  if (b.dataset.share === 'copy') {
+    return navigator.clipboard.writeText(url).then(function () {
+      b.classList.add('done');
+      setTimeout(function () { b.classList.remove('done'); menu.open = false; }, 1600);
+    });
+  }
+  menu.open = false;
+  if (b.dataset.share === 'pdf') window.print();
+  else navigator.share({ title: document.title, text: document.title, url: url }).catch(function () {});
+});
+
 // Small delights: glints in the chunari, petals when the bell rings, a diya to
 // light, and a greeting on Fridays, the day of Maa's vrat.
 (function () {
@@ -202,6 +223,11 @@
     var bar = document.querySelector('.lang-switch');
     if (!bar) return;
     bar.hidden = false;
+    document.querySelectorAll('.share').forEach(function (m) {
+      m.hidden = false;
+      m.querySelector('[data-share="send"]').hidden = !navigator.share;
+      m.querySelector('[data-share="copy"]').hidden = !navigator.clipboard;
+    });
     document.title = document.querySelector('title').getAttribute('data-' + root.dataset.lang);
     bar.querySelectorAll('button').forEach(function (b) {
       b.setAttribute('aria-pressed', b.dataset.setLang === root.dataset.lang);
@@ -379,11 +405,6 @@
         if (!isNaN(d)) t.textContent = words.format(d);
       });
     }
-    // Save: open the print dialog, where the page can be saved as a PDF.
-    main.querySelectorAll('.save').forEach(function (b) {
-      b.hidden = false;
-      b.addEventListener('click', function () { window.print(); });
-    });
     playlists(main);
     soundcloud(main);
     // Lyrics: the Lyrics link opens the words under its track.

@@ -42,6 +42,7 @@
 <p class="en"><span>Maa Santoshi is Omnipresent, Omniscient and Omnipotent!</span> <span>More you remember Her with devotion, more blessings you get!</span> <span>To be blessed always, remember Maa Santoshi always!</span></p>
 </div>
 </div>
+<div class="hero-share">{% include share.htm %}</div>
 {% endif %}
 </header>
 <p class="friday no-print" hidden><span lang="hi">आज शुक्रवार है, माँ संतोषी का दिन</span> <span class="en">Today is Friday, Maa Santoshi's day</span></p>
@@ -53,4 +54,4 @@
 {% include nav.htm %}
 </nav>
 <main id="content" class="content">
-{% unless page.hero %}<div class="page-head"><h1>{% if title_hi %}<span lang="hi">{{ title_hi }}</span> <span class="en">{{ page.title }}</span>{% else %}{{ page.title }}{% endif %}</h1>{% if page.save %}<button type="button" class="save" hidden><span lang="hi">PDF सहेजें</span> <span class="en">Save as PDF</span></button>{% endif %}</div>{% endunless %}
+{% unless page.hero %}<div class="page-head"><h1>{% if title_hi %}<span lang="hi">{{ title_hi }}</span> <span class="en">{{ page.title }}</span>{% else %}{{ page.title }}{% endif %}</h1>{% include share.htm save=page.save %}</div>{% endunless %}

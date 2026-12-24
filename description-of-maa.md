@@ -1,6 +1,7 @@
 ---
 description: "Who Santoshi Maa is: the goddess of satisfaction, how she is depicted, and why devotees keep her Friday vrat."
 title: About Maa
+save: true
 layout: default
 ---
 <div class="hindi" lang="hi" markdown="1">
