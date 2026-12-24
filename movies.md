@@ -2,11 +2,9 @@
 title: Movies
 layout: default
 ---
-
-### Jai Santoshi Maa (1975)
-
-{% include video.htm id="_SjrLt7-D6Q" title="Jai Santoshi Maa (1975), full movie" %}
-
-### Jai Santoshi Maa (2006)
-
-<h3><a href="https://www.youtube.com/watch?v=miXHzWHCKe8">Watch on YouTube</a></h3>
+{% for group in site.data.films %}
+<h2><span lang="hi">{{ group.lang_hi }}</span> <span class="en">{{ group.lang }}</span></h2>
+<div class="films">
+{% for film in group.films %}{% include film.htm film=film %}
+{% endfor %}</div>
+{% endfor %}

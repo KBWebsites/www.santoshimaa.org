@@ -1,0 +1,69 @@
+# Films on the Movies page, grouped by language, in the order shown.
+# poster: file in files/movies/, portrait, 500 wide.
+# youtube and imdb are optional ids.
+
+- lang: Hindi
+  lang_hi: हिंदी
+  films:
+  - title: Jai Santoshi Maa
+    title_hi: जय संतोषी माँ
+    note: "1975"
+    note_hi: "1975"
+    poster: 1975.jpg
+    youtube: _SjrLt7-D6Q
+    imdb: tt0073191
+  - title: Solah Shukrawar
+    title_hi: सोलह शुक्रवार
+    note: "1977"
+    note_hi: "1977"
+    poster: 1977.jpg
+    imdb: tt1692097
+  - title: Sampoorna Santoshi Maa Ki Mahima
+    title_hi: संपूर्ण संतोषी माँ की महिमा
+    note: "1981"
+    note_hi: "1981"
+    poster: 1981.jpg
+    youtube: KnqSU1g29ws
+    imdb: tt3437414
+  - title: Jai Santoshi Maa
+    title_hi: जय संतोषी माँ
+    note: "2006"
+    note_hi: "2006"
+    poster: 2006.jpg
+    youtube: miXHzWHCKe8
+    imdb: tt0876126
+  - title: Jai Maa Santoshi
+    title_hi: जय माँ संतोषी
+    note: "2025"
+    note_hi: "2025"
+    poster: sagar.jpg
+    youtube: oh9VL34-SqE
+  - title: Santoshi Maa
+    title_hi: संतोषी माँ
+    note: "2015 to 2017, TV serial"
+    note_hi: "2015 से 2017, टीवी धारावाहिक"
+    poster: tv-2015.jpg
+    youtube: D41Cqzmlaqo
+    imdb: tt7972292
+
+- lang: Telugu
+  lang_hi: तेलुगु
+  films:
+  - title: Santoshi Mata Vratha Mahatyam
+    title_hi: संतोषी माता व्रत माहात्म्यम्
+    note: "1983, dubbed in Hindi as Mahima Santoshi Mata Ki"
+    note_hi: "1983, हिंदी में डब: महिमा संतोषी माता की"
+    poster: 1983.jpg
+    youtube: GQJZ31TuRLI
+    imdb: tt0263968
+
+- lang: Odia
+  lang_hi: ओड़िया
+  films:
+  - title: Sola Shukrabaar
+    title_hi: सोलह शुक्रवार
+    note: "1999"
+    note_hi: "1999"
+    poster: 1999.jpg
+    youtube: hB05bgVmxnI
+    imdb: tt1459967
