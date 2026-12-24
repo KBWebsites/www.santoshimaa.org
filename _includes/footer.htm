@@ -1,9 +1,9 @@
+</main>
+<p class="request">Devotees are requested to <a href="/contact-us/">provide the details</a> (address, contact numbers and link) of Santoshi Maa temples in their localities.</p>
 </div>
-<div id="footer-marquee">Devotees are requested to <a href="/contact-us/">provide the details</a> (address, contact numbers and link) of Santoshi Maa temples in their localities.</div>
-</div>
-<div id="footer">
-<p>{% for link in site.footer_links %}<a href="{{link.url}}">{{link.text}}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</p>
-</div>
+<footer class="footer">
+<ul>{% for link in site.footer_links %}<li><a href="{{link.url}}">{{link.text}}</a></li>{% endfor %}</ul>
+</footer>
 <script>
 (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
 (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),

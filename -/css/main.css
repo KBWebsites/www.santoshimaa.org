@@ -1,44 +1,182 @@
-*{margin:0;padding:0}
-body{margin:auto; padding:5px; width:999px; background:#600; background: linear-gradient(#300, #600 250px) no-repeat #600; font:14px Trebuchet MS,sans-serif; line-height:30px}
-img{border:0}
-h1{font-size:23px; font-weight:normal}
-a{color:#f00; text-decoration:none}
-a:hover{text-decoration:underline}
-p{text-align:justify; padding-bottom:8px; line-height: 25px}
-ul,ol{padding:0;list-style-position:inside}
-ul{list-style-type:none}
-ul li{padding-left:25px;background:url(/-/img/om.png) no-repeat 0 8px}
-th,td{padding:5px;border:1px solid #444}
-marquee{display:block}
-input[type=text],input[type=email],textarea{border:1px solid rgba(0,0,0,0.3); padding: 5px 7px; border-radius: 0; -webkit-appearance: none}
-button{padding: 10px 15px}
-hr{border: 1px solid #ccc; width: 45%; background: none; margin: 0 0 10px}
-sup,sub{font-size:10px}
+/* santoshimaa.org
+   A red chunari with bandhani dots and a gold gota edge, laid around a white sheet. */
 
-#header{text-align:center; margin:25px 0; clear:both}
-#wrapper{width: 1000px; float: left; background: #fff; background: linear-gradient(lightgray 0%, white 20%); box-shadow: 0 0 25px 1px #000; border-radius: 10px;}
-#content{float:right; width:700px; padding:15px 25px}
-#sidebar{float:left; width:200px; padding:15px 25px}
-#sidebar h1{text-align:center}
-#sidebar ul{background:#600; border-radius:10px; float:left; width:170px; margin-top:15px; padding:10px 15px}
-#sidebar ul a{color:#fff}
-#header-callout{text-align:center;font-size: 16px; background: #600; color:#fff; padding: 7px; border-radius: 10px 10px 0 0;}
-#footer-marquee{border-top: 1px solid #600; padding: 6px 0 7px; clear:both; text-align:center}
-#footer{clear:both}
-#footer p{text-align:center; color:rgba(255, 255, 255, .5); padding:10px; margin:0}
-#footer a{color: #ffe6e6;}
+:root {
+  --sindoor: #b3121d;
+  --maroon: #4a0a10;
+  --marigold: #f5a300;
+  --zari: #f8d78a;
+  --milk: #ffffff;
+  --ink: #2b1418;
+  --muted: #7a5a5e;
+  --rule: #ecd9d6;
+  --tint: #fdf1ee;
+  --display: "Rozha One", "Mukta", Georgia, serif;
+  --body: "Mukta", "Noto Sans Devanagari", system-ui, sans-serif;
+}
 
-#header h1{
-font-family: Verdana, sans-serif;
-line-height: 1em;
-color: #ffffff;
-font-weight:bold;
-font-size: 64px;
-text-shadow:0px 0px 0 rgb(213,213,213),1px 1px 0 rgb(200,200,200),2px 2px 0 rgb(188,188,188),3px 3px 0 rgb(175,175,175),4px 4px 0 rgb(162,162,162),5px 5px 0 rgb(149,149,149),6px 6px 0 rgb(137,137,137),7px 7px 0 rgb(124,124,124),8px 8px 0 rgb(111,111,111), 9px 9px 0 rgb(98,98,98),10px 10px 9px rgba(0,0,0,1),10px 10px 1px rgba(0,0,0,0.5),0px 0px 9px rgba(0,0,0,.2);}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 400 1.125rem/1.65 var(--body);
+  background-color: var(--sindoor);
+  background-image:
+    radial-gradient(circle, rgba(248, 215, 138, .34) 1.5px, transparent 2.2px),
+    radial-gradient(circle, rgba(255, 255, 255, .18) 1.5px, transparent 2.2px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+img { max-width: 100%; height: auto; border: 0; }
+a { color: var(--sindoor); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--milk); padding: .5rem 1rem; z-index: 5; }
+.skip:focus { left: 0; }
 
-.issuuembed span{display:none}
+/* Masthead */
+.masthead { text-align: center; padding: 2rem 1rem 1.75rem; }
+.masthead-name {
+  display: inline-block;
+  color: var(--milk);
+  text-decoration: none;
+  font: 400 clamp(2.5rem, 8vw, 4.75rem)/1 var(--display);
+  letter-spacing: .01em;
+  text-shadow: 0 2px 0 var(--maroon);
+}
+.masthead-name span {
+  display: block;
+  color: var(--zari);
+  font-size: .42em;
+  line-height: 1.5;
+  text-shadow: none;
+}
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 21rem) minmax(0, 27rem);
+  gap: 1rem 3rem;
+  justify-content: center;
+  align-items: center;
+  max-width: 68rem;
+  margin: 1.5rem auto 0;
+  text-align: left;
+}
+.hero img { display: block; width: 100%; }
+.hero p {
+  margin: 0;
+  color: var(--zari);
+  font: 400 clamp(1.3rem, 2.3vw, 1.75rem)/1.35 var(--display);
+}
+.hero span { display: block; }
+.hero span + span { margin-top: .9em; }
 
-#comments p{white-space: pre-wrap; margin-bottom: 16px}
-#comments b,#comments time{display:inline-block; background: rgba(0,0,0,0.1); border:1px solid rgba(0,0,0,0.3); padding: 0 10px; margin: 5px 0; box-sizing: border-box}
-#comments b{width:70%; border-right: 0}
-#comments time {width:30%; text-align: right; border-left: 0}
+/* Gold gota edge above the sheet */
+.zari {
+  max-width: 72rem;
+  height: 12px;
+  margin: 0 auto;
+  background: radial-gradient(circle at 50% 100%, var(--marigold) 9px, transparent 10px) 0 0 / 20px 12px repeat-x;
+}
+
+/* Sheet */
+.sheet {
+  max-width: 72rem;
+  margin: 0 auto;
+  background: var(--milk);
+  border-top: 5px solid var(--marigold);
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  grid-template-areas: "nav content" "request request";
+}
+.nav { grid-area: nav; padding: 2.25rem 1.5rem 2rem 2rem; background: var(--tint); }
+.content { grid-area: content; padding: 2.25rem 3rem 3rem; min-width: 0; }
+.request {
+  grid-area: request;
+  margin: 0;
+  padding: 1rem 2rem;
+  text-align: center;
+  background: var(--maroon);
+  color: var(--zari);
+  font-size: 1rem;
+}
+.request a { color: var(--milk); }
+
+/* Navigation */
+.nav-toggle, .nav-label { display: none; }
+.nav ul { list-style: none; margin: 0; padding: 0; }
+.nav a {
+  display: block;
+  padding: .3rem .75rem;
+  margin-left: -.75rem;
+  color: var(--ink);
+  text-decoration: none;
+  border-left: 4px solid transparent;
+}
+.nav a:hover { color: var(--sindoor); text-decoration: underline; }
+.nav a[aria-current] { border-left-color: var(--marigold); color: var(--sindoor); font-weight: 700; }
+
+/* Text */
+h1, h2, h3, h4 { font-family: var(--display); font-weight: 400; color: var(--maroon); line-height: 1.2; }
+h1 { font-size: clamp(2.1rem, 5vw, 3rem); margin: 0 0 1.5rem; color: var(--sindoor); }
+h2 { font-size: 1.75rem; margin: 2.5rem 0 .75rem; }
+h3 { font-size: 1.45rem; margin: 2.25rem 0 .75rem; }
+h4 { font-size: 1.15rem; margin: 1.5rem 0 .25rem; }
+.content > :first-child, h1 + h2, h1 + h3 { margin-top: 0; }
+.content h3 a, .content h2 a { color: var(--sindoor); }
+p, ul, ol { margin: 0 0 1.1rem; }
+.content > :where(p, ul, ol) { max-width: 40rem; }
+
+/* Embeds */
+iframe { display: block; width: 100%; max-width: 100%; border: 0; margin: 0 0 1.5rem; }
+iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--maroon); }
+
+/* Lists and tables */
+table { border-collapse: collapse; width: 100%; margin: 0 0 1.5rem; }
+th, td { text-align: left; vertical-align: top; padding: .7rem 1rem .7rem 0; border-bottom: 1px solid var(--rule); }
+th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--marigold); }
+
+/* Guest book */
+#comments { max-width: 40rem; }
+#comments b { font-weight: 700; color: var(--maroon); }
+#comments time { color: var(--muted); font-size: .9rem; margin-left: .6rem; }
+#comments p { white-space: pre-wrap; overflow-wrap: anywhere; margin: .15rem 0 1.1rem; padding-bottom: 1.1rem; border-bottom: 1px solid var(--rule); }
+
+/* Footer */
+.footer { padding: 1.5rem 1rem 2.5rem; }
+.footer ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.75rem; margin: 0; padding: 0; font-size: 1rem; }
+.footer a { color: var(--zari); }
+
+/* Small screens */
+@media (max-width: 52rem) {
+  body { font-size: 1.0625rem; }
+  .masthead { padding: 1.25rem 1rem; }
+  .hero { grid-template-columns: minmax(0, 17rem); text-align: center; }
+  .sheet { display: block; }
+  .content { padding: 1.5rem 1.15rem 2.25rem; }
+  .nav { display: none; padding: .5rem 1.15rem 1.25rem; }
+  .nav-toggle { display: block; position: absolute; opacity: 0; }
+  .nav-label {
+    display: block;
+    padding: .7rem 1.15rem;
+    background: var(--tint);
+    font-weight: 700;
+    color: var(--sindoor);
+    cursor: pointer;
+  }
+  .nav-label::after { content: " +"; }
+  .nav-toggle:checked + .nav-label::after { content: " \2212"; }
+  .nav-toggle:focus-visible + .nav-label { outline: 3px solid var(--marigold); outline-offset: -3px; }
+  .nav-toggle:checked ~ .nav { display: block; }
+  .nav ul { columns: 2; }
+  .nav a { padding: .45rem .75rem; }
+}
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media print {
+  body { background: none; }
+  .masthead-name { color: #000; text-shadow: none; }
+  .nav, .nav-label, .zari, .request, .footer, iframe { display: none; }
+  .sheet { display: block; border: 0; }
+}

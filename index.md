@@ -1,17 +1,10 @@
 ---
 title: Home
+hero: true
 layout: default
 css: //cdnjs.cloudflare.com/ajax/libs/jquery-nivoslider/3.2/nivo-slider.min.css
 css2: /-/css/themes/bar/bar.css
 ---
-{:style="text-align:center"}
-![Santoshi Maa](/files/home.png)
-
-{:style="color:red;font-weight:bold;text-align:center"}
-Maa Santoshi is Omnipresent, Omniscient and Omnipotent !  
-More you remember Her with devotion, more blessings you get !!  
-To be blessed always, remember Maa Santoshi always !!!  
-
 <div class="slider-wrapper theme-bar" style="width: 424px; margin: 5px auto; clear:both">
     <div id="slider" class="nivoSlider">
         <img src="/files/events/2018/a.jpg" alt="Santoshi Maa Festival at Mariani, Jorhat, Assam on 27th April, 2018">
