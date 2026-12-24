@@ -30,6 +30,7 @@
   --rule: #ecd9d6;
   --tint: #fdf1ee;
   --play: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 12'%3E%3Cpath d='M0 0l10 6-10 6z' fill='%23fff'/%3E%3C/svg%3E");
+  --pause: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 12'%3E%3Cpath d='M1 0h3v12H1zM6 0h3v12H6z' fill='%23fff'/%3E%3C/svg%3E");
   --display: "Rozha One", "Mukta", Georgia, serif;
   --body: "Mukta", "Noto Sans Devanagari", system-ui, sans-serif;
 }
@@ -233,7 +234,7 @@ h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en { display: block; }
 }
 .playing .track-play::before {
   background-position: 50% 50%;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 12'%3E%3Cpath d='M1 0h3v12H1zM6 0h3v12H6z' fill='%23fff'/%3E%3C/svg%3E");
+  background-image: var(--pause);
 }
 .playing, .paused { background: var(--tint); }
 .playing .track-play, .paused .track-play { color: var(--sindoor); font-weight: 700; }
@@ -412,6 +413,25 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   .content { padding: 0; }
   .verse { background: none; }
 }
+
+/* What is playing, once you leave the page it plays on */
+.parked { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; visibility: hidden; }
+.dock {
+  position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 5;
+  display: flex; align-items: center; gap: .6rem;
+  max-width: calc(100vw - 2rem); padding: .45rem .5rem;
+  border-radius: 999px; background: var(--maroon);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .4);
+  font: 600 1rem/1.2 var(--body);
+}
+.dock[hidden] { display: none; }
+.dock button { flex: none; width: 2.5rem; height: 2.5rem; border: 0; border-radius: 50%; cursor: pointer; }
+.dock-toggle { background: var(--sindoor) no-repeat 56% 50% / .7rem var(--play); }
+.dock-toggle.is-playing { background-position: 50% 50%; background-image: var(--pause); }
+.dock .dock-stop { background: none; color: var(--zari); font-size: 1.5rem; line-height: 1; }
+.dock-title { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--milk); text-decoration: none; }
+.dock-title:hover { color: var(--zari); }
+.has-dock body { padding-bottom: 4.5rem; }
 
 /* Keep last: hide the language that is not chosen. */
 html[data-lang="en"] [lang="hi"]:not(.keep), html[data-lang="hi"] .en { display: none; }
