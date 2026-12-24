@@ -509,12 +509,15 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   0%, 60%, 100% { opacity: 0; transform: scale(.3); }
   30% { opacity: .95; transform: scale(1) rotate(45deg); }
 }
+/* The garland is strung across as the page opens. */
+.zari { animation: unfurl 1.6s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes unfurl { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 /* On Fridays, Maa's day, a line of greeting under the name. */
 .friday { margin: -.6rem auto .9rem; padding: 0 1rem; text-align: center; color: var(--zari); font: 600 1rem/1.4 var(--body); }
 .friday::before, .friday::after { content: "\2726"; margin: 0 .6em; font-size: .8em; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .bell.ringing, .bell.ringing .bell-clapper { animation: none; }
+  .bell.ringing, .bell.ringing .bell-clapper, .zari { animation: none; }
   .twinkles { display: none; }
 }
 
