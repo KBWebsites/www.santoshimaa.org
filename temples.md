@@ -12,16 +12,12 @@ Assam
 [+91 88229 74061](tel:+918822974061)  
 [<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>]({{ site.mariani_map }}){:target="_blank" rel="noopener"}
 
-***
-
 House No. 82  
 By Lane 1  
 Anand Nagar  
 Old post office  
 Dispur, Guwahati  
 Assam
-
-***
 
 ### <span lang="hi">आंध्र प्रदेश, भारत</span> <span class="en">Andhra Pradesh, India</span>
 
@@ -30,15 +26,11 @@ Picket
 Secunderabad  
 Andhra Pradesh
 
-***
-
 Santoshi Maa Temple  
 Near Chittinagar  
 Opp. Sai Ram Theatre  
 Vijayawada  
 Andhra Pradesh
-
-***
 
 Santoshi Maa Temple  
 G.Koduru Village  
@@ -46,22 +38,16 @@ Makavarapalem Mandal
 Visakhapatnam Dist. - 531 113  
 Andhra Pradesh
 
-***
-
 Santhoshi Maatha Temple  
 Alamuru Mandal  
 Alamuru Kandrga  
 East Govedhavari  
 Andhra Pradesh
 
-***
-
 Nadakuduru Kakinada Road  
 Penuguduru  
 Andhra Pradesh  
 [<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://maps.app.goo.gl/u5UtLhkwaYyctKbF7){:target="_blank" rel="noopener"}
-
-***
 
 ### <span lang="hi">दिल्ली, भारत</span> <span class="en">Delhi, India</span>
 
@@ -69,8 +55,6 @@ Santoshi Maa Temple
 Harinagar  
 Near Bus Depot  
 Delhi
-
-***
 
 GC 28  
 G Block  
@@ -80,8 +64,6 @@ Hari Nagar
 New Delhi  
 <https://www.bhaktibharat.com/mandir/santoshi-mata-mandir-hari-nagar>
 
-***
-
 ### <span lang="hi">गुजरात, भारत</span> <span class="en">Gujarat, India</span>
 
 Koba Circle  
@@ -90,16 +72,12 @@ Ahmedabad
 Gujarat  
 <https://www.bhaktibharat.com/mandir/shankh-mandir-gandhinagar>
 
-***
-
 ### <span lang="hi">हिमाचल प्रदेश, भारत</span> <span class="en">Himachal Pradesh, India</span>
 
 Ladraur  
 Ghumarvin  
 Bilaspur  
 Himachal Pradesh
-
-***
 
 ### <span lang="hi">झारखंड, भारत</span> <span class="en">Jharkhand, India</span>
 
@@ -109,15 +87,11 @@ Near Choudhary Service Center,
 Ranchi,  
 Jharkhand - 835 217  
 
-***
-
 Mata Santoshi Mandir  
 Santoshidham  
 Chakradharpur - 833 102  
 West Singhbhum  
 Jharkhand
-
-***
 
 ### <span lang="hi">कर्नाटक, भारत</span> <span class="en">Karnataka, India</span>
 
@@ -127,8 +101,6 @@ Directions to temple:
 Landmark: IIM Bangalore / Fortis hospital on Bannerghatta Road  
 Directions: Make a left turn off Bannerghatta Road into Arekere village right after Mantri Paradise apartments. Drive about 1 km. The temple is behind Apollo Pharmacy.  
 [www.jaisanthoshimata.com](http://www.jaisanthoshimata.com)
-
-***
 
 Santoshi Mata Temple  
 Shantidham Temple Complex  
@@ -141,14 +113,10 @@ Geeta Narwani
 Ph: 9845267149  
 [<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://goo.gl/maps/WAV3cVNcSgsD2Ruw8){:target="_blank" rel="noopener"}
 
-***
-
 Jai Santoshi Mata Mandir  
 Mungnal  
 Karnataka  
 Ph: 9482106585
-
-***
 
 Seshadripuram Main Road  
 Next to Tata Indicom showroom  
@@ -156,15 +124,11 @@ Near Seshadripuram Petrol Pump
 Bangalore  
 Karnataka
 
-***
-
 No. 41 Binny Mill Road  
 Near Cottonpet  
 Bangalore - 560 053  
 Karnataka  
 Ph: 9845023999
-
-***
 
 Santoshi Mata Temple  
 94/3 Balepet  
@@ -173,8 +137,6 @@ Majestic
 Bangalore - 560 002  
 Karnataka
 
-***
-
 Beside Matrushree Hospital  
 Bangalore Road, Malapalli,  
 Chintamani,  
@@ -182,15 +144,11 @@ Karnataka - 563 125
 Landmark - Near Anjani Theatre or KSRTC Depo  
 Ph: 9916932558
 
-***
-
 Santoshi Maa Temple  
 Gollahalli Gate  
 Nelamangala  
 Bangalore – 562 123  
 India
-
-***
 
 ### <span lang="hi">मध्य प्रदेश, भारत</span> <span class="en">Madhya Pradesh, India</span>
 
@@ -198,8 +156,6 @@ Sri Santoshi Mata Temple
 Garha Bazar, Garha  
 Jabalpur  
 Madhya Pradesh
-
-***
 
 ### <span lang="hi">महाराष्ट्र, भारत</span> <span class="en">Maharastra, India</span>
 
@@ -211,29 +167,21 @@ Chinchpokli (W)
 Mumbai - 12  
 Maharastra
 
-***
-
 Shree Santoshimataji Mandir  
 486 M. Aazad Road, Ladi Bazar  
 Mumbai - 4  
 Maharastra  
 Tel: 23857356
 
-***
-
 Santoshi Mata Temple  
 Mulund West  
 Close to Check Naka  
 Thane, Maharashtra
 
-***
-
 Santoshi Mata Temple  
 Ashagadh  
 Dahanu  
 Maharashtra
-
-***
 
 Santoshi Mata Mandir  
 Aalandi  
@@ -246,8 +194,6 @@ Go to Pune Corporation PMPL Bus Stop
 Catch Aalandi Bus  
 Contact: +91 99223 33201
 
-***
-
 ### <span lang="hi">ओडिशा, भारत</span> <span class="en">Odisha, India</span>
 
 Shri Santoshi Maa Mandir,  
@@ -256,15 +202,11 @@ Manik Ghose Bajar,
 Cuttack - 753002  
 Odisha
 
-***
-
 Santoshi Mata Mandir,  
 Main Cuttack - Puri Road,  
 Bomikhal,  
 Bhubaneswar - 751006  
 Odisha
-
-***
 
 Bachhada  
 Post - Jagannathpur  
@@ -272,15 +214,11 @@ Via - Anantpur
 Bhadrak - 756 046  
 Odisha
 
-***
-
 Santoshi Maa Temple  
 Bijupur  
 Berhampur - 760001  
 Odisha  
 [<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://goo.gl/maps/QnNgv6bt5Ahxz1kZ9){:target="_blank" rel="noopener"}
-
-***
 
 ### <span lang="hi">पंजाब, भारत</span> <span class="en">Punjab, India</span>
 
@@ -290,8 +228,6 @@ Karoran,
 Rupnagar,  
 Punjab
 
-***
-
 ### <span lang="hi">राजस्थान, भारत</span> <span class="en">Rajasthan, India</span>
 
 Pragat Santoshi Maa Temple  
@@ -299,14 +235,10 @@ Lall Sagar
 Jodhpur  
 Rajasthan
 
-***
-
 Santoshi Mata Mandir  
 Police Line  
 Bhilwara  
 Rajasthan
-
-***
 
 ### <span lang="hi">तमिलनाडु, भारत</span> <span class="en">Tamil Nadu, India</span>
 
@@ -315,8 +247,6 @@ Chennai
 Tamil Nadu  
 Tel: 42016638 (city code 044)
 
-***
-
 Sri Santhoshi Matha Temple,  
 A/137 A, Santhoshi Nivash,  
 Jai Nagar, Thiruverumbur,  
@@ -324,8 +254,6 @@ Trichy - 620 013
 Ph : 93451 02411 & 0431 3291434  
 Email : <mail@srijaisanthoshi.com>  
 Website : [www.srijaisanthoshi.com](http://www.srijaisanthoshi.com/)
-
-***
 
 ### <span lang="hi">तेलंगाना, भारत</span> <span class="en">Telangana, India</span>
 
@@ -338,13 +266,9 @@ Telangana
 Phone: 099490 11322  
 [<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://www.vidteq.com/Hyderabad/Sree-Santoshi-Mata-Temple/Story?id=98207987){:target="_blank" rel="noopener"}
 
-***
-
 Hunter Road  
 Warangal City  
 Telangana
-
-***
 
 Santoshi Temple  
 Kutbi Guda, Kachiguda  
@@ -352,14 +276,10 @@ Hyderabad - 500027
 Telangana  
 +91 96188 83828
 
-***
-
 Sangareddy District  
 Zaheerabad Town  
 Telangana State  
 Phone: 9676171118
-
-***
 
 ### <span lang="hi">उत्तर प्रदेश, भारत</span> <span class="en">Uttar Pradesh, India</span>
 
@@ -370,14 +290,10 @@ Bindki-Amuli Road,
 Fatehpur District  
 Uttar Pradesh
 
-***
-
 Village Rataniyapur,  
 Teh. Derapur,  
 Dist. Kanpur Rural  
 Uttar Pradesh
-
-***
 
 Sri Santoshi Mata Mandir,  
 Opp. to Reserve Bank of India,  
@@ -387,14 +303,10 @@ M.G. Road,
 Kanpur Nagar,  
 Uttar Pradesh
 
-***
-
 At Maansi Ganga  
 P.O. - Goverdhan  
 Mathura - 281 502  
 Uttar Pradesh
-
-***
 
 ### <span lang="hi">पश्चिम बंगाल, भारत</span> <span class="en">West Bengal, India</span>
 
@@ -405,8 +317,6 @@ Chitra Cinema Hall
 Asansol District  
 Burdwan, West Bengal 
 
-***
-
 C.M.E Gate  
 South Side  
 Kharagpur - 721 301  
@@ -414,5 +324,4 @@ West Midnapore District
 West Bengal  
 Phone: 8972696173, 9851221920
 
-***
 </div>
