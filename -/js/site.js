@@ -198,6 +198,24 @@
 
   // Everything that belongs to one page's content.
   function setup(main) {
+    // Events: mark the year on screen in the row of years, and keep its chip in view.
+    var bar = main.querySelector('.years-stick');
+    if (bar && window.IntersectionObserver) {
+      var seen = {};
+      var events = Array.prototype.slice.call(main.querySelectorAll('.event'));
+      var watch = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { seen[en.target.id] = en.isIntersecting; });
+        var now = events.filter(function (s) { return seen[s.id]; }).pop();
+        if (!now || now.id === seen.now) return;
+        seen.now = now.id;
+        bar.querySelectorAll('a').forEach(function (a) {
+          if (a.hash !== '#' + now.id) return a.removeAttribute('aria-current');
+          a.setAttribute('aria-current', 'true');
+          bar.scrollLeft += a.getBoundingClientRect().left - bar.getBoundingClientRect().left - (bar.clientWidth - a.offsetWidth) / 2;
+        });
+      }, { rootMargin: '-25% 0px -60% 0px' });
+      events.forEach(function (s) { watch.observe(s); });
+    }
     // Guest book: show each message's date in words.
     var times = main.querySelectorAll('#comments time');
     if (times.length) {
