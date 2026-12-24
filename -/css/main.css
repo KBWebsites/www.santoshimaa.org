@@ -602,11 +602,15 @@ th { font-weight: 700; color: var(--heading); border-bottom: 2px solid var(--mar
   cursor: pointer;
 }
 .diya svg { width: 3.4rem; overflow: visible; transition: filter .6s; }
+/* The invitation is a hint, not a label: small, faint and slowly breathing.
+   Once lit it goes; its space stays so nothing jumps. */
+.diya-off { font-weight: 400; font-size: .8rem; letter-spacing: .04em; opacity: .7; animation: hint 3.6s ease-in-out infinite; }
+.diya:hover .diya-off, .diya:focus-visible .diya-off { opacity: 1; animation: none; }
+.diya.lit .diya-off { visibility: hidden; }
+@keyframes hint { 50% { opacity: .35; } }
 .diya-flame { transform-box: fill-box; transform-origin: 50% 100%; transform: scale(0); transition: transform .5s cubic-bezier(.3, 1.6, .5, 1); }
 .diya.lit .diya-flame { transform: scale(1); animation: flicker 1.7s ease-in-out .5s infinite; }
 .diya.lit svg { filter: drop-shadow(0 -4px 14px rgba(255, 196, 70, .85)); }
-.diya-on, .diya.lit .diya-off { display: none; }
-.diya.lit .diya-on { display: inline; }
 @keyframes flicker {
   0%, 100% { transform: scale(1); }
   25% { transform: scale(.93, 1.07) skewX(2deg); }
@@ -615,7 +619,7 @@ th { font-weight: 700; color: var(--heading); border-bottom: 2px solid var(--mar
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .bell.ringing, .bell.ringing .bell-clapper, .zari, .diya.lit .diya-flame { animation: none; }
+  .bell.ringing, .bell.ringing .bell-clapper, .zari, .diya.lit .diya-flame, .diya-off { animation: none; }
   .twinkles, .petals { display: none; }
 }
 
