@@ -41,10 +41,15 @@
 })();
 
 // Guest book: show each message's date in words.
-document.querySelectorAll('#comments time').forEach(function (t) {
-  var d = new Date(t.getAttribute('datetime'));
-  if (!isNaN(d)) t.textContent = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
-});
+(function () {
+  var times = document.querySelectorAll('#comments time');
+  if (!times.length) return;
+  var words = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+  times.forEach(function (t) {
+    var d = new Date(t.getAttribute('datetime'));
+    if (!isNaN(d)) t.textContent = words.format(d);
+  });
+})();
 
 // Language switch: show Hindi or English, and remember the choice.
 (function () {
@@ -52,9 +57,8 @@ document.querySelectorAll('#comments time').forEach(function (t) {
   var bar = document.querySelector('.lang-switch');
   if (!bar) return;
   var buttons = bar.querySelectorAll('button');
-  var title = document.querySelector('title');
   function mark() {
-    if (title) document.title = title.getAttribute('data-' + root.dataset.lang);
+    document.title = document.querySelector('title').getAttribute('data-' + root.dataset.lang);
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.setLang === root.dataset.lang); });
   }
   buttons.forEach(function (b) {
@@ -83,14 +87,18 @@ document.querySelectorAll('.save').forEach(function (b) {
   bar.className = 'track-bar';
   bar.appendChild(document.createElement('i'));
   var row = null;
+  var time = null;
   var total = '';
+  var second = -1;
   function clock(s) { s = Math.floor(s); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
-  function time() { return row.querySelector('.track-time'); }
   function state(name) { row.classList.remove('playing', 'paused'); if (name) row.classList.add(name); }
+  function reset() { state(''); time.textContent = total; }
   function start(link) {
-    if (row) { state(''); time().textContent = total; }
+    if (row) reset();
     row = link.parentNode;
-    total = time().textContent;
+    time = row.querySelector('.track-time');
+    total = time.textContent;
+    second = -1;
     bar.firstChild.style.width = 0;
     row.appendChild(bar);
     audio.src = link.href;
@@ -109,15 +117,16 @@ document.querySelectorAll('.save').forEach(function (b) {
     if (audio.duration) audio.currentTime = audio.duration * (e.clientX - r.left) / r.width;
   });
   audio.addEventListener('play', function () { state('playing'); });
-  audio.addEventListener('pause', function () { state('paused'); });
+  audio.addEventListener('pause', function () { if (row) state('paused'); });
   audio.addEventListener('timeupdate', function () {
-    if (!audio.duration) return;
+    if (!row || !audio.duration) return;
     bar.firstChild.style.width = 100 * audio.currentTime / audio.duration + '%';
-    time().textContent = clock(audio.currentTime) + ' / ' + total;
+    var now = Math.floor(audio.currentTime);
+    if (now !== second) { second = now; time.textContent = clock(now) + ' / ' + total; }
   });
   audio.addEventListener('ended', function () {
-    var next = row.nextElementSibling;
-    if (next) start(next.querySelector('.track-play'));
-    else { state(''); time().textContent = total; bar.remove(); row = null; }
+    var next = row.nextElementSibling && row.nextElementSibling.querySelector('.track-play');
+    if (next) start(next);
+    else { reset(); bar.remove(); row = null; }
   });
 })();
