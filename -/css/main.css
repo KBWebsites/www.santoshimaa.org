@@ -494,7 +494,26 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   .lb-prev, .lb-next { top: auto; bottom: 1rem; }
 }
 
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bell.ringing, .bell.ringing .bell-clapper { animation: none; } }
+/* Delights. Gold glints in the chunari, each twinkling at its own pace. */
+.twinkles { position: absolute; top: 0; left: 0; right: 0; height: 15rem; overflow: hidden; pointer-events: none; }
+.twinkles i {
+  position: absolute;
+  width: var(--s);
+  height: var(--s);
+  background: var(--zari);
+  opacity: 0;
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+  animation: twinkle var(--d) ease-in-out var(--w) infinite;
+}
+@keyframes twinkle {
+  0%, 60%, 100% { opacity: 0; transform: scale(.3); }
+  30% { opacity: .95; transform: scale(1) rotate(45deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .bell.ringing, .bell.ringing .bell-clapper { animation: none; }
+  .twinkles { display: none; }
+}
 
 @media print {
   body { background: none; font-size: 12pt; }

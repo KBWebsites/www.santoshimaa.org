@@ -131,6 +131,25 @@
   });
 })();
 
+// Small delights: glints in the chunari, petals when the bell rings, a diya to
+// light, and a greeting on Fridays, the day of Maa's vrat.
+(function () {
+  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var friday = new Date().getDay() === 5;
+  function rand(a, b) { return a + Math.random() * (b - a); }
+
+  // Glints keep to the sides, clear of the name. Fridays get twice as many.
+  var sky = document.querySelector('.twinkles');
+  if (sky && !calm) {
+    for (var i = 0; i < (friday ? 32 : 16); i++) {
+      var s = document.createElement('i');
+      s.style.cssText = 'left:' + (i % 2 ? rand(73, 98) : rand(1, 26)) + '%;top:' + rand(8, 92) + '%;--s:' +
+        rand(6, 14) + 'px;--d:' + rand(2.4, 5.5) + 's;--w:-' + rand(0, 5) + 's';
+      sky.appendChild(s);
+    }
+  }
+})();
+
 (function () {
   var root = document.documentElement;
 
