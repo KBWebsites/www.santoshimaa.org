@@ -4,6 +4,10 @@ save: true
 title: Vrat Katha
 layout: default
 ---
+### <span lang="hi">कथा सुनें</span> <span class="en">Audio Katha</span> {#audio}
+{:.no-print}
+<iframe width="100%" height="166" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/159950849&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false"></iframe>
+
 <div class="hindi" lang="hi" markdown="1">
 
 ## संतोषी माता शुक्रवार व्रत कथा
@@ -85,8 +89,3 @@ They went home, and a few days later Friday came again. She said, "I have to per
 By Mata's grace, in the ninth month she was blessed with a son as beautiful as the moon. Having received her son, she began going to Mataji's temple every day. Maa thought, "She comes every day. Why should I not go to her house today? Let me see her home for myself." Thinking this, Mata took on a fearsome form: a face smeared with gur and chana, lips above it like an elephant's trunk, and flies buzzing over them. The moment she set foot on the threshold, the mother-in-law screamed, "Look, some witch or demoness is coming! Boys, drive her away, or she will eat someone up!" The boys began to drive her away, and shouting, began to shut the window. The daughter-in-law was watching through the skylight. Wild with joy, she began to cry out, "Today my Mataji has come to my house!" She took the baby from her breast. At this the mother-in-law's anger burst out. She said, "You wretch, what have you seen that makes you so frantic? You have thrown the child down!" Just then, by Maa's power, boys and more boys could be seen everywhere. The daughter-in-law said, "Mother, this is Santoshi Mata, whose vrat I keep." Saying this, she quickly threw open all the doors. Everyone clasped Mataji's feet and pleaded, "O Mata, we are foolish, we are ignorant. We do not know the method of your vrat. In breaking your vrat we have done a great wrong. Mother of the world, forgive our offence." In this way Mata was pleased. As Mata was pleased and rewarded the daughter-in-law, so may she reward everyone, and may the heart's wish of whoever reads this be fulfilled.
 
 </div>
-
-
-### <span lang="hi">कथा सुनें</span> <span class="en">Audio Katha</span> {#audio}
-{:.no-print}
-<iframe width="100%" height="166" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/159950849&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false"></iframe>
