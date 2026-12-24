@@ -62,3 +62,9 @@ document.querySelectorAll('#comments time').forEach(function (t) {
   bar.hidden = false;
   mark();
 })();
+
+// Save: open the print dialog, where the page can be saved as a PDF.
+document.querySelectorAll('.save').forEach(function (b) {
+  b.hidden = false;
+  b.addEventListener('click', function () { window.print(); });
+});

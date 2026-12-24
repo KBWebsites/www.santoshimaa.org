@@ -1,4 +1,5 @@
 ---
+save: true
 title: Aarti Lyrics
 layout: default
 title_hi: आरती के बोल

@@ -1,4 +1,5 @@
 ---
+save: true
 title: Lal Chudiyan Lyrics
 layout: default
 title_hi: लाल चूड़ियाँ के बोल

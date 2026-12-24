@@ -1,4 +1,5 @@
 ---
+save: true
 title: Yahaan Wahaan Lyrics
 layout: default
 title_hi: यहाँ वहाँ के बोल

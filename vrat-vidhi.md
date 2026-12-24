@@ -1,4 +1,5 @@
 ---
+save: true
 title: Vrat Vidhi
 layout: default
 ---
@@ -33,5 +34,3 @@ For the vrat (fast) and puja, place a small bowl of gur (jaggery) and chana (roa
 At the udyapan (the concluding ceremony) of the vrat, offer two and a half seers of khaja, rich flaky puris, a chana dish and kheer. On this day, at the time of the katha, set out the food offering, light a ghee lamp, call out "Santoshi Mata ki Jai" again and again, and break a coconut. Do not eat anything sour on this day. Eating sour things brings Mata's anger. So on the day of the udyapan, do not put anything sour in any of the dishes offered. Do not eat it yourself, and do not let anyone else eat it. On this day, feed eight boys. If boys of the household and family are available, the sons of your husband's younger and elder brothers, invite them first. If they are not available, invite the boys of relatives, Brahmins or neighbours. After feeding them, give them dakshina according to your means. Do not give cash or anything sour. The person keeping the vrat should listen to the katha and eat one meal that day, of the food offered as prasad.
 
 </div>
-
-### [Download Vrat Vidhi in PDF](/files/vrat-vidhi.pdf)

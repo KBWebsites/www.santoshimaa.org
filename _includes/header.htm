@@ -34,4 +34,4 @@
 {% include nav.htm %}
 </nav>
 <main id="content" class="content">
-{% unless page.hero %}<h1>{% if title_hi %}<span lang="hi">{{ title_hi }}</span> <span class="en">{{ page.title }}</span>{% else %}{{ page.title }}{% endif %}</h1>{% endunless %}
+{% unless page.hero %}<div class="page-head"><h1>{% if title_hi %}<span lang="hi">{{ title_hi }}</span> <span class="en">{{ page.title }}</span>{% else %}{{ page.title }}{% endif %}</h1>{% if page.save %}<button type="button" class="save" hidden><span lang="hi">PDF सहेजें</span> <span class="en">Save as PDF</span></button>{% endif %}</div>{% endunless %}

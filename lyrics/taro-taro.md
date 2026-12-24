@@ -1,4 +1,5 @@
 ---
+save: true
 title: Taro Taro Lyrics
 layout: default
 title_hi: तारो तारो के बोल

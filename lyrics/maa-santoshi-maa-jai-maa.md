@@ -1,4 +1,5 @@
 ---
+save: true
 title: Maa Santoshi Maa Jai Maa Lyrics
 layout: default
 title_hi: माँ संतोषी माँ जय माँ के बोल
