@@ -142,6 +142,13 @@ iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--m
 .gallery img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .gallery a:hover img { opacity: .88; }
 
+/* Events */
+.years { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; padding: 0; margin: 0 0 1rem; max-width: none; }
+.years a { font-weight: 600; }
+.event { border-top: 1px solid var(--rule); padding-top: 1.25rem; margin-top: 2rem; scroll-margin-top: 1rem; }
+.event h2 { margin: 0 0 1rem; font: 400 1.1rem/1.3 var(--body); color: var(--muted); display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+.event-year { font: 400 2.75rem/1 var(--display); color: var(--sindoor); }
+
 /* Lists and tables */
 table { border-collapse: collapse; width: 100%; margin: 0 0 1.5rem; }
 th, td { text-align: left; vertical-align: top; padding: .7rem 1rem .7rem 0; border-bottom: 1px solid var(--rule); }
