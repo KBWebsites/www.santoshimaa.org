@@ -1,4 +1,5 @@
 ---
+description: "Pictures of Santoshi Maa: murtis, paintings and posters."
 title: Photo Gallery
 layout: default
 ---

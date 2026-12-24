@@ -1,4 +1,5 @@
 ---
+description: "Shri Santoshi Mata Chalisa in Hindi with the English meaning, and a video to follow along."
 save: true
 title: Chalisa
 layout: default

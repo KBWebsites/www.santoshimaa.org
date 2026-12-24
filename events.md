@@ -1,4 +1,5 @@
 ---
+description: "Photos and videos from the annual Santoshi Maa festival at the temple in Mariani, Jorhat, Assam, from 2010 to today."
 title: Events
 layout: default
 ---

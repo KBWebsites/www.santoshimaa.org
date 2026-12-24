@@ -1,4 +1,5 @@
 ---
+description: "The 108 names of Santoshi Mata (Ashtottara Shatanamavali) in Hindi and roman script."
 save: true
 title: 108 Names
 layout: default

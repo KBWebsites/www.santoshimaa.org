@@ -1,4 +1,5 @@
 ---
+description: "Santoshi Mata ki aarti in Hindi, with the English meaning and phonetic text."
 save: true
 title: Aarti
 layout: default

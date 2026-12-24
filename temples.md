@@ -1,4 +1,5 @@
 ---
+description: "Santoshi Maa temples across India, state by state, with addresses, phone numbers and map links."
 title: Temples
 layout: default
 ---

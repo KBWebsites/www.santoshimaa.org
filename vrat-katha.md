@@ -1,4 +1,5 @@
 ---
+description: "The Santoshi Mata Friday vrat katha in full, in Hindi and English, to read or listen to."
 save: true
 title: Vrat Katha
 layout: default

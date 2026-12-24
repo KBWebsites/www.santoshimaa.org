@@ -1,4 +1,5 @@
 ---
+description: "Messages and prayers left by devotees of Santoshi Maa."
 title: Guest Book
 layout: default
 id: santoshimaa

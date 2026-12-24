@@ -1,4 +1,5 @@
 ---
+description: "How to keep the Santoshi Mata Friday vrat: the puja and katha, the gur and chana offering, the rule against sour food, and the udyapan, in Hindi and English."
 save: true
 title: Vrat Vidhi
 layout: default
