@@ -539,9 +539,9 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   0%, 60%, 100% { opacity: 0; transform: scale(.3); }
   30% { opacity: .95; transform: scale(1) rotate(45deg); }
 }
-/* The garland is strung across as the page opens. */
-.zari { animation: unfurl 1.6s cubic-bezier(.2, .7, .2, 1) both; }
-@keyframes unfurl { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+/* The garland's flowers open together as the page opens. */
+.zari { animation: bloom .7s cubic-bezier(.3, 1.5, .5, 1) both; }
+@keyframes bloom { from { opacity: 0; transform: scale(.96, 0); } }
 /* Ringing the bell showers marigold petals. */
 .petals { position: fixed; inset: 0; z-index: 6; overflow: hidden; pointer-events: none; }
 .petals i {
