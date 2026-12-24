@@ -4,13 +4,13 @@
 <footer class="footer">
 <ul>{% for link in site.footer_links %}<li><a href="{{link.url}}">{{link.text}}</a></li>{% endfor %}</ul>
 </footer>
-<dialog class="lightbox" aria-label="Photo">
+<dialog class="lightbox" aria-label="Photo" tabindex="-1">
 <img alt="" />
 <button type="button" class="lb-prev" aria-label="Previous photo">&lsaquo;</button>
 <button type="button" class="lb-next" aria-label="Next photo">&rsaquo;</button>
 <button type="button" class="lb-close" aria-label="Close">&times;</button>
 </dialog>
-<script src="/-/js/site.js?1" defer></script>
+<script src="/-/js/site.js?2" defer></script>
 <script>
 (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
 (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),

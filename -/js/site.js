@@ -3,6 +3,8 @@
   var box = document.querySelector('.lightbox');
   if (!box || !box.showModal) return;
   var img = box.querySelector('img');
+  var prev = box.querySelector('.lb-prev');
+  var next = box.querySelector('.lb-next');
   var links = [];
   var at = 0;
 
@@ -19,16 +21,17 @@
     links = Array.prototype.slice.call(a.parentNode.querySelectorAll('a'));
     show(links.indexOf(a));
     box.showModal();
+    box.focus();
   });
 
-  box.querySelector('.lb-prev').addEventListener('click', function () { show(at - 1); });
-  box.querySelector('.lb-next').addEventListener('click', function () { show(at + 1); });
+  prev.addEventListener('click', function () { show(at - 1); });
+  next.addEventListener('click', function () { show(at + 1); });
   box.querySelector('.lb-close').addEventListener('click', function () { box.close(); });
   box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
   box.addEventListener('close', function () { img.removeAttribute('src'); });
   box.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowLeft') show(at - 1);
-    if (e.key === 'ArrowRight') show(at + 1);
+    if (e.key === 'ArrowLeft') { prev.focus(); show(at - 1); }
+    if (e.key === 'ArrowRight') { next.focus(); show(at + 1); }
   });
 })();
 
