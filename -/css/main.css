@@ -159,6 +159,31 @@ table { border-collapse: collapse; width: 100%; margin: 0 0 1.5rem; }
 th, td { text-align: left; vertical-align: top; padding: .7rem 1rem .7rem 0; border-bottom: 1px solid var(--rule); }
 th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--marigold); }
 
+/* Forms */
+.form { display: grid; gap: .35rem; max-width: 34rem; }
+.form label { font-weight: 600; margin-top: .75rem; }
+.form input, .form textarea {
+  font: inherit;
+  color: inherit;
+  width: 100%;
+  padding: .6rem .75rem;
+  border: 1px solid #b99a9a;
+  border-radius: 4px;
+  background: var(--milk);
+}
+.form button {
+  justify-self: start;
+  margin-top: 1rem;
+  font: 700 1.05rem var(--body);
+  color: var(--milk);
+  background: var(--sindoor);
+  border: 0;
+  border-radius: 4px;
+  padding: .7rem 1.5rem;
+  cursor: pointer;
+}
+.form button:hover { background: var(--maroon); }
+
 /* Guest book */
 #comments { max-width: 40rem; }
 #comments b { font-weight: 700; color: var(--maroon); }
