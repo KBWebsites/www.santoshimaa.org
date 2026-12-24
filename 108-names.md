@@ -116,3 +116,4 @@ layout: default
 106. Vriddhmaata
 107. Yati
 108. Yuvati
+{:.names}
