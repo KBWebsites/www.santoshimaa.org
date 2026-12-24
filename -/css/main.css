@@ -212,8 +212,12 @@ h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en, .request [lang="hi"] { display: b
 .film-songs:hover { background: var(--tint); }
 .film { scroll-margin-top: 1rem; }
 .film:target img { outline: 4px solid var(--marigold); outline-offset: 3px; }
-/* Bhajans: playable track lists */
-.album-note { margin: -.35rem 0 1rem; color: var(--muted); }
+/* Bhajans: album heading with its poster, and playable track lists */
+.album { display: flex; align-items: center; gap: 1.1rem; margin: 2.75rem 0 1rem; scroll-margin-top: 1rem; }
+.years + .album { margin-top: 0; }
+.album img { display: block; width: 4.5rem; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 4px; box-shadow: 0 3px 10px rgba(40, 4, 8, .3); }
+.album h3 { margin: 0; }
+.album-note { margin: .2rem 0 0; color: var(--muted); }
 .playlist { list-style: none; margin: 0 0 1.5rem; padding: 0; counter-reset: track; border-top: 1px solid var(--rule); }
 .playlist li { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem 1rem; padding: .55rem .5rem .55rem 0; border-bottom: 1px solid var(--rule); counter-increment: track; }
 .track-play { flex: 1 1 12rem; display: flex; align-items: center; gap: .75rem; color: var(--ink); text-decoration: none; font-weight: 500; }
