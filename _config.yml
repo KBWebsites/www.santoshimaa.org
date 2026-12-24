@@ -39,8 +39,8 @@ nav:
 - text: Bhajans
   hi: भजन
   url: /bhajans/
-- text: Movies
-  hi: फ़िल्में
+- text: Movies and TV
+  hi: फ़िल्में और टीवी
   url: /movies/
 - text: Chalisa
   hi: चालीसा
