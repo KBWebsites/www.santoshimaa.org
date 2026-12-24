@@ -1,5 +1,5 @@
 ---
-description: "Write to the people who run this site, or send the details of a Santoshi Maa temple to add to the temples list."
+description: "Write to the people who run this site."
 title: Contact Us
 layout: default
 ---

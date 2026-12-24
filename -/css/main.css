@@ -124,20 +124,10 @@ html[data-lang="hi"] .masthead-name [lang="hi"] {
   border-bottom: 5px solid var(--marigold);
   display: grid;
   grid-template-columns: 15rem minmax(0, 1fr);
-  grid-template-areas: "nav content" "request request";
+  grid-template-areas: "nav content";
 }
 .nav { grid-area: nav; padding: 2.25rem 1.5rem 2rem 2rem; background: var(--tint); }
 .content { grid-area: content; padding: 2.25rem 3rem 3rem; min-width: 0; }
-.request {
-  grid-area: request;
-  margin: 0;
-  padding: 1rem 2rem;
-  text-align: center;
-  background: var(--maroon);
-  color: var(--zari);
-  font-size: 1rem;
-}
-.request a { color: var(--milk); }
 
 /* Navigation */
 .nav-toggle, .nav-label { display: none; }
@@ -182,7 +172,7 @@ p, ul, ol { margin: 0 0 1.1rem; }
 
 /* Two languages. The switch in the header shows one at a time; without
    scripts both show, Hindi first. */
-h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en, .request [lang="hi"] { display: block; }
+h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en { display: block; }
 .event h2 .en { display: inline; }
 .lang-switch { display: flex; justify-content: flex-end; gap: .4rem; max-width: 64rem; margin: -.75rem auto .75rem; }
 .lang-switch button {
@@ -405,7 +395,7 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   body { background: none; font-size: 12pt; }
   .masthead { background: none; padding: 0 0 1rem; }
   .masthead-name, .masthead-name span { color: #000 !important; text-shadow: none; }
-  .nav, .nav-label, .zari, .request, .footer, .lang-switch, .save, .no-print, iframe { display: none; }
+  .nav, .nav-label, .zari, .footer, .lang-switch, .save, .no-print, iframe { display: none; }
   .sheet { display: block; border: 0; max-width: none; }
   .content { padding: 0; }
   .verse { background: none; }
