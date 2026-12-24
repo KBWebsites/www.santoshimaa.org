@@ -27,8 +27,10 @@
   --milk: #ffffff;
   --ink: #2b1418;
   --muted: #7a5a5e;
-  --rule: #ecd9d6;
-  --tint: #fdf1ee;
+  --paper: #fdf8ee;
+  --gold: #a8741a;
+  --rule: #eadcc0;
+  --tint: #f8eedb;
   --play: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 12'%3E%3Cpath d='M0 0l10 6-10 6z' fill='%23fff'/%3E%3C/svg%3E");
   --pause: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 12'%3E%3Cpath d='M1 0h3v12H1zM6 0h3v12H6z' fill='%23fff'/%3E%3C/svg%3E");
   --display: "Rozha One", "Mukta", Georgia, serif;
@@ -73,6 +75,8 @@ a:hover { text-decoration-thickness: 2px; }
   line-height: 1.5;
   text-shadow: none;
 }
+/* Under the Hindi name the English one is a quiet, widely spaced label. */
+html[data-lang="hi"] .masthead-name .name-en { font: 600 .21em/2.4 var(--body); letter-spacing: .34em; text-transform: uppercase; margin-right: -.34em; }
 html[data-lang="hi"] .masthead-name [lang="hi"] {
   color: inherit;
   font-size: 1em;
@@ -120,7 +124,7 @@ html[data-lang="hi"] .masthead-name [lang="hi"] {
 .sheet {
   max-width: 64rem;
   margin: 0 auto;
-  background: var(--milk);
+  background: var(--paper);
   border-top: 5px solid var(--marigold);
   border-bottom: 5px solid var(--marigold);
   display: grid;
@@ -157,6 +161,16 @@ html[data-lang="hi"] .masthead-name [lang="hi"] {
 h1, h2, h3, h4 { font-family: var(--display); font-weight: 400; color: var(--maroon); line-height: 1.2; }
 h1 { font-size: clamp(2.1rem, 5vw, 3rem); margin: 0; color: var(--sindoor); }
 .page-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; margin: 0 0 1.5rem; }
+/* Under each title: a four-petal flower and a fine gold rule, as in a printed prayer book. */
+.page-head::after {
+  content: "";
+  flex-basis: 100%;
+  height: 1rem;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='%23a8741a'%3E%3Cellipse cx='10' cy='4.5' rx='2.6' ry='4.3'/%3E%3Cellipse cx='10' cy='15.5' rx='2.6' ry='4.3'/%3E%3Cellipse cx='4.5' cy='10' rx='4.3' ry='2.6'/%3E%3Cellipse cx='15.5' cy='10' rx='4.3' ry='2.6'/%3E%3C/g%3E%3Ccircle cx='10' cy='10' r='2.2' fill='%23b3121d'/%3E%3C/svg%3E") 0 50% / 1rem no-repeat,
+    linear-gradient(var(--gold), var(--gold)) 1.5rem 50% / calc(100% - 1.5rem) 1px no-repeat;
+  opacity: .8;
+}
 .save, .lang-switch button { font: 600 .95rem/1 var(--body); border-radius: 999px; cursor: pointer; }
 .save {
   padding: .6rem 1rem .6rem 2.3rem;
@@ -272,6 +286,8 @@ iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--m
 .names-hi { columns: 17rem; column-gap: 2rem; padding-left: 2.6rem; }
 .names-hi li { break-inside: avoid; overflow-wrap: anywhere; padding-left: .25rem; }
 .names-hi li::marker { color: var(--muted); font-size: .8em; }
+/* Hindi counts in its own numerals. */
+html[data-lang="hi"] .names-hi, .hindi ol { list-style-type: devanagari; }
 
 /* Photo grids */
 .gallery {
@@ -308,7 +324,7 @@ iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--m
   scrollbar-width: none;
   margin: 0 calc(-1 * var(--pad)) 1rem;
   padding: .6rem var(--pad);
-  background: var(--milk);
+  background: var(--paper);
   border-bottom: 1px solid var(--rule);
 }
 .years-stick::-webkit-scrollbar { display: none; }
