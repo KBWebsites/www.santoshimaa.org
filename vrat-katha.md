@@ -4,13 +4,9 @@ save: true
 title: Vrat Katha
 layout: default
 ---
-### <span lang="hi">कथा सुनें</span> <span class="en">Audio Katha</span> {#audio}
-{:.no-print}
-<iframe allow="autoplay" width="100%" height="166" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/159950849&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false"></iframe>
+<iframe id="audio" title="Audio Katha" allow="autoplay" width="100%" height="166" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/159950849&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false"></iframe>
 
 <div class="hindi" lang="hi" markdown="1">
-
-## संतोषी माता शुक्रवार व्रत कथा
 
 एक बुढ़िया थी, उसके सात बेटे थे। छह कमाने वाले थे। एक निक्कमा था। बुढ़िया मां छहो बेटों की रसोई बनाती, भोजन कराती और कुछ झूटन बचती वह सातवें को दे देती थी, परन्तु वह बड़ा भोला-भाला था, मन में कुछ विचार नहीं करता था। एक दिन वह बहू से बोला- देखो मेरी मां को मुझ पर कितना प्रेम है। वह बोली-क्यों नहीं, सबका झूठा बचा हुआ जो तुमको खिलाती है। वह बोला- ऐसा नहीं हो सकता है। मैं जब तक आंखों से न देख लूं मान नहीं सकता। बहू ने हंस कर कहा- देख लोगे तब तो मानोगे?
 
@@ -50,8 +46,6 @@ layout: default
 </div>
 
 <div class="en" markdown="1">
-
-## Santoshi Mata Friday Vrat Katha
 
 There was once an old woman who had seven sons. Six of them earned a living. One was idle. The old mother cooked for the six sons and fed them, and whatever scraps were left over she gave to the seventh. But he was very simple and innocent, and thought nothing of it. One day he said to his wife, "See how much my mother loves me." She said, "Of course she does. She feeds you what is left on everyone else's plates." He said, "That cannot be. Until I see it with my own eyes, I will not believe it." His wife laughed and said, "Once you have seen it, then you will believe it?"
 
