@@ -58,7 +58,7 @@ Andhra Pradesh
 Nadakuduru Kakinada Road  
 Penuguduru  
 Andhra Pradesh  
-[View on Google Maps](https://maps.app.goo.gl/u5UtLhkwaYyctKbF7)
+[<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://maps.app.goo.gl/u5UtLhkwaYyctKbF7){:target="_blank" rel="noopener"}
 
 ***
 
@@ -138,7 +138,7 @@ Contact:
 Geeta Narwani  
 <puransbangalore@gmail.com>  
 Ph: 9845267149  
-[View on Google Maps](https://goo.gl/maps/WAV3cVNcSgsD2Ruw8)
+[<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://goo.gl/maps/WAV3cVNcSgsD2Ruw8){:target="_blank" rel="noopener"}
 
 ***
 
@@ -277,7 +277,7 @@ Santoshi Maa Temple
 Bijupur  
 Berhampur - 760001  
 Odisha  
-<https://goo.gl/maps/QnNgv6bt5Ahxz1kZ9>
+[<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://goo.gl/maps/QnNgv6bt5Ahxz1kZ9){:target="_blank" rel="noopener"}
 
 ***
 
@@ -335,7 +335,7 @@ Patancheru
 Hyderabad - 502319  
 Telangana  
 Phone: 099490 11322  
-[Map](https://www.vidteq.com/Hyderabad/Sree-Santoshi-Mata-Temple/Story?id=98207987)
+[<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://www.vidteq.com/Hyderabad/Sree-Santoshi-Mata-Temple/Story?id=98207987){:target="_blank" rel="noopener"}
 
 ***
 
