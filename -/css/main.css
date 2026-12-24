@@ -159,6 +159,7 @@ iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--m
 /* Hindi text */
 .hindi { font-size: 1.2rem; line-height: 1.85; margin-bottom: 2rem; }
 .hindi h2 { margin-top: 0; }
+.verse { padding: 1rem 1.25rem; background: var(--tint); border-left: 4px solid var(--marigold); }
 .hindi { overflow-wrap: break-word; }
 
 /* Photo grids */
