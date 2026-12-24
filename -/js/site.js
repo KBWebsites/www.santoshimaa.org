@@ -152,9 +152,9 @@
     mark();
   });
 
-  // What is playing. While something plays, links change the page without
-  // reloading it, and the page that holds the player is parked out of sight
-  // so the sound carries on. A small dock shows it and leads back.
+  // What is playing. Links change the page without reloading it, so while
+  // something plays the page that holds the player is parked out of sight
+  // and the sound carries on. A small dock shows it and leads back.
   var media = null;   // { main, html or text, paused, toggle(), stop() }
   var parked = null;  // { main, path }
   var path = location.pathname;
@@ -342,13 +342,40 @@
   function shown() { return document.querySelector('main.content:not(.parked)'); }
 
   // Change page without reloading: swap the header, the menu and the content.
+  // Pages are fetched ahead of the click and kept, so the swap has nothing to wait for.
+  // A kept page is good for ten minutes, as long as the server lets browsers keep one.
+  var pages = {};
+  function page(pathname) {
+    var kept = pages[pathname];
+    if (kept && Date.now() - kept.at < 6e5) return kept.html;
+    var html = fetch(pathname).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.text();
+    });
+    html.catch(function () { delete pages[pathname]; });
+    pages[pathname] = { at: Date.now(), html: html };
+    return html;
+  }
+  function local(a) {
+    return a && !a.target && !a.hasAttribute('download') && a.origin === location.origin && a.pathname.slice(-1) === '/';
+  }
+  function ahead(a) {
+    if (local(a) && a.pathname !== path) page(a.pathname).catch(function () {});
+  }
+  function warm(e) { ahead(e.target.closest && e.target.closest('a[href]')); }
+  document.addEventListener('pointerover', warm);
+  document.addEventListener('focusin', warm);
+  // Once the page is settled, fetch the menu's pages too, unless the visitor is saving data.
+  var net = navigator.connection || {};
+  if (!net.saveData && !/2g/.test(net.effectiveType || '')) {
+    var menu = function () { document.querySelectorAll('.nav a[href]').forEach(ahead); };
+    if (window.requestIdleCallback) requestIdleCallback(menu, { timeout: 3000 }); else setTimeout(menu, 2000);
+  }
+
   var trip = 0;
   function go(url, push) {
     var mine = ++trip;
-    fetch(url.pathname).then(function (r) {
-      if (!r.ok) throw new Error(r.status);
-      return r.text();
-    }).then(function (html) {
+    page(url.pathname).then(function (html) {
       if (mine !== trip) return;
       var doc = new DOMParser().parseFromString(html, 'text/html');
       var fresh = doc.querySelector('main.content');
@@ -385,10 +412,9 @@
     }).catch(function () { location.href = url.href; });
   }
   document.addEventListener('click', function (e) {
-    if (!media || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     var a = e.target.closest && e.target.closest('a[href]');
-    if (!a || a.target || a.hasAttribute('download') || a.origin !== location.origin) return;
-    if (a.pathname.slice(-1) !== '/') return;
+    if (!local(a)) return;
     if (a.pathname === path) {
       if (!a.hash) { e.preventDefault(); scrollTo(0, 0); }
       return;
