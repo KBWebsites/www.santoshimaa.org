@@ -160,6 +160,8 @@ iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--m
 .hindi { font-size: 1.2rem; line-height: 1.85; margin-bottom: 2rem; }
 .hindi h2 { margin-top: 0; }
 .verse { padding: 1rem 1.25rem; background: var(--tint); border-left: 4px solid var(--marigold); }
+.names-hi { list-style: none; padding: 0; columns: 17rem; column-gap: 2rem; }
+.names-hi li { break-inside: avoid; overflow-wrap: anywhere; }
 .hindi { overflow-wrap: break-word; }
 
 /* Photo grids */
