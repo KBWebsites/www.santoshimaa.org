@@ -6,8 +6,6 @@ layout: default
 ---
 <div class="hindi" lang="hi" markdown="1">
 
-## श्री सन्तोषी माता चालीसा
-
 ### दोहा
 
 बन्दौं सन्तोषी चरण, ऋद्धि-सिद्धि दातार।  
@@ -64,7 +62,7 @@ layout: default
 
 <div class="en" markdown="1">
 
-## Shri Santoshi Mata Chalisa: meaning in English
+## Meaning in English
 
 ### Doha
 
