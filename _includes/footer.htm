@@ -2,6 +2,19 @@
 </div>
 <div class="zari zari-hem"></div>
 <footer class="footer">
+<button type="button" class="diya no-print" aria-pressed="false">
+<svg viewBox="0 0 64 58" aria-hidden="true">
+<defs><linearGradient id="flame" x1="0" x2="0" y1="1" y2="0"><stop offset="0" stop-color="#f5a300"/><stop offset=".55" stop-color="#ffd76a"/><stop offset="1" stop-color="#fff6dc"/></linearGradient></defs>
+<g class="diya-flame"><path d="M32 2c6 8 9 13 9 18a9 9 0 0 1-18 0c0-5 3-10 9-18z" fill="url(#flame)"/><path d="M32 14c3 4 4 6 4 8.5a4 4 0 0 1-8 0c0-2.5 1-4.5 4-8.5z" fill="#fff6dc"/></g>
+<path d="M32 27v6" stroke="#4a0a10" stroke-width="2" stroke-linecap="round"/>
+<path d="M5 33h54c-2 13-12 20-27 20S7 46 5 33z" fill="url(#brass)"/>
+<ellipse cx="32" cy="33" rx="27" ry="4.5" fill="#9a5f06"/>
+<ellipse cx="32" cy="33" rx="23" ry="2.8" fill="#f8d78a" opacity=".55"/>
+<path d="M22 53h20l3 4H19z" fill="url(#brass)"/>
+</svg>
+<span class="diya-off"><span lang="hi">दीया जलाएँ</span> <span class="en">Light a diya</span></span>
+<span class="diya-on"><span lang="hi">आपका दीया जल रहा है</span> <span class="en">Your diya is lit</span></span>
+</button>
 <ul>{% for link in site.footer_links %}<li><a href="{{link.url}}">{% if link.hi %}<span lang="hi">{{link.hi}}</span> <span class="en">{{link.text}}</span>{% else %}{{link.text}}{% endif %}</a></li>{% endfor %}</ul>
 </footer>
 <dialog class="lightbox" aria-label="Photo" tabindex="-1">

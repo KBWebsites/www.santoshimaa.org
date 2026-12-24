@@ -179,6 +179,19 @@
     shower(80);
   });
 
+  var diya = document.querySelector('.diya'), today = new Date().toDateString();
+  function light(on) {
+    diya.classList.toggle('lit', on);
+    diya.setAttribute('aria-pressed', on);
+  }
+  if (diya) {
+    try { light(localStorage.getItem('diya') === today); } catch (e) {}
+    diya.addEventListener('click', function () {
+      var on = !diya.classList.contains('lit');
+      light(on);
+      try { if (on) localStorage.setItem('diya', today); else localStorage.removeItem('diya'); } catch (e) {}
+    });
+  }
 })();
 
 (function () {
