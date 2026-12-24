@@ -1,7 +1,7 @@
 {% assign f = include.film %}{% capture yt %}https://www.youtube.com/watch?v={{ f.youtube }}{% endcapture %}{% capture im %}https://www.imdb.com/title/{{ f.imdb }}/{% endcapture %}<div class="film" id="film-{{ f.poster | split: "." | first }}">
 <a href="{% if f.youtube %}{{ yt }}{% else %}{{ im }}{% endif %}" target="_blank" rel="noopener"><img src="/files/movies/{{ f.poster }}" alt="Poster of {{ f.title }}" loading="lazy" /></a>
 <span class="film-title"><span lang="hi">{{ f.title_hi }}</span> <span class="en">{{ f.title }}</span></span>
-<span class="film-note"><span lang="hi">{{ f.note_hi }}</span> <span class="en">{{ f.note }}</span></span>
+<span class="film-note"><span lang="hi">{{ f.note_hi | default: f.note }}</span> <span class="en">{{ f.note }}</span></span>
 <span class="film-links">
 {% if f.youtube %}<a class="film-play" href="{{ yt }}" target="_blank" rel="noopener" aria-label="Watch {{ f.title }} on YouTube"><span lang="hi">यूट्यूब</span> <span class="en">YouTube</span></a>
 {% endif %}{% if f.imdb %}<a class="film-imdb" href="{{ im }}" target="_blank" rel="noopener" aria-label="{{ f.title }} on IMDb">IMDb</a>
