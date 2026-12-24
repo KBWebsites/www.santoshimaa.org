@@ -244,16 +244,27 @@ document.addEventListener('click', function (e) {
   // What is playing. Links change the page without reloading it, so while
   // something plays the page that holds the player is parked out of sight
   // and the sound carries on. A small dock shows it and leads back.
-  var media = null;   // { main, html or text, paused, toggle(), stop() }
+  var media = null;   // { main, html or text, paused, at, length, toggle(), stop(), seek(fraction) }
   var parked = null;  // { main, path }
   var path = location.pathname;
   var dock = document.createElement('div');
   dock.className = 'dock no-print';
   dock.hidden = true;
   dock.innerHTML = '<button type="button" class="dock-toggle"></button><a class="dock-title"></a>' +
-    '<button type="button" class="dock-stop" aria-label="Stop">&times;</button>';
+    '<span class="dock-time"></span><button type="button" class="dock-stop" aria-label="Stop">&times;</button>' +
+    '<span class="dock-seek"><i></i></span>';
   document.body.appendChild(dock);
-  var dockToggle = dock.firstChild, dockTitle = dockToggle.nextSibling;
+  var dockToggle = dock.firstChild, dockTitle = dockToggle.nextSibling, dockTime = dockTitle.nextSibling;
+  var dockSeek = dock.lastChild, dockSecond = -1;
+
+  function clock(s) { s = Math.floor(s); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  // How far along the sound is: called by whatever is playing as it moves.
+  function tick(m) {
+    if (m !== media || dock.hidden || !m.length) return;
+    dockSeek.firstChild.style.width = 100 * m.at / m.length + '%';
+    var now = Math.floor(m.at);
+    if (now !== dockSecond) { dockSecond = now; dockTime.textContent = clock(now) + ' / ' + clock(m.length); }
+  }
 
   function showDock() {
     var on = !!(media && parked && parked.main === media.main);
@@ -264,6 +275,9 @@ document.addEventListener('click', function (e) {
     if (media.html) dockTitle.innerHTML = media.html; else dockTitle.textContent = media.text;
     dockToggle.classList.toggle('is-playing', !media.paused);
     dockToggle.setAttribute('aria-label', media.paused ? 'Play' : 'Pause');
+    if (!media.length) { dockTime.textContent = ''; dockSeek.firstChild.style.width = 0; }
+    dockSecond = -1;
+    tick(media);
   }
   function drop(m) {
     if (parked && parked.main === m.main) { parked.main.remove(); parked = null; }
@@ -282,7 +296,11 @@ document.addEventListener('click', function (e) {
     showDock();
   }
   dockToggle.addEventListener('click', function () { if (media) media.toggle(); });
-  dock.lastChild.addEventListener('click', function () { if (media) release(media); });
+  dock.querySelector('.dock-stop').addEventListener('click', function () { if (media) release(media); });
+  dockSeek.addEventListener('click', function (e) {
+    var r = dockSeek.getBoundingClientRect();
+    if (media && media.length) media.seek((e.clientX - r.left) / r.width);
+  });
 
   // Playlists: play a track in the page, show progress, then go on to the next.
   function playlists(main) {
@@ -296,16 +314,27 @@ document.addEventListener('click', function (e) {
     var time = null;
     var total = '';
     var second = -1;
-    var me = { main: main, paused: false, toggle: toggle, stop: stop };
-    function clock(s) { s = Math.floor(s); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+    var home = main.dataset.path || path;
+    var me = { main: main, paused: false, toggle: toggle, stop: stop,
+      seek: function (f) { audio.currentTime = audio.duration * f; } };
     function state(name) { row.classList.remove('playing', 'paused'); if (name) row.classList.add(name); }
     function reset() { state(''); time.textContent = total; }
     function toggle() { if (audio.paused) audio.play(); else audio.pause(); }
+    // What is playing is noted for this tab, so a reload can take it up again.
+    function keep() {
+      if (!row) return;
+      try {
+        sessionStorage.setItem('playing', JSON.stringify({ path: home, at: audio.currentTime, paused: audio.paused,
+          href: row.querySelector('.track-play').getAttribute('href') }));
+      } catch (e) {}
+    }
+    function held() { me.paused = true; if (row) state('paused'); showDock(); }
     function stop() {
       audio.pause();
       if (row) { reset(); bar.remove(); row = null; }
+      try { sessionStorage.removeItem('playing'); } catch (e) {}
     }
-    function start(link) {
+    function start(link, at, quiet) {
       if (row) reset();
       row = link.parentNode;
       time = row.querySelector('.track-time');
@@ -314,10 +343,18 @@ document.addEventListener('click', function (e) {
       bar.firstChild.style.width = 0;
       row.insertBefore(bar, row.querySelector('.track-words'));
       me.html = link.innerHTML;
+      me.at = me.length = 0;
       claim(me);
       audio.src = link.href;
-      audio.play();
+      if (at) audio.currentTime = at;
+      // A browser may refuse to start sound by itself after a reload: then it waits, paused.
+      if (quiet) held(); else audio.play().catch(held);
     }
+    main.resume = function (s) {
+      var link = main.querySelector('.track-play[href="' + s.href + '"]');
+      if (link) start(link, s.at, s.paused);
+      return !!link;
+    };
     links.forEach(function (link) {
       link.addEventListener('click', function (e) {
         e.preventDefault();
@@ -328,13 +365,16 @@ document.addEventListener('click', function (e) {
       var r = bar.getBoundingClientRect();
       if (audio.duration) audio.currentTime = audio.duration * (e.clientX - r.left) / r.width;
     });
-    audio.addEventListener('play', function () { me.paused = false; state('playing'); showDock(); });
-    audio.addEventListener('pause', function () { me.paused = true; if (row) state('paused'); showDock(); });
+    audio.addEventListener('play', function () { me.paused = false; state('playing'); showDock(); keep(); });
+    audio.addEventListener('pause', function () { held(); keep(); });
     audio.addEventListener('timeupdate', function () {
       if (!row || !audio.duration) return;
+      me.at = audio.currentTime;
+      me.length = audio.duration;
+      tick(me);
       bar.firstChild.style.width = 100 * audio.currentTime / audio.duration + '%';
       var now = Math.floor(audio.currentTime);
-      if (now !== second) { second = now; time.textContent = clock(now) + ' / ' + total; }
+      if (now !== second) { second = now; time.textContent = clock(now) + ' / ' + total; keep(); }
     });
     audio.addEventListener('ended', function () {
       var next = row.nextElementSibling && row.nextElementSibling.querySelector('.track-play');
@@ -352,7 +392,8 @@ document.addEventListener('click', function (e) {
       frames.forEach(function (frame) {
         var w = window.SC.Widget(frame);
         var me = { main: main, text: 'SoundCloud', paused: true,
-          toggle: function () { w.toggle(); }, stop: function () { w.pause(); } };
+          toggle: function () { w.toggle(); }, stop: function () { w.pause(); },
+          seek: function (f) { w.seekTo(me.length * 1000 * f); } };
         // The player only hears requests made once it is ready.
         var bound = false;
         w.bind(window.SC.Widget.Events.READY, function () {
@@ -362,7 +403,9 @@ document.addEventListener('click', function (e) {
             me.paused = false;
             claim(me);
             w.getCurrentSound(function (s) { if (s && s.title) { me.text = s.title; showDock(); } });
+            w.getDuration(function (ms) { me.length = ms / 1000; });
           });
+          w.bind(window.SC.Widget.Events.PLAY_PROGRESS, function (p) { me.at = p.currentPosition / 1000; tick(me); });
           w.bind(window.SC.Widget.Events.PAUSE, function () { me.paused = true; showDock(); });
         });
       });
@@ -512,4 +555,24 @@ document.addEventListener('click', function (e) {
 
   setup(shown());
   mark();
+
+  // After a reload, take up the track this tab was playing. If it belongs to
+  // another page, that page is fetched and parked so the dock has its player.
+  var last = null;
+  try { last = JSON.parse(sessionStorage.getItem('playing')); } catch (e) {}
+  if (last && last.path === path) {
+    if (shown().resume) shown().resume(last);
+  } else if (last) {
+    page(last.path).then(function (html) {
+      var fresh = new DOMParser().parseFromString(html, 'text/html').querySelector('main.content');
+      if (!fresh || media || parked) return;
+      fresh.classList.add('parked');
+      fresh.removeAttribute('id');
+      fresh.dataset.path = last.path;
+      shown().after(fresh);
+      setup(fresh);
+      parked = { main: fresh, path: last.path };
+      if (!fresh.resume || !fresh.resume(last)) { fresh.remove(); parked = null; }
+    }).catch(function () {});
+  }
 })();

@@ -604,7 +604,7 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
 .dock {
   position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 5;
   display: flex; align-items: center; gap: .6rem;
-  max-width: calc(100vw - 2rem); padding: .45rem .5rem;
+  max-width: calc(100vw - 2rem); padding: .45rem .5rem .6rem;
   border-radius: 999px; background: var(--maroon);
   box-shadow: 0 6px 20px rgba(0, 0, 0, .4);
   font: 600 1rem/1.2 var(--body);
@@ -616,6 +616,13 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
 .dock .dock-stop { background: none; color: var(--zari); font-size: 1.5rem; line-height: 1; }
 .dock-title { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--milk); text-decoration: none; }
 .dock-title:hover { color: var(--zari); }
+.dock-title { flex: 1; }
+.dock-time { flex: none; color: var(--zari); font-size: .9rem; font-variant-numeric: tabular-nums; }
+/* A hairline of progress inside the dock's lower edge; the strip around it takes the tap. */
+.dock-seek { position: absolute; left: 1.6rem; right: 1.6rem; bottom: -4px; height: 16px; cursor: pointer; }
+.dock-seek::before, .dock-seek i { content: ""; position: absolute; left: 0; top: 6px; height: 3px; border-radius: 3px; }
+.dock-seek::before { right: 0; background: rgba(255, 255, 255, .16); }
+.dock-seek i { background: var(--marigold); }
 .has-dock body { padding-bottom: 4.5rem; }
 
 /* Keep last: hide the language that is not chosen. */
