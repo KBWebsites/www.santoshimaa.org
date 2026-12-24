@@ -2,10 +2,10 @@
 title: Events
 layout: default
 ---
-[मरियानी, जोरहाट, असम के मंदिर](https://maps.app.goo.gl/441qxtC5GEmPxpkt6){:target="_blank" rel="noopener"} में होने वाले संतोषी माता के वार्षिक उत्सव की तस्वीरें और वीडियो।
+[मरियानी, जोरहाट, असम के मंदिर]({{ site.mariani_map }}){:target="_blank" rel="noopener"} में होने वाले संतोषी माता के वार्षिक उत्सव की तस्वीरें और वीडियो।
 {: lang="hi"}
 
-Photos and videos from the annual Santoshi Maa festival at the [temple in Mariani, Jorhat, Assam](https://maps.app.goo.gl/441qxtC5GEmPxpkt6){:target="_blank" rel="noopener"}.
+Photos and videos from the annual Santoshi Maa festival at the [temple in Mariani, Jorhat, Assam]({{ site.mariani_map }}){:target="_blank" rel="noopener"}.
 {:.en}
 
 <ul class="years">

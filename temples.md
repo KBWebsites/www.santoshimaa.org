@@ -10,7 +10,7 @@ Mariani
 Jorhat  
 Assam  
 [+91 88229 74061](tel:+918822974061)  
-[<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://maps.app.goo.gl/441qxtC5GEmPxpkt6){:target="_blank" rel="noopener"}
+[<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>]({{ site.mariani_map }}){:target="_blank" rel="noopener"}
 
 ***
 
