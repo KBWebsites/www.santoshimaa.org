@@ -54,7 +54,7 @@ a:hover { text-decoration-thickness: 2px; }
 .skip:focus { left: 0; }
 
 /* Masthead */
-.masthead { text-align: center; padding: 2rem 1rem 1.75rem; }
+.masthead { text-align: center; padding: 2rem 1rem 1.75rem; background: linear-gradient(var(--sindoor) 75%, transparent); }
 .masthead-name {
   display: inline-block;
   color: var(--milk);
@@ -72,21 +72,29 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 21rem) minmax(0, 27rem);
-  gap: 1rem 3rem;
+  grid-template-columns: minmax(0, 19rem) minmax(0, 27rem);
+  gap: 2rem 4rem;
   justify-content: center;
   align-items: center;
   max-width: 68rem;
-  margin: 1.5rem auto 0;
+  margin: 2.25rem auto 1.25rem;
   text-align: left;
 }
-.hero img { display: block; width: 100%; }
+.hero img {
+  display: block;
+  width: 100%;
+  border-radius: 50%;
+  border: 5px solid var(--marigold);
+  outline: 2px solid var(--zari);
+  outline-offset: 5px;
+  box-shadow: 0 0 0 7px var(--maroon), 0 18px 40px rgba(40, 4, 8, .55);
+}
 .hero p {
   margin: 0;
   color: var(--zari);
   font: 400 clamp(1.3rem, 2.3vw, 1.75rem)/1.35 var(--display);
 }
-.hero span { display: block; }
+.hero span { display: block; text-wrap: balance; }
 .hero span + span { margin-top: .9em; }
 
 /* Gold gota edge above the sheet */
@@ -251,7 +259,8 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
 @media (max-width: 52rem) {
   body { font-size: 1.0625rem; }
   .masthead { padding: 1.25rem 1rem; }
-  .hero { grid-template-columns: minmax(0, 17rem); text-align: center; }
+  .hero { grid-template-columns: minmax(0, 15rem); text-align: center; margin-top: 1.75rem; }
+  .hero p { margin: 0 -2rem; }
   .sheet { display: block; }
   .content { padding: 1.5rem 1.15rem 2.25rem; }
   .nav { display: none; padding: .5rem 1.15rem 1.25rem; }
