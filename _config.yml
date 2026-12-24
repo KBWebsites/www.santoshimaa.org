@@ -24,8 +24,8 @@ nav:
 - text: Home
   hi: मुख्य पृष्ठ
   url: /
-- text: Description of Maa
-  hi: माँ का स्वरूप
+- text: About Maa
+  hi: माँ के बारे में
   url: /description-of-maa/
 - text: Vrat Vidhi
   hi: व्रत विधि

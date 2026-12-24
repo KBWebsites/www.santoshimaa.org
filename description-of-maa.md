@@ -1,5 +1,5 @@
 ---
-title: Description of Maa
+title: About Maa
 layout: default
 ---
 <div class="hindi" lang="hi" markdown="1">
