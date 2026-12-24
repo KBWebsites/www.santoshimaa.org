@@ -1,7 +1,6 @@
 ---
 title: Events
 layout: default
-css: //cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css
 gallery2026:
 - /files/events/2026/1.jpg
 - /files/events/2026/2.jpg
@@ -207,7 +206,3 @@ gallery2010:
 ### Santoshi Maa Festival at Mariani, Jorhat, Assam on 21st May, 2010 (Friday):
 
 {% include gallery.htm images=page.gallery2010 image_height=260 %}
-
-<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-<script src="//cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.js"></script>
-<script>$(document).ready(function() { $(".gallery-images a").fancybox(); });</script>
