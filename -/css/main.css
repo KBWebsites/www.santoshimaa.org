@@ -576,7 +576,7 @@ th { font-weight: 700; color: var(--heading); border-bottom: 2px solid var(--mar
 }
 /* The garland's flowers open together as the page opens. */
 .zari { animation: bloom .7s cubic-bezier(.3, 1.5, .5, 1) both; }
-@keyframes bloom { from { opacity: 0; transform: scale(.96, 0); } }
+@keyframes bloom { from { opacity: 0; transform: scaleY(0); } }
 /* Ringing the bell showers marigold petals. */
 .petals { position: fixed; inset: 0; z-index: 6; overflow: hidden; pointer-events: none; }
 .petals i {
