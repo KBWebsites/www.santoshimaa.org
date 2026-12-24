@@ -15,6 +15,8 @@ id: santoshimaa
 </form>
 {% endcomment %}
 
+<p><span lang="hi">भक्तों के संदेश।</span> <span class="en">Messages from devotees.</span></p>
+
 <div id="comments">
 {% include gb.htm %}
 </div>

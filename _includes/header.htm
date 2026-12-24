@@ -1,32 +1,37 @@
 <!DOCTYPE html>
-{% capture title %}{% unless page.hero %}{{page.title}} &middot; {% endunless %}{{site.name}}{% endcapture %}<html lang="en">
+{% assign nav_item = site.nav | where: "url", page.url | first %}{% assign title_hi = page.title_hi | default: nav_item.hi %}{% capture title %}{% unless page.hero %}{{page.title}} &middot; {% endunless %}{{site.name}}{% endcapture %}{% capture title_tab_hi %}{% unless page.hero %}{{ title_hi | default: page.title }} &middot; {% endunless %}{{site.name_hi}}{% endcapture %}<html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>{{ title }}</title>
+<title data-en="{{ title }}" data-hi="{{ title_tab_hi }}">{{ title }}</title>
+<script data-cfasync="false">(function(){var l;try{l=localStorage.getItem("lang")}catch(e){}if(l!=="hi"&&l!=="en")l=/^hi\b/i.test(navigator.language||"")?"hi":"en";var d=document.documentElement;d.setAttribute("data-lang",l);d.lang=l;var t=document.querySelector("title");if(t)document.title=t.getAttribute("data-"+l)})()</script>
 <meta name="description" content="{{ page.description | default: site.description }}" />
 <meta property="og:title" content="{{ title }}" />
 <meta property="og:image" content="{{ site.url }}files/home.png" />
 <link rel="icon" href="/favicon.ico" type="image/x-icon" />
-<link rel="stylesheet" href="/-/css/main.css?9" />
+<link rel="stylesheet" href="/-/css/main.css?23" />
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <header class="masthead">
-<a class="masthead-name" href="/"><span lang="hi">{{ site.name_hi }}</span> {{ site.name }}</a>
+<div class="lang-switch" hidden><button type="button" data-set-lang="hi" lang="hi" class="keep">हिंदी</button><button type="button" data-set-lang="en">English</button></div>
+<a class="masthead-name" href="/"><span lang="hi" class="keep">{{ site.name_hi }}</span> <span class="name-en">{{ site.name }}</span></a>
 {% if page.hero %}
 <div class="hero">
 <img src="https://i0.wp.com/{{site.domain}}/files/home.png" fetchpriority="high" alt="Santoshi Maa seated on a lotus, holding a sword and a trident" width="479" height="551" />
-<p><span>Maa Santoshi is Omnipresent, Omniscient and Omnipotent!</span> <span>More you remember Her with devotion, more blessings you get!</span> <span>To be blessed always, remember Maa Santoshi always!</span></p>
+<div class="hero-text">
+<p lang="hi"><span>माँ संतोषी सर्वव्यापी, सर्वज्ञ और सर्वशक्तिमान हैं!</span> <span>जितनी भक्ति से उन्हें याद करेंगे, उतना ही आशीर्वाद पाएँगे!</span> <span>सदा कृपा पाने के लिए माँ संतोषी को सदा याद रखें!</span></p>
+<p class="en"><span>Maa Santoshi is Omnipresent, Omniscient and Omnipotent!</span> <span>More you remember Her with devotion, more blessings you get!</span> <span>To be blessed always, remember Maa Santoshi always!</span></p>
+</div>
 </div>
 {% endif %}
 </header>
 <div class="zari" aria-hidden="true"></div>
 <div class="sheet">
 <input type="checkbox" id="nav-toggle" class="nav-toggle" />
-<label for="nav-toggle" class="nav-label">Menu</label>
+<label for="nav-toggle" class="nav-label"><span lang="hi">मेनू</span> <span class="en">Menu</span></label>
 <nav class="nav" aria-label="Site">
 {% include nav.htm %}
 </nav>
 <main id="content" class="content">
-{% unless page.hero %}<h1>{{ page.title }}</h1>{% endunless %}
+{% unless page.hero %}<h1>{% if title_hi %}<span lang="hi">{{ title_hi }}</span> <span class="en">{{ page.title }}</span>{% else %}{{ page.title }}{% endif %}</h1>{% endunless %}

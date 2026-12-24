@@ -1,3 +1,3 @@
 <ul>
-{% for item in site.nav %}<li><a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.text }}</a></li>
+{% for item in site.nav %}<li><a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}><span lang="hi">{{ item.hi }}</span> <span class="en">{{ item.text }}</span></a></li>
 {% endfor %}</ul>

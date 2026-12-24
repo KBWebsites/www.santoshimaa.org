@@ -63,12 +63,19 @@ a:hover { text-decoration-thickness: 2px; }
   letter-spacing: .01em;
   text-shadow: 0 2px 0 var(--maroon);
 }
-.masthead-name span {
-  display: block;
+.masthead-name span { display: block; }
+/* The chosen language is the large line, the other the small gold one. */
+.masthead-name [lang="hi"], html[data-lang="hi"] .masthead-name .name-en {
   color: var(--zari);
   font-size: .42em;
   line-height: 1.5;
   text-shadow: none;
+}
+html[data-lang="hi"] .masthead-name [lang="hi"] {
+  color: inherit;
+  font-size: 1em;
+  line-height: 1.25;
+  text-shadow: inherit;
 }
 .hero {
   display: grid;
@@ -95,6 +102,7 @@ a:hover { text-decoration-thickness: 2px; }
   font: 400 clamp(1.3rem, 2.3vw, 1.75rem)/1.35 var(--display);
 }
 .hero span { display: block; text-wrap: balance; }
+.hero p + p { margin-top: 1.6rem; }
 .hero span + span { margin-top: .9em; }
 
 /* Gold gota edge above the sheet */
@@ -150,9 +158,25 @@ h1 { font-size: clamp(2.1rem, 5vw, 3rem); margin: 0 0 1.5rem; color: var(--sindo
 h2 { font-size: 1.75rem; margin: 2.5rem 0 .75rem; }
 h3 { font-size: 1.45rem; margin: 2.25rem 0 .75rem; }
 h4 { font-size: 1.15rem; margin: 1.5rem 0 .25rem; }
-.content > :first-child, h1 + h2, h1 + h3 { margin-top: 0; }
+.content > :first-child, h1 + h2, h1 + h3, h1 + div > :first-child { margin-top: 0; }
 .content h3 a, .content h2 a { color: var(--sindoor); }
 p, ul, ol { margin: 0 0 1.1rem; }
+
+/* Two languages. The switch in the header shows one at a time; without
+   scripts both show, Hindi first. */
+h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en, .request [lang="hi"] { display: block; }
+.event h2 .en { display: inline; }
+.lang-switch { display: flex; justify-content: flex-end; gap: .4rem; max-width: 64rem; margin: -.75rem auto .75rem; }
+.lang-switch button {
+  font: 600 .95rem/1 var(--body);
+  padding: .45rem .9rem;
+  border: 1px solid var(--zari);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--zari);
+  cursor: pointer;
+}
+.lang-switch button[aria-pressed="true"] { background: var(--zari); color: var(--maroon); }
 
 /* Embeds */
 iframe { display: block; width: 100%; max-width: 100%; border: 0; margin: 0 0 1.5rem; }
@@ -192,7 +216,7 @@ iframe[src*="youtube"] { height: auto; aspect-ratio: 16 / 9; background: var(--m
 
 /* Lists and tables */
 
-.temples { columns: 15rem; column-gap: 2.5rem; }
+.temples { columns: 15rem; column-gap: 2.5rem; overflow-wrap: anywhere; }
 .temples h3 { column-span: all; margin: 2rem 0 1rem; padding-bottom: .4rem; border-bottom: 2px solid var(--marigold); }
 .temples h3:first-child { margin-top: 0; }
 .temples p { break-inside: avoid; margin: 0 0 1.4rem; line-height: 1.5; }
@@ -266,6 +290,7 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
 @media (max-width: 52rem) {
   body { font-size: 1.0625rem; }
   .masthead { padding: 1.25rem 1rem; }
+  .lang-switch { margin: -.25rem 0 .75rem; justify-content: center; }
   .hero { grid-template-columns: minmax(0, 15rem); text-align: center; margin-top: 1.75rem; }
   .hero p { margin: 0 -2rem; }
   .sheet { display: block; }
@@ -286,6 +311,7 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   .nav-toggle:checked ~ .nav { display: block; }
   .nav ul { columns: 2; }
   .nav a { padding: .45rem .75rem; }
+  .nav li { break-inside: avoid; }
   .gallery { grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); }
   .verses th { display: none; }
   .verses td { display: block; padding-right: 0; }
@@ -298,6 +324,9 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
 @media print {
   body { background: none; }
   .masthead-name { color: #000; text-shadow: none; }
-  .nav, .nav-label, .zari, .request, .footer, iframe { display: none; }
+  .nav, .nav-label, .zari, .request, .footer, .lang-switch, iframe { display: none; }
   .sheet { display: block; border: 0; }
 }
+
+/* Keep last: hide the language that is not chosen. */
+html[data-lang="en"] [lang="hi"]:not(.keep), html[data-lang="hi"] .en { display: none; }

@@ -60,5 +60,59 @@ layout: default
 
 </div>
 
+<div class="en" markdown="1">
+
+## Shri Santoshi Mata Chalisa: meaning in English
+
+### Doha
+
+I bow at the feet of Santoshi, giver of prosperity and success; just by meditating on her, a person crosses the ocean of sorrow.  
+You give contentment to your devotees, and so your name is Santoshi; be gracious now, Mother of the world, for I have come to your abode.
+
+### Chaupai
+
+1. Victory to you, incomparable Mother Santoshi, giver of peace, lovely in form.
+2. Your complexion is beautiful and your form has four arms; your dress is charming, graceful and beyond compare.
+3. Clothed in white, your form captivates the heart. Mother, your beauty is unlike anything in the world.
+4. Your form is divine and your eyes are wide; the sight of you frees us from trouble.
+5. Victory to you, Bhavani, daughter of Ganesh, wise daughter of Riddhi and Siddhi.
+6. Your divine power is beyond reach and beyond the senses; spread the shade of your grace over everyone.
+7. Mother, you have many names; the whole universe meditates on you.
+8. You have taken many forms; who can tell all your deeds?
+9. Your abodes are many; how far can one list them? Remembering you, one finds happiness.
+10. At Vindhyachal you are Vindhyavasini; at Koteshwar you are the sweetly smiling Saraswati.
+11. In Calcutta you are Kali, the most fearsome, destroyer of the wicked.
+12. At Sambhalpur you are called Bahuchara, and you wipe away your devotees' sorrow.
+13. At Jwalaji you are Jwala Devi, worshipped every day by your devoted servants.
+14. You are the great queen of the city of Bombay, the benevolent Mahalakshmi.
+15. In Madurai you are Meenakshi; you are the witness to everyone's joys and sorrows.
+16. In Rajnagar, Mother of the world, you became Bhadrakali, O Amba.
+17. At Pavagadh you are Mother Durga; the whole universe sings your glory.
+18. You are the Mother who rules the city of Kashi, where the name Annapurna suits you well.
+19. Benevolent one, give joy to all; you are Sharada, whose speech is nectar.
+20. Your glory is in the water and on the land; wipe away all sorrow and poverty in a moment.
+21. All the great sages and lords of ascetics, Narad, the gods and the lord of the gods,
+22. and the men and women of this world, all meditate on you, Mother.
+23. Whoever receives your grace finds the pearl of devotion.
+24. Sorrow, poverty and trouble vanish for the person who meditates on you.
+25. Whoever sings your glory and meditates on you finds happiness.
+26. You fulfil the wishes of whoever keeps pure feelings in the heart.
+27. You remove wrong thinking and give good sense. Victory, victory to you, Mother who sustains the world.
+28. Friday is the pleasing day. Whoever keeps your holy fast on it,
+29. offers jaggery and chickpeas, and hears and tells your story,
+30. worships you in the proper way, and then takes the auspicious prasad,
+31. and, as far as their means allow, gives gifts and offerings to Brahmins,
+32. those men and women of the world receive in abundance the rewards they wish for.
+33. Whoever takes refuge in you will surely cross over worldly existence.
+34. An unmarried girl who meditates on you will surely get the husband she wishes for.
+35. A married woman who worships you will never be widowed.
+36. A widow who meditates on you crosses the ocean of worldly existence.
+37. Victory, victory to you, remover of troubles, destroyer of obstacles, bringer of good fortune.
+38. A very heavy trouble is upon us; Mother, come quickly to our help.
+39. We meditate on you night and day; Mother, grant us the gift of devotion.
+40. Whoever sings this Chalisa every day will cross the ocean of worldly existence.
+
+</div>
+
 
 {% include video.htm id="VQXgD9VUjJc" title="Santoshi Maa Chalisa, sung" %}

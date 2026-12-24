@@ -6,39 +6,68 @@ domain: www.santoshimaa.org
 
 permalink: pretty
 
+months_hi:
+  January: जनवरी
+  February: फ़रवरी
+  March: मार्च
+  April: अप्रैल
+  May: मई
+  June: जून
+  July: जुलाई
+  August: अगस्त
+  September: सितंबर
+  October: अक्टूबर
+  November: नवंबर
+  December: दिसंबर
+
 nav:
 - text: Home
+  hi: मुख्य पृष्ठ
   url: /
 - text: Description of Maa
+  hi: माँ का स्वरूप
   url: /description-of-maa/
 - text: Vrat Vidhi
+  hi: व्रत विधि
   url: /vrat-vidhi/
 - text: Vrat Katha
+  hi: व्रत कथा
   url: /vrat-katha/
 - text: Aarti
+  hi: आरती
   url: /aarti/
 - text: Bhajans
+  hi: भजन
   url: /bhajans/
 - text: Movies
+  hi: फ़िल्में
   url: /movies/
 - text: Chalisa
+  hi: चालीसा
   url: /chalisa/
 - text: 108 Names
+  hi: 108 नाम
   url: /108-names/
 - text: Photo Gallery
+  hi: फोटो गैलरी
   url: /photo-gallery/
 - text: Temples
+  hi: मंदिर
   url: /temples/
 - text: Events
+  hi: उत्सव
   url: /events/
 - text: Guest Book
+  hi: अतिथि पुस्तिका
   url: /guest-book/
 - text: Contact Us
+  hi: संपर्क करें
   url: /contact-us/
 
 footer_links:
 - url: https://www.facebook.com/MaaSantoshiMaa
   text: Maa Santoshi Maa on Facebook
+  hi: फ़ेसबुक पर माँ संतोषी माँ
 - url: http://www.jaisantoshimaa.com/
   text: jaisantoshimaa.com
 - url: http://www.srijaisanthoshi.com/

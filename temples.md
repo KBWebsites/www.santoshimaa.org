@@ -3,7 +3,7 @@ title: Temples
 layout: default
 ---
 <div class="temples" markdown="1">
-### Assam, India
+### <span lang="hi">असम, भारत</span> <span class="en">Assam, India</span>
 
 Santoshi Maa Temple  
 Mariani  
@@ -22,7 +22,7 @@ Assam
 
 ***
 
-### Andhra Pradesh, India
+### <span lang="hi">आंध्र प्रदेश, भारत</span> <span class="en">Andhra Pradesh, India</span>
 
 S Old Maredpally  
 Picket  
@@ -62,7 +62,7 @@ Andhra Pradesh
 
 ***
 
-### Delhi, India
+### <span lang="hi">दिल्ली, भारत</span> <span class="en">Delhi, India</span>
 
 Santoshi Maa Temple  
 Harinagar  
@@ -81,7 +81,7 @@ New Delhi
 
 ***
 
-### Gujarat, India
+### <span lang="hi">गुजरात, भारत</span> <span class="en">Gujarat, India</span>
 
 Koba Circle  
 Airport Gandhinagar Road  
@@ -91,7 +91,7 @@ Gujarat
 
 ***
 
-### Himachal Pradesh, India
+### <span lang="hi">हिमाचल प्रदेश, भारत</span> <span class="en">Himachal Pradesh, India</span>
 
 Ladraur  
 Ghumarvin  
@@ -100,7 +100,7 @@ Himachal Pradesh
 
 ***
 
-### Jharkhand, India
+### <span lang="hi">झारखंड, भारत</span> <span class="en">Jharkhand, India</span>
 
 NH-33,  
 Doomardaga, Booty,  
@@ -118,7 +118,7 @@ Jharkhand
 
 ***
 
-### Karnataka, India
+### <span lang="hi">कर्नाटक, भारत</span> <span class="en">Karnataka, India</span>
 
 Jai Santhoshimatha Temple, Arekere, Bangalore  
 Contact: H. D. Ranganathan, Mobile: 94484 11214, Landline: (080) 2658 0783  
@@ -191,7 +191,7 @@ India
 
 ***
 
-### Madhya Pradesh, India
+### <span lang="hi">मध्य प्रदेश, भारत</span> <span class="en">Madhya Pradesh, India</span>
 
 Sri Santoshi Mata Temple  
 Garha Bazar, Garha  
@@ -200,7 +200,7 @@ Madhya Pradesh
 
 ***
 
-### Maharastra, India
+### <span lang="hi">महाराष्ट्र, भारत</span> <span class="en">Maharastra, India</span>
 
 Shree Santoshimataji Mandir  
 Tenament Bldg  
@@ -247,7 +247,7 @@ Contact: +91 99223 33201
 
 ***
 
-### Odisha, India
+### <span lang="hi">ओडिशा, भारत</span> <span class="en">Odisha, India</span>
 
 Shri Santoshi Maa Mandir,  
 Shani Mandir Gali,  
@@ -281,7 +281,7 @@ Odisha
 
 ***
 
-### Punjab, India
+### <span lang="hi">पंजाब, भारत</span> <span class="en">Punjab, India</span>
 
 Santoshi Mata Mandir,  
 Village Kanhe Ka Bara,  
@@ -291,7 +291,7 @@ Punjab
 
 ***
 
-### Rajasthan, India
+### <span lang="hi">राजस्थान, भारत</span> <span class="en">Rajasthan, India</span>
 
 Pragat Santoshi Maa Temple  
 Lall Sagar  
@@ -307,7 +307,7 @@ Rajasthan
 
 ***
 
-### Tamil Nadu, India
+### <span lang="hi">तमिलनाडु, भारत</span> <span class="en">Tamil Nadu, India</span>
 
 Virugambakkam  
 Chennai  
@@ -326,7 +326,7 @@ Website : [www.srijaisanthoshi.com](http://www.srijaisanthoshi.com/)
 
 ***
 
-### Telangana, India
+### <span lang="hi">तेलंगाना, भारत</span> <span class="en">Telangana, India</span>
 
 Sree Santoshi Mata Temple  
 NH 65  
@@ -360,7 +360,7 @@ Phone: 9676171118
 
 ***
 
-### Uttar Pradesh, India
+### <span lang="hi">उत्तर प्रदेश, भारत</span> <span class="en">Uttar Pradesh, India</span>
 
 Shree Santoshi Mata Mandir,  
 Village "Roti"  
@@ -395,7 +395,7 @@ Uttar Pradesh
 
 ***
 
-### West Bengal, India
+### <span lang="hi">पश्चिम बंगाल, भारत</span> <span class="en">West Bengal, India</span>
 
 Ma Santoshi Mandir  
 Near Ma Chinnamasta and Ma Bogolamukhi Kali Mandir  

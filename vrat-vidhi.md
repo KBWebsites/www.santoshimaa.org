@@ -18,4 +18,20 @@ layout: default
 
 </div>
 
+<div class="en" markdown="1">
+
+## How to do the Santoshi Mata puja, katha and udyapan
+
+Santoshi Mata's father is Ganesh and her mother is Riddhi-Siddhi: a family filled with wealth, grain, gold, silver, coral and gems, the fond love of her mother, the tender affection of father Ganpati, the earnings of Lord Ganpati, blessing in business, poverty driven away, quarrels and troubles destroyed, the light of happiness and peace, a flowering garden of children, great profit in business, the heart's wishes fulfilled, sorrow, misfortune and worry all crushed to dust. Take the name of Santoshi Mata, by which every task is accomplished. Say... Santoshi Mata ki Jai.
+
+### Puja and katha
+
+For the vrat (fast) and puja, place a small bowl of gur (jaggery) and chana (roasted gram) on top of a vessel filled with water, in front of a picture of Maa Santoshi. The amount of gur and chana can be anything that is convenient for you. Do not worry about whether it is too little or too much. Keep the vrat with a happy heart, with faith and love, as far as you are able, because Mata hungers only for devotion. The person keeping this vrat should hold gur and chana in their hands while telling the katha (the story of the vrat). Those listening should keep saying "Santoshi Mata ki Jai" aloud. If there is no one to listen, light a ghee lamp and tell the katha before it, or place the vessel of water in front of you and tell it. When the katha is complete, recite the aarti, the prayer said at the time of offering the food, and the chalisa. When the katha is over, feed the gur and chana in your hands to a cow. Share the gur and chana kept on the water vessel with everyone as prasad (blessed offering). Sprinkle the water from the vessel everywhere in the house, and pour what is left into the tulsi bed.
+
+### Udyapan
+
+At the udyapan (the concluding ceremony) of the vrat, offer two and a half seers of khaja, rich flaky puris, a chana dish and kheer. On this day, at the time of the katha, set out the food offering, light a ghee lamp, call out "Santoshi Mata ki Jai" again and again, and break a coconut. Do not eat anything sour on this day. Eating sour things brings Mata's anger. So on the day of the udyapan, do not put anything sour in any of the dishes offered. Do not eat it yourself, and do not let anyone else eat it. On this day, feed eight boys. If boys of the household and family are available, the sons of your husband's younger and elder brothers, invite them first. If they are not available, invite the boys of relatives, Brahmins or neighbours. After feeding them, give them dakshina according to your means. Do not give cash or anything sour. The person keeping the vrat should listen to the katha and eat one meal that day, of the food offered as prasad.
+
+</div>
+
 ### [Download Vrat Vidhi in PDF](/files/vrat-vidhi.pdf)

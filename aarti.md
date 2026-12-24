@@ -3,7 +3,7 @@ title: Aarti
 layout: default
 ---
 
-### Hindi
+<div class="hindi" lang="hi" markdown="1">
 
 जय सन्तोषी माता, मैया सन्तोषी माता  
 अपने सेवक जन की, सुख सम्पत्ति दाता  
@@ -54,12 +54,14 @@ layout: default
 जय सन्तोषी माता
 
 
-### English
+</div>
+
+<div class="en" markdown="1">
 
 <table class="verses">
 <tr>
-  <th>English</th>
-  <th>English Phonetic</th>
+  <th>Meaning</th>
+  <th>Phonetic</th>
 </tr>
 <tr>
   <td>Glory, all glory to you, O Mother Santoshi; being a goddess of compassionate and contended disposition you bestow on your faithful devotees both joy and wealth.</td>
@@ -110,3 +112,5 @@ layout: default
   <td>Santoshi Maa ki Arti jo koi jan gavey,Riddhi-Siddhi sukh sampati, ji bhar ke pavey,Jai Santoshi Mata…</td>
 </tr>
 </table>
+
+</div>

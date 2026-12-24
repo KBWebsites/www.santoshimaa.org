@@ -40,3 +40,25 @@ document.querySelectorAll('#comments time').forEach(function (t) {
   var d = new Date(t.getAttribute('datetime'));
   if (!isNaN(d)) t.textContent = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
 });
+
+// Language switch: show Hindi or English, and remember the choice.
+(function () {
+  var root = document.documentElement;
+  var bar = document.querySelector('.lang-switch');
+  if (!bar) return;
+  var buttons = bar.querySelectorAll('button');
+  var title = document.querySelector('title');
+  function mark() {
+    if (title) document.title = title.getAttribute('data-' + root.dataset.lang);
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.setLang === root.dataset.lang); });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      root.dataset.lang = root.lang = b.dataset.setLang;
+      try { localStorage.setItem('lang', b.dataset.setLang); } catch (e) {}
+      mark();
+    });
+  });
+  bar.hidden = false;
+  mark();
+})();

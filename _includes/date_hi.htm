@@ -1,0 +1,1 @@
+{% assign parts = include.date | split: " " %}{{ parts[0] | remove: "th" | remove: "st" | remove: "nd" | remove: "rd" }} {% assign month = parts[1] %}{{ site.months_hi[month] }}
