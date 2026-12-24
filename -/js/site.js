@@ -5,10 +5,13 @@
   var img = box.querySelector('img');
   var prev = box.querySelector('.lb-prev');
   var next = box.querySelector('.lb-next');
+  var caption = box.querySelector('.lb-caption');
   var links = [];
   var at = 0;
+  var step = 1;
 
   function show(i) {
+    if (links.length > 1 && i !== at) step = i < at ? -1 : 1;
     at = (i + links.length) % links.length;
     img.src = links[at].href;
     img.alt = links[at].querySelector('img').alt;
@@ -17,6 +20,10 @@
     var s = w && Math.min(2, innerWidth * .94 / w, innerHeight * .9 / h);
     img.style.width = s ? Math.floor(w * s) + 'px' : '';
     img.style.height = s ? Math.floor(h * s) + 'px' : '';
+    // "2026 · 3 / 8" within a labelled grid; otherwise the place in the whole set.
+    var grid = links[at].closest('[data-label]');
+    var mates = grid ? Array.prototype.slice.call(grid.querySelectorAll('a')) : links;
+    caption.textContent = (grid ? grid.dataset.label + ' \u00B7 ' : '') + (mates.indexOf(links[at]) + 1) + ' / ' + mates.length;
   }
 
   document.addEventListener('click', function (e) {
@@ -25,15 +32,29 @@
     e.preventDefault();
     links = Array.prototype.slice.call((a.closest('.photo-set') || a.parentNode).querySelectorAll('a'));
     show(links.indexOf(a));
+    step = 1;
     box.showModal();
     box.focus();
   });
 
+  // Once a photo is in, fetch the one the visitor is heading for.
+  img.addEventListener('load', function () {
+    if (links.length > 1) new Image().src = links[(at + step + links.length) % links.length].href;
+  });
   prev.addEventListener('click', function () { show(at - 1); });
   next.addEventListener('click', function () { show(at + 1); });
   box.querySelector('.lb-close').addEventListener('click', function () { box.close(); });
   box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
   box.addEventListener('close', function () { img.removeAttribute('src'); });
+  // Swipe left or right on a touch screen.
+  var x0 = null;
+  box.addEventListener('touchstart', function (e) { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) > 50) show(at + (dx < 0 ? 1 : -1));
+  });
   box.addEventListener('keydown', function (e) {
     if (e.key === 'ArrowLeft') { prev.focus(); show(at - 1); }
     if (e.key === 'ArrowRight') { next.focus(); show(at + 1); }

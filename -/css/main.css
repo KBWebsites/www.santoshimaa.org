@@ -399,6 +399,7 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   cursor: pointer;
 }
 .lightbox button:hover { background: rgba(255, 255, 255, .3); }
+.lb-caption { position: fixed; left: 0; right: 0; top: 1.6rem; margin: 0; text-align: center; color: var(--milk); font-variant-numeric: tabular-nums; pointer-events: none; }
 .lb-close { top: 1rem; right: 1rem; }
 .lb-prev { left: 1rem; top: calc(50% - 1.5rem); }
 .lb-next { right: 1rem; top: calc(50% - 1.5rem); }

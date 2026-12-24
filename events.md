@@ -19,7 +19,7 @@ Photos and videos from the annual Santoshi Maa festival at the [temple in Marian
 <h2><span class="event-year">{{ e.year }}</span> <span lang="hi">शुक्रवार, {% include date_hi.htm date=e.date %}</span> <span class="en">Friday, {{ e.date }}</span></h2>
 {% if e.video %}{% capture vtitle %}Video of the {{ e.year }} festival{% endcapture %}{% include video.htm id=e.video title=vtitle %}{% endif %}
 {% capture alt %}Santoshi Maa festival at Mariani, {{ e.date }} {{ e.year }}{% endcapture %}
-{% include gallery.htm year=e.year images=e.photos alt=alt %}
+{% include gallery.htm year=e.year images=e.photos alt=alt label=e.year %}
 </section>
 {% endfor %}
 </div>
