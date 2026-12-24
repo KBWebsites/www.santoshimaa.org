@@ -430,23 +430,33 @@ document.addEventListener('click', function (e) {
 
   // Everything that belongs to one page's content.
   function setup(main) {
-    // Events: mark the year on screen in the row of years, and keep its chip in view.
+    // Events and Bhajans: mark the section on screen in the row of chips, and
+    // keep its chip in view. The section is the last one to have passed a
+    // line two fifths of the way down the window.
     var bar = main.querySelector('.years-stick');
-    if (bar && window.IntersectionObserver) {
-      var seen = {};
-      var events = Array.prototype.slice.call(main.querySelectorAll('.event'));
-      var watch = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) { seen[en.target.id] = en.isIntersecting; });
-        var now = events.filter(function (s) { return seen[s.id]; }).pop();
-        if (!now || now.id === seen.now) return;
-        seen.now = now.id;
-        bar.querySelectorAll('a').forEach(function (a) {
-          if (a.hash !== '#' + now.id) return a.removeAttribute('aria-current');
+    if (bar) {
+      var chips = Array.prototype.slice.call(bar.querySelectorAll('a'));
+      var marks = chips.map(function (a) { return main.querySelector(a.hash); });
+      var current = -1, queued = false;
+      var place = function () {
+        queued = false;
+        if (!main.isConnected) return window.removeEventListener('scroll', follow);
+        if (main.classList.contains('parked')) return;
+        var line = window.innerHeight * .4, now = 0;
+        marks.forEach(function (m, n) { if (m && m.getBoundingClientRect().top < line) now = n; });
+        // At the foot of the page the last sections can never reach the line.
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) now = marks.length - 1;
+        if (now === current) return;
+        current = now;
+        chips.forEach(function (a, n) {
+          if (n !== now) return a.removeAttribute('aria-current');
           a.setAttribute('aria-current', 'true');
           bar.scrollLeft += a.getBoundingClientRect().left - bar.getBoundingClientRect().left - (bar.clientWidth - a.offsetWidth) / 2;
         });
-      }, { rootMargin: '-25% 0px -60% 0px' });
-      events.forEach(function (s) { watch.observe(s); });
+      };
+      var follow = function () { if (!queued) { queued = true; requestAnimationFrame(place); } };
+      window.addEventListener('scroll', follow, { passive: true });
+      place();
     }
     // Guest book: show each message's date in words.
     var times = main.querySelectorAll('#comments time');

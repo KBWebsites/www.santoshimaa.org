@@ -3,7 +3,13 @@ description: "Listen to Santoshi Maa bhajans from the 1975, 1977 and 2006 films 
 title: Bhajans
 layout: default
 ---
-<p class="years"><a href="#songs-1975">1975</a> <a href="#songs-1977">1977</a> <a href="#songs-2006">2006</a> <a href="#ringtones"><span lang="hi">रिंगटोन</span> <span class="en">Ringtones</span></a> <a href="#more"><span lang="hi">चालीसा, मंत्र और कथा</span> <span class="en">Chalisa, mantra and katha</span></a></p>
+<ul class="years years-stick no-print">
+<li><a href="#songs-1975">1975</a></li>
+<li><a href="#songs-1977">1977</a></li>
+<li><a href="#songs-2006">2006</a></li>
+<li><a href="#ringtones"><span lang="hi">रिंगटोन</span> <span class="en">Ringtones</span></a></li>
+<li><a href="#more"><span lang="hi">चालीसा, मंत्र और कथा</span> <span class="en">Chalisa, mantra and katha</span></a></li>
+</ul>
 
 {% include album.htm year="1975" title="Jai Santoshi Maa" title_hi="जय संतोषी माँ" youtube="IMBi_OH9xbA" %}
 

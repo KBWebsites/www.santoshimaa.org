@@ -314,6 +314,7 @@ h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en { display: block; }
 /* Bhajans: album heading with its poster, and playable track lists */
 .album { display: flex; align-items: center; gap: 1.1rem; margin: 2.75rem 0 1rem; scroll-margin-top: 1rem; }
 .years + .album { margin-top: 0; }
+.years-stick ~ .album, .years-stick ~ h3 { scroll-margin-top: 4.25rem; }
 .album img { display: block; width: 4.5rem; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 4px; box-shadow: 0 3px 10px rgba(40, 4, 8, .3); }
 .album h3 { margin: 0; }
 .album-note a + a { margin-left: 1rem; }
@@ -404,7 +405,7 @@ html[data-lang="hi"] .names-hi, .hindi ol { list-style-type: devanagari; }
 /* Events */
 .years { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; padding: 0; margin: 0 0 1rem; }
 .years a { font-weight: 600; }
-/* Events: the years stay in reach as one scrolling row of chips. */
+/* Events and Bhajans: the sections stay in reach as one scrolling row of chips. */
 .years-stick {
   position: sticky;
   top: 0;
@@ -419,7 +420,7 @@ html[data-lang="hi"] .names-hi, .hindi ol { list-style-type: devanagari; }
   border-bottom: 1px solid var(--rule);
 }
 .years-stick::-webkit-scrollbar { display: none; }
-.years-stick a { display: block; padding: .15rem .7rem; border: 1px solid var(--rule); border-radius: 999px; text-decoration: none; font-variant-numeric: tabular-nums; }
+.years-stick a { display: block; white-space: nowrap; padding: .15rem .7rem; border: 1px solid var(--rule); border-radius: 999px; text-decoration: none; font-variant-numeric: tabular-nums; }
 .years-stick a:hover { border-color: var(--accent); }
 .years-stick a[aria-current] { background: var(--sindoor); border-color: var(--sindoor); color: var(--milk); }
 .years-stick + .photo-set > .event:first-child { border-top: 0; margin-top: 0; }
