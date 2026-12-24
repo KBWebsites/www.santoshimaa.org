@@ -21,11 +21,6 @@ Assam
 
 ### <span lang="hi">आंध्र प्रदेश, भारत</span> <span class="en">Andhra Pradesh, India</span>
 
-S Old Maredpally  
-Picket  
-Secunderabad  
-Andhra Pradesh
-
 **Santoshi Maa Temple**  
 Near Chittinagar  
 Opp. Sai Ram Theatre  
@@ -41,7 +36,7 @@ Andhra Pradesh
 **Santhoshi Maatha Temple**  
 Alamuru Mandal  
 Alamuru Kandrga  
-East Govedhavari  
+East Godavari  
 Andhra Pradesh
 
 Nadakuduru Kakinada Road  
@@ -145,7 +140,7 @@ Beside Matrushree Hospital
 Bangalore Road, Malapalli  
 Chintamani - 563 125  
 Karnataka  
-Landmark: Near Anjani Theatre or KSRTC Depo  
+Landmark: Near Anjani Theatre or KSRTC Depot  
 [+91 99169 32558](tel:+919916932558)
 
 **Santoshi Maa Temple**  
@@ -161,20 +156,20 @@ Garha Bazar, Garha
 Jabalpur  
 Madhya Pradesh
 
-### <span lang="hi">महाराष्ट्र, भारत</span> <span class="en">Maharastra, India</span>
+### <span lang="hi">महाराष्ट्र, भारत</span> <span class="en">Maharashtra, India</span>
 
 **Shree Santoshimataji Mandir**  
-Tenament Bldg  
-Near Authurroad Jail  
-Sane Guruji road  
+Tenement Bldg  
+Near Arthur Road Jail  
+Sane Guruji Road  
 Chinchpokli (W)  
 Mumbai - 12  
-Maharastra
+Maharashtra
 
 **Shree Santoshimataji Mandir**  
 486 M. Aazad Road, Ladi Bazar  
 Mumbai - 4  
-Maharastra  
+Maharashtra  
 [+91 22 2385 7356](tel:+912223857356)
 
 **Santoshi Mata Temple**  
@@ -268,6 +263,11 @@ Hyderabad - 502319
 Telangana  
 [+91 99490 11322](tel:+919949011322)  
 [<span lang="hi">नक्शे में देखें</span> <span class="en">View on map</span>](https://www.vidteq.com/Hyderabad/Sree-Santoshi-Mata-Temple/Story?id=98207987){:target="_blank" rel="noopener"}
+
+S Old Maredpally  
+Picket  
+Secunderabad  
+Telangana
 
 Hunter Road  
 Warangal City  
