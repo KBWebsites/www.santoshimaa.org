@@ -7,11 +7,11 @@ layout: default
 
 {% include album.htm year="1975" title="Jai Santoshi Maa" title_hi="जय संतोषी माँ" %}
 
-<iframe height="405" scrolling="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/44439046&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false"></iframe>
+<iframe allow="autoplay" height="405" scrolling="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/44439046&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false"></iframe>
 
 {% include album.htm year="1977" title="Solah Shukravar" title_hi="सोलह शुक्रवार" %}
 
-<iframe height="375" scrolling="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/44440656&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false"></iframe>
+<iframe allow="autoplay" height="375" scrolling="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/44440656&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false"></iframe>
 
 {% include album.htm year="2006" title="Jai Santoshi Maa" title_hi="जय संतोषी माँ" %}
 
