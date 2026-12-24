@@ -166,6 +166,8 @@ th, td { text-align: left; vertical-align: top; padding: .7rem 1rem .7rem 0; bor
 th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--marigold); }
 .verses td:first-child, .verses th:first-child { width: 58%; }
 .verses td:last-child { color: var(--muted); }
+.tracks { max-width: 34rem; }
+.tracks td:last-child { text-align: right; padding-right: 0; white-space: nowrap; }
 
 /* Forms */
 .form { display: grid; gap: .35rem; max-width: 34rem; }

@@ -2,11 +2,6 @@
 title: Bhajans
 layout: default
 ---
-<style>
-table{width:300px}
-th,td{padding:0;border:0}
-</style>
-
 ### Jai Santoshi Maa (1975)
 <iframe width="100%" height="405" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/44439046&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false"></iframe>
 
@@ -26,6 +21,7 @@ th,td{padding:0;border:0}
 |[Na Chitthi Aayee](/files/bhajans/2006/07 Na Chitthi Aayee.mp3)                       |  [[Lyrics]](/lyrics/na-chitthi-aayee/)        |
 |[Taro Taro](/files/bhajans/2006/11 Taro Taro.mp3)                                     |  [[Lyrics]](/lyrics/taro-taro/)               |
 |[Yahaan Wahaan](/files/bhajans/2006/04 Yahaan Wahaan.mp3)                             |  [[Lyrics]](/lyrics/yahaan-wahaan/)           |
+{:.tracks}
 
 ### Ringtones
 
