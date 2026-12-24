@@ -6,8 +6,6 @@ layout: default
 ---
 <div class="hindi" lang="hi" markdown="1">
 
-## संतोषी माता पूजा, कथा और उद्यापन की विधि
-
 संतोषी माता के पिता गणेश, माता रिद्धि-सिद्धि धन, धान्य, सोना, चांदी, मूंगा, रत्नों से भरा परिवार, गणपति माता की लाड भरी, गणपति पिता की दुलार, गणपति देव की कमाई, धंधे में बरकत, दरिद्रता दूर, कलह-क्लेश का नाश, सुख-शान्ति का प्रकाश, बालकों की फुलवारी, धंधे में मुनाफे की कमाई भारी, मनोकामना पूर्ण, शोक विपत्ति चिंता सब चूर्ण, संतोषी माता का लो नाम, जिससे बन जाए सब काम, बोलो... संतोषी माता की जय।
 
 ### पूजा और कथा
@@ -21,8 +19,6 @@ layout: default
 </div>
 
 <div class="en" markdown="1">
-
-## How to do the Santoshi Mata puja, katha and udyapan
 
 Santoshi Mata's father is Ganesh and her mother is Riddhi-Siddhi: a family filled with wealth, grain, gold, silver, coral and gems, the fond love of her mother, the tender affection of father Ganpati, the earnings of Lord Ganpati, blessing in business, poverty driven away, quarrels and troubles destroyed, the light of happiness and peace, a flowering garden of children, great profit in business, the heart's wishes fulfilled, sorrow, misfortune and worry all crushed to dust. Take the name of Santoshi Mata, by which every task is accomplished. Say... Santoshi Mata ki Jai.
 
