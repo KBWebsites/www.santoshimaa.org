@@ -1,5 +1,5 @@
 /* santoshimaa.org
-   A red chunari with bandhani dots and a gold gota edge, laid around a white sheet. */
+   A red chunari with bandhani dots and a marigold garland, laid around a cream sheet. */
 
 /* Fonts: Rozha One and Mukta (SIL Open Font License), hosted here. */
 @font-face { font-family: 'Mukta'; font-style: normal; font-weight: 400; font-display: swap; src: url(/-/fonts/mukta-400-devanagari.woff2) format('woff2'); unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
@@ -28,6 +28,7 @@
   --ink: #2b1418;
   --muted: #7a5a5e;
   --paper: #fdf8ee;
+  --sheet: 64rem;
   --gold: #a8741a;
   --rule: #eadcc0;
   --tint: #f8eedb;
@@ -111,22 +112,24 @@ html[data-lang="hi"] .masthead-name [lang="hi"] {
 .hero p + p { margin-top: 1.6rem; }
 .hero span + span { margin-top: .9em; }
 
-/* Gold gota edge above the sheet */
+/* A marigold garland laid along the sheet's edge: orange and yellow blooms,
+   strung close. "round" keeps every bloom whole. */
 .zari {
-  max-width: 64rem;
-  height: 12px;
-  margin: 0 auto;
-  background: radial-gradient(circle at 50% 100%, var(--marigold) 9px, transparent 10px) 0 0 / 20px 12px repeat-x;
+  max-width: var(--sheet);
+  --garland: 22px;
+  height: var(--garland);
+  margin: 0 auto calc(var(--garland) / -2);
+  position: relative;
+  z-index: 1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 22'%3E%3Ccircle cx='10' cy='11' r='10' fill='%23f28c0f'/%3E%3Ccircle cx='10' cy='11' r='7.6' fill='none' stroke='%23c9650a' stroke-width='1.6' stroke-dasharray='3 1.8'/%3E%3Ccircle cx='10' cy='11' r='4.4' fill='none' stroke='%23c9650a' stroke-width='1.4' stroke-dasharray='2 1.5'/%3E%3Ccircle cx='10' cy='11' r='1.8' fill='%23c9650a'/%3E%3Ccircle cx='30' cy='11' r='10' fill='%23fbc531'/%3E%3Ccircle cx='30' cy='11' r='7.6' fill='none' stroke='%23e39a12' stroke-width='1.6' stroke-dasharray='3 1.8'/%3E%3Ccircle cx='30' cy='11' r='4.4' fill='none' stroke='%23e39a12' stroke-width='1.4' stroke-dasharray='2 1.5'/%3E%3Ccircle cx='30' cy='11' r='1.8' fill='%23e39a12'/%3E%3C/svg%3E") 0 0 / auto 100% round no-repeat;
 }
-.zari-hem { background-image: radial-gradient(circle at 50% 0, var(--marigold) 9px, transparent 10px); }
+.zari-hem { margin: calc(var(--garland) / -2) auto 0; }
 
 /* Sheet */
 .sheet {
-  max-width: 64rem;
+  max-width: var(--sheet);
   margin: 0 auto;
   background: var(--paper);
-  border-top: 5px solid var(--marigold);
-  border-bottom: 5px solid var(--marigold);
   display: grid;
   grid-template-columns: 15rem minmax(0, 1fr);
   grid-template-areas: "nav content";
@@ -191,7 +194,7 @@ p, ul, ol { margin: 0 0 1.1rem; }
    scripts both show, Hindi first. */
 h1 .en, h2 .en, h3 .en, h4 .en, .names-hi .en { display: block; }
 .event h2 .en { display: inline; }
-.lang-switch { display: flex; justify-content: flex-end; gap: .4rem; max-width: 64rem; margin: -.75rem auto .75rem; }
+.lang-switch { display: flex; justify-content: flex-end; gap: .4rem; max-width: var(--sheet); margin: -.75rem auto .75rem; }
 .lang-switch button {
   padding: .45rem .9rem;
   border: 1px solid var(--zari);
@@ -470,7 +473,7 @@ th { font-weight: 700; color: var(--maroon); border-bottom: 2px solid var(--mari
   .masthead { background: none; padding: 0 0 1rem; }
   .masthead-name, .masthead-name span { color: #000 !important; text-shadow: none; }
   .nav, .nav-label, .zari, .footer, .lang-switch, .save, .no-print, iframe { display: none; }
-  .sheet { display: block; border: 0; max-width: none; }
+  .sheet { display: block; max-width: none; }
   .content { padding: 0; }
   .verse { background: none; }
 }
