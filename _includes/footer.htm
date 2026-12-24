@@ -15,6 +15,7 @@
 <span class="diya-off"><span lang="hi">दीया जलाएँ</span> <span class="en">Light a diya</span></span>
 <span class="diya-on"><span lang="hi">आपका दीया जल रहा है</span> <span class="en">Your diya is lit</span></span>
 </button>
+<div class="footer-share">{% include share.htm %}</div>
 <ul>{% for link in site.footer_links %}<li><a href="{{link.url}}">{% if link.hi %}<span lang="hi">{{link.hi}}</span> <span class="en">{{link.text}}</span>{% else %}{{link.text}}{% endif %}</a></li>{% endfor %}</ul>
 </footer>
 <dialog class="lightbox" aria-label="Photo" tabindex="-1">

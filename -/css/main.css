@@ -133,33 +133,27 @@ html[data-lang="hi"] .masthead-name [lang="hi"] {
   line-height: 1.25;
   text-shadow: inherit;
 }
-.hero {
-  display: grid;
-  grid-template-columns: minmax(0, 19rem) minmax(0, 27rem);
-  gap: 2rem 4rem;
-  justify-content: center;
-  align-items: center;
-  max-width: 68rem;
-  margin: 2.25rem auto 1.25rem;
-  text-align: left;
-}
+/* Home: Maa's picture, large, with the three lines beneath it. */
+.hero { display: grid; justify-items: center; gap: 2rem; padding: 1rem .75rem 0; text-align: center; }
 .hero img {
   display: block;
   width: 100%;
+  height: auto;
   border-radius: 50%;
   border: 5px solid var(--marigold);
   outline: 2px solid var(--zari);
   outline-offset: 5px;
   box-shadow: 0 0 0 7px var(--maroon), 0 18px 40px rgba(40, 4, 8, .55);
 }
+.hero-pic { width: 100%; max-width: 29rem; }
 .hero p {
   margin: 0;
-  color: var(--zari);
-  font: 400 clamp(1.3rem, 2.3vw, 1.75rem)/1.35 var(--display);
+  color: var(--heading);
+  font: 500 1.2rem/1.5 var(--body);
 }
-.hero span { display: block; text-wrap: balance; }
+.hero p span { display: block; text-wrap: balance; }
 .hero p + p { margin-top: 1.6rem; }
-.hero span + span { margin-top: .9em; }
+.hero p span + span { margin-top: .5em; }
 
 /* A marigold garland laid along the sheet's edge: orange and yellow blooms,
    strung close. "round" keeps every bloom whole. */
@@ -255,11 +249,13 @@ h1 { font-size: clamp(2.1rem, 5vw, 3rem); margin: 0; color: var(--accent); }
 .share-menu button:hover { background: var(--tint); color: var(--accent); }
 .share-done, .done .share-ask { display: none; }
 .done .share-done { display: inline; }
-.hero-share { margin: 1.25rem 0 0; }
-.hero-share .share { display: inline-block; }
-.hero-share summary { background: none; color: var(--zari); }
-.hero-share summary:hover, .hero-share [open] summary { background-color: rgba(255, 255, 255, .08); }
-.hero-share .share-menu { right: auto; left: 50%; transform: translateX(-50%); }
+/* Home has no title row, so its Share button sits in the footer. */
+.footer-share { display: none; margin: 0 0 1.5rem; text-align: center; }
+body:has(#content .hero) .footer-share { display: block; }
+.footer-share .share { display: inline-block; }
+.footer-share summary { background: none; color: var(--zari); }
+.footer-share summary:hover, .footer-share [open] summary { background-color: rgba(255, 255, 255, .08); }
+.footer-share .share-menu { top: auto; bottom: calc(100% + .4rem); right: auto; left: 50%; transform: translateX(-50%); }
 h2 { font-size: 1.75rem; margin: 2.5rem 0 .75rem; }
 h3 { font-size: 1.45rem; margin: 2.25rem 0 .75rem; }
 h4 { font-size: 1.15rem; margin: 1.5rem 0 .25rem; }
@@ -528,8 +524,6 @@ th { font-weight: 700; color: var(--heading); border-bottom: 2px solid var(--mar
   .masthead { padding: 1.25rem 1rem; }
   .lang-switch { margin: -.25rem 0 .75rem; justify-content: center; }
   .bell { left: .9rem; width: 2.3rem; }
-  .hero { grid-template-columns: minmax(0, 15rem); text-align: center; margin-top: 1.75rem; }
-  .hero p { margin: 0 -2rem; }
   .sheet { display: block; }
   .content { --pad: 1.15rem; padding: 1.5rem var(--pad) 2.25rem; }
   .nav { display: none; padding: .5rem 1.15rem 1.25rem; }
