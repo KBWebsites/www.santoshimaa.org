@@ -447,7 +447,7 @@ html[data-lang="hi"] .names-hi, .hindi ol { list-style-type: devanagari; }
    follows the theme; only the QR code keeps a light tile, which scanners need. */
 .temples .donate { margin: -.8rem 0 1.4rem; }
 .donate button { padding: .45rem 1.1rem; border: 0; border-radius: 999px; background: var(--sindoor); color: var(--milk); font: 600 .95rem/1.2 var(--body); cursor: pointer; }
-.donate button:hover { background: var(--maroon); }
+.donate button:hover, .donate-ways .donate-copy:hover { background: var(--maroon); }
 .donate-card { width: min(19rem, calc(100vw - 2rem)); padding: 1.4rem 1.25rem 1.3rem; border: 1px solid var(--rule); border-radius: 1rem; background: var(--surface); color: var(--ink); text-align: center; overflow-wrap: normal; box-shadow: 0 24px 60px rgba(20, 4, 6, .5); }
 .donate-card::backdrop { background: rgba(20, 4, 6, .65); }
 .donate-card:popover-open { animation: rise .25s ease-out; }
@@ -459,8 +459,12 @@ html[data-lang="hi"] .names-hi, .hindi ol { list-style-type: devanagari; }
 .donate-card .donate-for { margin-top: .2rem; font-size: .85rem; color: var(--muted); }
 .donate-qr { display: block; width: 100%; margin: .8rem 0; border-radius: .6rem; background: #fdf8ee; fill: #2a0509; shape-rendering: crispEdges; }
 .donate-card small { color: var(--muted); }
-.donate-app { display: none; margin-top: .8rem; padding: .55rem 1rem; border-radius: 999px; background: var(--sindoor); color: var(--milk); font-weight: 600; text-decoration: none; }
-@media (hover: none) { .donate-app { display: inline-block; } }
+.donate-ways { display: grid; gap: .5rem; margin-top: .9rem; }
+.donate-ways button, .donate-ways a { padding: .55rem 1rem; border: 1px solid var(--accent); border-radius: 999px; background: none; color: var(--accent); font: 600 .95rem/1.3 var(--body); text-decoration: none; cursor: pointer; }
+.donate-ways .donate-copy { background: var(--sindoor); border-color: var(--sindoor); color: var(--milk); }
+/* A phone cannot scan its own screen, so it gets more ways and a smaller code. */
+@media (hover: hover) { .donate-ways .touch-only { display: none; } }
+@media (hover: none) { .donate-qr { width: 11rem; margin-inline: auto; } }
 .near {
   display: inline-flex; align-items: center; gap: .6rem;
   margin: 0 0 1.5rem; padding: .85rem 1.4rem;

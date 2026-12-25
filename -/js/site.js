@@ -182,6 +182,14 @@
   });
 })();
 
+// Copy text and show the button's "copied" label for a moment.
+function copyText(button, text) {
+  return navigator.clipboard.writeText(text).then(function () {
+    button.classList.add('done');
+    return new Promise(function (r) { setTimeout(r, 2000); });
+  }).then(function () { button.classList.remove('done'); }).catch(function () {});
+}
+
 // Share: the menu beside the title sends the page to the device's share
 // sheet, copies its link, or opens the print dialog to save it as a PDF.
 document.addEventListener('click', function (e) {
@@ -193,14 +201,31 @@ document.addEventListener('click', function (e) {
   if (!b) return;
   var here = document.querySelector('link[rel="canonical"]'), url = here ? here.href : location.href;
   if (b.dataset.share === 'copy') {
-    return navigator.clipboard.writeText(url).then(function () {
-      b.classList.add('done');
-      setTimeout(function () { b.classList.remove('done'); menu.open = false; }, 1600);
-    });
+    return copyText(b, url).then(function () { menu.open = false; });
   }
   menu.open = false;
   if (b.dataset.share === 'pdf') window.print();
   else navigator.share({ title: document.title, text: document.title, url: url }).catch(function () {});
+});
+
+// Donate: copy the UPI ID, and save the QR code. The share sheet can put the
+// picture in the photo gallery, where UPI apps look for it; a browser that
+// cannot share files follows the link and downloads it.
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('[data-copy], [data-save-image]');
+  if (!b) return;
+  if (b.dataset.copy) {
+    if (navigator.clipboard) copyText(b, b.dataset.copy);
+    return;
+  }
+  function png(data) { return { files: [new File([data], b.download, { type: 'image/png' })] }; }
+  if (!navigator.canShare || !navigator.canShare(png(''))) return;
+  e.preventDefault();
+  fetch(b.href).then(function (r) { return r.blob(); }).then(function (data) {
+    return navigator.share(png(data));
+  }).catch(function (err) {
+    if (err.name !== 'AbortError') location.href = b.href;
+  });
 });
 
 // Small delights: glints in the chunari, petals when the bell rings, a diya to
